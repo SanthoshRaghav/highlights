@@ -1,4 +1,36 @@
 {
+  "0181a527-b1b7-44c3-b0ff-bb3b49a57ff6": {
+    "content": {
+      "blocks": [
+        {
+          "text": "Template 01\n     │\n     ├── A4 = 210 × 297mm\n     │\n     ├── Frame geometry ← calibrated\n     │\n     └── Content padding ← calibrated if necessary\n              ↓\n       existing renderer\n              ↓\n       Playwright + Sharp\n              ↓\n        generated AVIF",
+          "type": "code-block"
+        }
+      ],
+      "version": 1
+    },
+    "id": "0181a527-b1b7-44c3-b0ff-bb3b49a57ff6",
+    "metadata": {
+      "createdAt": 1789534126003,
+      "selectedText": "Template 01\n     │\n     ├── A4 = 210 × 297mm\n     │\n     ├── Frame geometry ← calibrated\n     │\n     └── Content padding ← calibrated if necessary\n              ↓\n       existing renderer\n              ↓\n       Playwright + Sharp\n              ↓\n        generated AVIF",
+      "tags": [
+        "mbb"
+      ]
+    },
+    "scope": "chatgpt:6aa71ac2-2158-83e8-8d96-aab7b1c764d3",
+    "searchText": "Template 01 │ ├── A4 = 210 × 297mm │ ├── Frame geometry ← calibrated │ └── Content padding ← calibrated if necessary ↓ existing renderer ↓ Playwright + Sharp ↓ generated AVIF",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset-code-aware",
+        "value": {
+          "end": 15161,
+          "start": 14893
+        }
+      },
+      "messageId": "d2789ced-f83f-439e-af9f-d57152e1472a"
+    },
+    "version": 1
+  },
   "028d1f29-9577-43ed-81dd-576eb39b7fb4": {
     "content": {
       "blocks": [
@@ -645,6 +677,99 @@
     },
     "version": 1
   },
+  "1271e9a9-2996-4498-87aa-b22e5cb96a2a": {
+    "content": {
+      "blocks": [
+        {
+          "inlines": [
+            {
+              "text": "5. మరి ఇప్పుడు మనం ఏ solution suggest చేస్తున్నాం?",
+              "type": "text"
+            }
+          ],
+          "level": 1,
+          "type": "heading"
+        },
+        {
+          "inlines": [
+            {
+              "text": "నేను suggest చేస్తున్న preferred solution:",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "text": "Serverలో translation resolve చేసి, translated stringsని Headerకి propsగా పంపాలి.",
+              "type": "text"
+            }
+          ],
+          "level": 2,
+          "type": "heading"
+        },
+        {
+          "inlines": [
+            {
+              "text": "అంటే:",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "text": "/mr\n ↓\nlocale = \"mr\"\n ↓\nGlobalPageShell (Server Component)\n ↓\ntranslate(\"mr\", \"header.nav.templates\")\ntranslate(\"mr\", \"header.nav.help\")\ntranslate(\"mr\", \"header.cta.createBiodata\")\n ↓\nHeader props\n ↓\nHeader (Client Component)\n ↓\nMarathi text",
+          "type": "code-block"
+        },
+        {
+          "inlines": [
+            {
+              "text": "ఉదాహరణకు conceptually:",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "language": "typescript",
+          "text": "<Header\n  chrome={{\n    templates: \"...Marathi...\",\n    help: \"...Marathi...\",\n    createBiodata: \"...Marathi...\",\n  }}\n/>",
+          "type": "code-block"
+        },
+        {
+          "inlines": [
+            {
+              "text": "Headerకి already locale వస్తోంది. ఇప్పుడు దానికి translated strings కూడా వస్తాయి.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "version": 1
+    },
+    "id": "1271e9a9-2996-4498-87aa-b22e5cb96a2a",
+    "metadata": {
+      "createdAt": 1789014683189,
+      "selectedText": "5. మరి ఇప్పుడు మనం ఏ solution suggest చేస్తున్నాం?\nనేను suggest చేస్తున్న preferred solution:\n\nServerలో translation resolve చేసి, translated stringsని Headerకి propsగా పంపాలి.\nఅంటే:\n\n/mr\n ↓\nlocale = \"mr\"\n ↓\nGlobalPageShell (Server Component)\n ↓\ntranslate(\"mr\", \"header.nav.templates\")\ntranslate(\"mr\", \"header.nav.help\")\ntranslate(\"mr\", \"header.cta.createBiodata\")\n ↓\nHeader props\n ↓\nHeader (Client Component)\n ↓\nMarathi text\nఉదాహరణకు conceptually:\n\n<Header\n  chrome={{\n    templates: \"...Marathi...\",\n    help: \"...Marathi...\",\n    createBiodata: \"...Marathi...\",\n  }}\n/>\nHeaderకి already locale వస్తోంది. ఇప్పుడు దానికి translated strings కూడా వస్తాయి.",
+      "tags": [
+        "mbb"
+      ]
+    },
+    "scope": "chatgpt:6a9bc9f8-b620-83ee-823e-7bcb535dd978",
+    "searchText": "5. మరి ఇప్పుడు మనం ఏ solution suggest చేస్తున్నాం? నేను suggest చేస్తున్న preferred solution: Serverలో translation resolve చేసి, translated stringsని Headerకి propsగా పంపాలి. అంటే: /mr ↓ locale = \"mr\" ↓ GlobalPageShell (Server Component) ↓ translate(\"mr\", \"header.nav.templates\") translate(\"mr\", \"header.nav.help\") translate(\"mr\", \"header.cta.createBiodata\") ↓ Header props ↓ Header (Client Component) ↓ Marathi text ఉదాహరణకు conceptually: <Header chrome={{ templates: \"...Marathi...\", help: \"...Marathi...\", createBiodata: \"...Marathi...\", }} /> Headerకి already locale వస్తోంది. ఇప్పుడు దానికి translated strings కూడా వస్తాయి.",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset-code-aware",
+        "value": {
+          "end": 2577,
+          "start": 1927
+        }
+      },
+      "messageId": "77aeeb38-dccb-4201-904d-065ed35a93ec"
+    },
+    "version": 1
+  },
   "12b0072a-a446-4a23-ac7e-ad5ebd9ae9aa": {
     "content": {
       "blocks": [
@@ -792,6 +917,38 @@
         }
       },
       "messageId": "8d2883fd-2713-4cd4-adce-0a03e6bd0543"
+    },
+    "version": 1
+  },
+  "1809700f-7c61-47f1-abf6-b257ec5facc8": {
+    "content": {
+      "blocks": [
+        {
+          "text": "frame-based/\n│\n├── shared/\n│   └── only genuinely family-shared things\n│\n├── template-01/\n│   ├── frame/\n│   ├── icons/\n│   ├── content layout\n│   ├── photo placement\n│   ├── geometry\n│   └── spacing/padding\n│\n└── template-02/\n    ├── frame/\n    ├── icons/\n    ├── content layout\n    ├── photo placement\n    ├── geometry\n    └── spacing/padding",
+          "type": "code-block"
+        }
+      ],
+      "version": 1
+    },
+    "id": "1809700f-7c61-47f1-abf6-b257ec5facc8",
+    "metadata": {
+      "createdAt": 1790140046878,
+      "selectedText": "frame-based/\n│\n├── shared/\n│   └── only genuinely family-shared things\n│\n├── template-01/\n│   ├── frame/\n│   ├── icons/\n│   ├── content layout\n│   ├── photo placement\n│   ├── geometry\n│   └── spacing/padding\n│\n└── template-02/\n    ├── frame/\n    ├── icons/\n    ├── content layout\n    ├── photo placement\n    ├── geometry\n    └── spacing/padding",
+      "tags": [
+        "mbb"
+      ]
+    },
+    "scope": "chatgpt:6ab200f2-26d4-83ee-8b1c-a82937b51e9a",
+    "searchText": "frame-based/ │ ├── shared/ │ └── only genuinely family-shared things │ ├── template-01/ │ ├── frame/ │ ├── icons/ │ ├── content layout │ ├── photo placement │ ├── geometry │ └── spacing/padding │ └── template-02/ ├── frame/ ├── icons/ ├── content layout ├── photo placement ├── geometry └── spacing/padding",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset-code-aware",
+        "value": {
+          "end": 3719,
+          "start": 3375
+        }
+      },
+      "messageId": "67ba794f-b203-43f4-be3b-6a1d6cf8a133"
     },
     "version": 1
   },
@@ -1131,6 +1288,43 @@
     },
     "version": 1
   },
+  "1f2450ba-b8d9-41d7-8c12-daafb87f033f": {
+    "content": {
+      "blocks": [
+        {
+          "inlines": [
+            {
+              "text": "అవును. మీరు అనుకుంటున్నది fundamentally correct. కానీ ఒక చిన్న nuance ఉంది: client-side translation అంటే తప్పనిసరిగా SEO fail అవుతుంది అని absoluteగా చెప్పకూడదు. మన కొత్త architecture goalsతో compare చేస్తే మాత్రం అది inferior approach.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "version": 1
+    },
+    "id": "1f2450ba-b8d9-41d7-8c12-daafb87f033f",
+    "metadata": {
+      "createdAt": 1789015800769,
+      "selectedText": "అవును. మీరు అనుకుంటున్నది fundamentally correct. కానీ ఒక చిన్న nuance ఉంది: client-side translation అంటే తప్పనిసరిగా SEO fail అవుతుంది అని absoluteగా చెప్పకూడదు. మన కొత్త architecture goalsతో compare చేస్తే మాత్రం అది inferior approach.",
+      "tags": [
+        "meanings"
+      ]
+    },
+    "scope": "chatgpt:6a9bc9f8-b620-83ee-823e-7bcb535dd978",
+    "searchText": "అవును. మీరు అనుకుంటున్నది fundamentally correct. కానీ ఒక చిన్న nuance ఉంది: client-side translation అంటే తప్పనిసరిగా SEO fail అవుతుంది అని absoluteగా చెప్పకూడదు. మన కొత్త architecture goalsతో compare చేస్తే మాత్రం అది inferior approach.",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset-code-aware",
+        "value": {
+          "end": 236,
+          "start": 0
+        }
+      },
+      "messageId": "ab84136e-435a-4500-b7a7-b56e8f0e670a"
+    },
+    "version": 1
+  },
   "1f897fa7-8078-4321-9623-dfbb4528cf0b": {
     "content": {
       "blocks": [
@@ -1250,6 +1444,57 @@
         }
       },
       "messageId": "6f503724-5e1e-4fef-916d-e3bb44478b2d"
+    },
+    "version": 1
+  },
+  "29839644-e80e-46ae-89f0-ef3b4f47a824": {
+    "content": {
+      "blocks": [
+        {
+          "inlines": [
+            {
+              "text": "4. One final \"sticky note\" diagram",
+              "type": "text"
+            }
+          ],
+          "level": 3,
+          "type": "heading"
+        },
+        {
+          "inlines": [
+            {
+              "text": "If you only remember one thing, save this:",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "text": "                 NEXT.JS SERVER COMPONENT\n                           │\n                           │\n                    WHERE can it run?\n                           │\n                         SERVER\n                           │\n                           ▼\n                    WHEN does it run?\n                           │\n             ┌─────────────┴─────────────┐\n             │                           │\n           STATIC                      DYNAMIC\n             │                           │\n             ▼                           ▼\n        BUILD TIME                  REQUEST TIME\n             │                           │\n             ▼                           ▼\n       PRE-RENDERED                  SERVER RENDER\n       OUTPUT STORED                 FOR REQUEST\n             │                           │\n             └─────────────┬─────────────┘\n                           │\n                           ▼\n                       BROWSER\n                  Client Components\n                    run/hydrate here",
+          "type": "code-block"
+        }
+      ],
+      "version": 1
+    },
+    "id": "29839644-e80e-46ae-89f0-ef3b4f47a824",
+    "metadata": {
+      "createdAt": 1789036370625,
+      "selectedText": "4. One final \"sticky note\" diagram\nIf you only remember one thing, save this:\n\n                 NEXT.JS SERVER COMPONENT\n                           │\n                           │\n                    WHERE can it run?\n                           │\n                         SERVER\n                           │\n                           ▼\n                    WHEN does it run?\n                           │\n             ┌─────────────┴─────────────┐\n             │                           │\n           STATIC                      DYNAMIC\n             │                           │\n             ▼                           ▼\n        BUILD TIME                  REQUEST TIME\n             │                           │\n             ▼                           ▼\n       PRE-RENDERED                  SERVER RENDER\n       OUTPUT STORED                 FOR REQUEST\n             │                           │\n             └─────────────┬─────────────┘\n                           │\n                           ▼\n                       BROWSER\n                  Client Components\n                    run/hydrate here",
+      "tags": [
+        "mbb"
+      ]
+    },
+    "scope": "chatgpt:6a9bc9f8-b620-83ee-823e-7bcb535dd978",
+    "searchText": "4. One final \"sticky note\" diagram If you only remember one thing, save this: NEXT.JS SERVER COMPONENT │ │ WHERE can it run? │ SERVER │ ▼ WHEN does it run? │ ┌─────────────┴─────────────┐ │ │ STATIC DYNAMIC │ │ ▼ ▼ BUILD TIME REQUEST TIME │ │ ▼ ▼ PRE-RENDERED SERVER RENDER OUTPUT STORED FOR REQUEST │ │ └─────────────┬─────────────┘ │ ▼ BROWSER Client Components run/hydrate here",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset-code-aware",
+        "value": {
+          "end": 6890,
+          "start": 5787
+        }
+      },
+      "messageId": "0910e0d7-d8f2-4600-9888-868dff59cbc8"
     },
     "version": 1
   },
@@ -1529,6 +1774,75 @@
     },
     "version": 1
   },
+  "2b6778d7-2d03-4b68-847d-2671617d7e82": {
+    "content": {
+      "blocks": [
+        {
+          "text": "                    Biodata data\n                         │\n              ┌──────────┴──────────┐\n              │                     │\n          Template 01           Template 02\n              │                     │\n       own document/layout    own document/layout\n              │                     │\n       own frame geometry      own frame geometry\n       own spacing             own spacing\n       own photo placement     own photo placement",
+          "type": "code-block"
+        }
+      ],
+      "version": 1
+    },
+    "id": "2b6778d7-2d03-4b68-847d-2671617d7e82",
+    "metadata": {
+      "createdAt": 1790136205229,
+      "selectedText": "                    Biodata data\n                         │\n              ┌──────────┴──────────┐\n              │                     │\n          Template 01           Template 02\n              │                     │\n       own document/layout    own document/layout\n              │                     │\n       own frame geometry      own frame geometry\n       own spacing             own spacing\n       own photo placement     own photo placement",
+      "tags": [
+        "mbb"
+      ]
+    },
+    "scope": "chatgpt:6ab200f2-26d4-83ee-8b1c-a82937b51e9a",
+    "searchText": "Biodata data │ ┌──────────┴──────────┐ │ │ Template 01 Template 02 │ │ own document/layout own document/layout │ │ own frame geometry own frame geometry own spacing own spacing own photo placement own photo placement",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset-code-aware",
+        "value": {
+          "end": 2832,
+          "start": 2383
+        }
+      },
+      "messageId": "0a6c695b-906b-4e39-96de-7860fb527871"
+    },
+    "version": 1
+  },
+  "2c5b2615-954e-40a2-a836-3faa03b02dcd": {
+    "content": {
+      "blocks": [
+        {
+          "inlines": [
+            {
+              "text": "Buttonకి Google Analytics గురించి తెలియదు.\n\nButtonకి Own Analytics గురించి కూడా తెలియదు.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "version": 1
+    },
+    "id": "2c5b2615-954e-40a2-a836-3faa03b02dcd",
+    "metadata": {
+      "createdAt": 1789126354100,
+      "selectedText": "Buttonకి Google Analytics గురించి తెలియదు.\nButtonకి Own Analytics గురించి కూడా తెలియదు.",
+      "tags": [
+        "meanings"
+      ]
+    },
+    "scope": "chatgpt:6a9bc9f8-b620-83ee-823e-7bcb535dd978",
+    "searchText": "Buttonకి Google Analytics గురించి తెలియదు. Buttonకి Own Analytics గురించి కూడా తెలియదు.",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset-code-aware",
+        "value": {
+          "end": 1007,
+          "start": 920
+        }
+      },
+      "messageId": "8f911570-0bff-402b-8e98-502560d2e5ce"
+    },
+    "version": 1
+  },
   "2eb9eb76-44ce-40a6-8d88-816257fd917c": {
     "content": {
       "blocks": [
@@ -1567,6 +1881,47 @@
         }
       },
       "messageId": "64b47eb9-9cde-4351-8d51-df6530684bdc"
+    },
+    "version": 1
+  },
+  "2f5fbe25-1fb5-4cf2-9565-97e25d35b53c": {
+    "content": {
+      "blocks": [
+        {
+          "inlines": [
+            {
+              "text": "మన final understanding:",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "text": "User selects Telugu\n        ↓\n/te navigation\n        ↓\nServer renders /te document\n        ↓\ntranslate(\"te\", key) → Serverలో\n        ↓\nHeader / sections server-render\n        ↓\nComplete Telugu HTML document\n        ↓\nBrowser\n        ↓\nClient Components hydrate\n        ↓\nInteractions work",
+          "type": "code-block"
+        }
+      ],
+      "version": 1
+    },
+    "id": "2f5fbe25-1fb5-4cf2-9565-97e25d35b53c",
+    "metadata": {
+      "createdAt": 1789038721186,
+      "selectedText": "మన final understanding:\n\nUser selects Telugu\n        ↓\n/te navigation\n        ↓\nServer renders /te document\n        ↓\ntranslate(\"te\", key) → Serverలో\n        ↓\nHeader / sections server-render\n        ↓\nComplete Telugu HTML document\n        ↓\nBrowser\n        ↓\nClient Components hydrate\n        ↓\nInteractions work",
+      "tags": [
+        "nextjs ssg"
+      ]
+    },
+    "scope": "chatgpt:6a9bc9f8-b620-83ee-823e-7bcb535dd978",
+    "searchText": "మన final understanding: User selects Telugu ↓ /te navigation ↓ Server renders /te document ↓ translate(\"te\", key) → Serverలో ↓ Header / sections server-render ↓ Complete Telugu HTML document ↓ Browser ↓ Client Components hydrate ↓ Interactions work",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset-code-aware",
+        "value": {
+          "end": 508,
+          "start": 196
+        }
+      },
+      "messageId": "6df0f962-0adc-41bb-bbb5-fb8667200119"
     },
     "version": 1
   },
@@ -1650,6 +2005,140 @@
         }
       },
       "messageId": "0fdfdfc6-8218-42e4-9a45-601f8321229f"
+    },
+    "version": 1
+  },
+  "31338c9e-6f3b-4a1f-96c7-e273fefebb43": {
+    "content": {
+      "blocks": [
+        {
+          "inlines": [
+            {
+              "text": "8. Developmentలో మాత్రం కొంచెం different",
+              "type": "text"
+            }
+          ],
+          "level": 1,
+          "type": "heading"
+        },
+        {
+          "inlines": [
+            {
+              "text": "మీకు development గురించి doubt ఉండటం natural.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "text": "next dev",
+              "type": "code"
+            },
+            {
+              "text": "లో static production build behaviorని exactly expect చేయకూడదు.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "text": "Developmentలో:",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "text": "npm run dev\n\n/browser request\n      ↓\nNext dev server\n      ↓\nServer Components execute\n      ↓\ntranslate(locale, key)\n      ↓\nHTML/RSC response",
+          "type": "code-block"
+        },
+        {
+          "inlines": [
+            {
+              "text": "అంటే developmentలో మీరు ",
+              "type": "text"
+            },
+            {
+              "text": "/te",
+              "type": "code"
+            },
+            {
+              "text": "కి వెళ్లినప్పుడు translation functions execute అవుతున్నట్టు కనిపించవచ్చు.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "text": "అది development convenience / dev server behavior.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "text": "Production build:",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "text": "npm run build\n\n/te\n ↓\ngenerate static output\n ↓\nTelugu HTML",
+          "type": "code-block"
+        },
+        {
+          "inlines": [
+            {
+              "text": "అయిన తర్వాత production serve సమయంలో:",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "text": "user → /te\n       ↓\nalready-generated output",
+          "type": "code-block"
+        },
+        {
+          "inlines": [
+            {
+              "text": "అనే model.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "version": 1
+    },
+    "id": "31338c9e-6f3b-4a1f-96c7-e273fefebb43",
+    "metadata": {
+      "createdAt": 1789016451981,
+      "selectedText": "8. Developmentలో మాత్రం కొంచెం different\nమీకు development గురించి doubt ఉండటం natural.\n\nnext devలో static production build behaviorని exactly expect చేయకూడదు.\n\nDevelopmentలో:\n\nnpm run dev\n\n/browser request\n      ↓\nNext dev server\n      ↓\nServer Components execute\n      ↓\ntranslate(locale, key)\n      ↓\nHTML/RSC response\nఅంటే developmentలో మీరు /teకి వెళ్లినప్పుడు translation functions execute అవుతున్నట్టు కనిపించవచ్చు.\n\nఅది development convenience / dev server behavior.\n\nProduction build:\n\nnpm run build\n\n/te\n ↓\ngenerate static output\n ↓\nTelugu HTML\nఅయిన తర్వాత production serve సమయంలో:\n\nuser → /te\n       ↓\nalready-generated output\nఅనే model.",
+      "tags": [
+        "mbb"
+      ]
+    },
+    "scope": "chatgpt:6a9bc9f8-b620-83ee-823e-7bcb535dd978",
+    "searchText": "8. Developmentలో మాత్రం కొంచెం different మీకు development గురించి doubt ఉండటం natural. next devలో static production build behaviorని exactly expect చేయకూడదు. Developmentలో: npm run dev /browser request ↓ Next dev server ↓ Server Components execute ↓ translate(locale, key) ↓ HTML/RSC response అంటే developmentలో మీరు /teకి వెళ్లినప్పుడు translation functions execute అవుతున్నట్టు కనిపించవచ్చు. అది development convenience / dev server behavior. Production build: npm run build /te ↓ generate static output ↓ Telugu HTML అయిన తర్వాత production serve సమయంలో: user → /te ↓ already-generated output అనే model.",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset-code-aware",
+        "value": {
+          "end": 5265,
+          "start": 4625
+        }
+      },
+      "messageId": "41c66a0d-2a44-48c4-b96f-5014a28ee2b3"
     },
     "version": 1
   },
@@ -3671,6 +4160,38 @@
     },
     "version": 1
   },
+  "3c67e6a2-e791-4c19-bf84-dcd63af9713a": {
+    "content": {
+      "blocks": [
+        {
+          "text": "Biodata Rendering Family\n└── Frame-based\n    │\n    ├── Template 01\n    │   ├── Frame\n    │   ├── Content Layout   ← template-owned\n    │   ├── Photo Placement\n    │   ├── Section Geometry\n    │   └── Spacing/Padding\n    │\n    └── Template 02\n        ├── Frame\n        ├── Content Layout   ← template-owned\n        ├── Photo Placement\n        ├── Section Geometry\n        └── Spacing/Padding",
+          "type": "code-block"
+        }
+      ],
+      "version": 1
+    },
+    "id": "3c67e6a2-e791-4c19-bf84-dcd63af9713a",
+    "metadata": {
+      "createdAt": 1790100584837,
+      "selectedText": "Biodata Rendering Family\n└── Frame-based\n    │\n    ├── Template 01\n    │   ├── Frame\n    │   ├── Content Layout   ← template-owned\n    │   ├── Photo Placement\n    │   ├── Section Geometry\n    │   └── Spacing/Padding\n    │\n    └── Template 02\n        ├── Frame\n        ├── Content Layout   ← template-owned\n        ├── Photo Placement\n        ├── Section Geometry\n        └── Spacing/Padding",
+      "tags": [
+        "mbb"
+      ]
+    },
+    "scope": "chatgpt:6ab200f2-26d4-83ee-8b1c-a82937b51e9a",
+    "searchText": "Biodata Rendering Family └── Frame-based │ ├── Template 01 │ ├── Frame │ ├── Content Layout ← template-owned │ ├── Photo Placement │ ├── Section Geometry │ └── Spacing/Padding │ └── Template 02 ├── Frame ├── Content Layout ← template-owned ├── Photo Placement ├── Section Geometry └── Spacing/Padding",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset-code-aware",
+        "value": {
+          "end": 596,
+          "start": 206
+        }
+      },
+      "messageId": "0a6c695b-906b-4e39-96de-7860fb527871"
+    },
+    "version": 1
+  },
   "479dfc7d-7093-4088-995d-145f0768da58": {
     "content": {
       "blocks": [
@@ -3710,6 +4231,43 @@
         }
       },
       "messageId": "f7cef346-85b6-4a4f-92aa-2ca70d4f0d4b"
+    },
+    "version": 1
+  },
+  "4e8e42db-1504-402e-89c6-53307c957694": {
+    "content": {
+      "blocks": [
+        {
+          "inlines": [
+            {
+              "text": "inferior approach.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "version": 1
+    },
+    "id": "4e8e42db-1504-402e-89c6-53307c957694",
+    "metadata": {
+      "createdAt": 1789015793162,
+      "selectedText": "inferior approach.",
+      "tags": [
+        "meanings"
+      ]
+    },
+    "scope": "chatgpt:6a9bc9f8-b620-83ee-823e-7bcb535dd978",
+    "searchText": "inferior approach.",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset-code-aware",
+        "value": {
+          "end": 236,
+          "start": 218
+        }
+      },
+      "messageId": "ab84136e-435a-4500-b7a7-b56e8f0e670a"
     },
     "version": 1
   },
@@ -4036,6 +4594,43 @@
         }
       },
       "messageId": "daf2f3f3-8bce-48cb-9b63-9485f83e9546"
+    },
+    "version": 1
+  },
+  "5eb25223-17e8-424f-8c4f-27135a5e3bb9": {
+    "content": {
+      "blocks": [
+        {
+          "inlines": [
+            {
+              "text": "మన applicationకి template definitions అన్ని pagesలో upfront అవసరం లేదు.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "version": 1
+    },
+    "id": "5eb25223-17e8-424f-8c4f-27135a5e3bb9",
+    "metadata": {
+      "createdAt": 1789911543770,
+      "selectedText": "మన applicationకి template definitions అన్ని pagesలో upfront అవసరం లేదు.",
+      "tags": [
+        "meanings"
+      ]
+    },
+    "scope": "chatgpt:6aae6a62-0acc-83ee-89d5-2a51cc432214",
+    "searchText": "మన applicationకి template definitions అన్ని pagesలో upfront అవసరం లేదు.",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset-code-aware",
+        "value": {
+          "end": 2560,
+          "start": 2489
+        }
+      },
+      "messageId": "f2dba32d-4b07-4411-b7d6-7b38de3382aa"
     },
     "version": 1
   },
@@ -15370,6 +15965,43 @@
     },
     "version": 1
   },
+  "86e9273e-6bce-46f1-b62c-77372694da54": {
+    "content": {
+      "blocks": [
+        {
+          "inlines": [
+            {
+              "text": "Repository source tree లోనే architecture యొక్క physical skeleton కావాలి.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "version": 1
+    },
+    "id": "86e9273e-6bce-46f1-b62c-77372694da54",
+    "metadata": {
+      "createdAt": 1790136769158,
+      "selectedText": "Repository source tree లోనే architecture యొక్క physical skeleton కావాలి.",
+      "tags": [
+        "meanings"
+      ]
+    },
+    "scope": "chatgpt:6ab200f2-26d4-83ee-8b1c-a82937b51e9a",
+    "searchText": "Repository source tree లోనే architecture యొక్క physical skeleton కావాలి.",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset-code-aware",
+        "value": {
+          "end": 174,
+          "start": 102
+        }
+      },
+      "messageId": "67ba794f-b203-43f4-be3b-6a1d6cf8a133"
+    },
+    "version": 1
+  },
   "8b98a77d-7789-4504-b676-107bdacd5b0d": {
     "content": {
       "blocks": [
@@ -15894,6 +16526,46 @@
     },
     "version": 1
   },
+  "9397d573-1822-4d3c-af57-c8d424b0a07d": {
+    "content": {
+      "blocks": [
+        {
+          "items": [
+            [
+              {
+                "text": "content మీద visual attention steal చేయకూడదు",
+                "type": "text"
+              }
+            ]
+          ],
+          "kind": "unordered",
+          "type": "list"
+        }
+      ],
+      "version": 1
+    },
+    "id": "9397d573-1822-4d3c-af57-c8d424b0a07d",
+    "metadata": {
+      "createdAt": 1789833767033,
+      "selectedText": "content మీద visual attention steal చేయకూడదు",
+      "tags": [
+        "meanings"
+      ]
+    },
+    "scope": "chatgpt:6aae6a62-0acc-83ee-89d5-2a51cc432214",
+    "searchText": "content మీద visual attention steal చేయకూడదు",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset-code-aware",
+        "value": {
+          "end": 717,
+          "start": 674
+        }
+      },
+      "messageId": "58cd083f-c6cb-4154-ba33-31ef9a459c6d"
+    },
+    "version": 1
+  },
   "9a16660e-bb64-4f1a-989a-7f44a6719331": {
     "content": {
       "blocks": [
@@ -16036,6 +16708,43 @@
         }
       },
       "messageId": "0a36af1f-b739-4c9a-8d7b-03e9f663506f"
+    },
+    "version": 1
+  },
+  "aa558b30-4dcc-466f-8205-3353ebbd0471": {
+    "content": {
+      "blocks": [
+        {
+          "inlines": [
+            {
+              "text": "event queue",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "version": 1
+    },
+    "id": "aa558b30-4dcc-466f-8205-3353ebbd0471",
+    "metadata": {
+      "createdAt": 1789393344371,
+      "selectedText": "event queue",
+      "tags": [
+        "meanings"
+      ]
+    },
+    "scope": "chatgpt:6aa6d090-f4a4-83ee-8864-1818c6655d11",
+    "searchText": "event queue",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset-code-aware",
+        "value": {
+          "end": 667,
+          "start": 656
+        }
+      },
+      "messageId": "83beb407-142c-42c2-b541-ac100670086a"
     },
     "version": 1
   },
@@ -16534,6 +17243,99 @@
     },
     "version": 1
   },
+  "b5e92383-6585-46ae-a4ca-549a985bf4c8": {
+    "content": {
+      "blocks": [
+        {
+          "inlines": [
+            {
+              "text": "Next.jsలో Client Component:",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "items": [
+            [
+              {
+                "text": "\nమొదట serverలో HTML కోసం render అవుతుంది\n",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "\nతర్వాత browserలో hydrate అవుతుంది, interactions కోసం.",
+                "type": "text"
+              }
+            ]
+          ],
+          "kind": "unordered",
+          "type": "list"
+        }
+      ],
+      "version": 1
+    },
+    "id": "b5e92383-6585-46ae-a4ca-549a985bf4c8",
+    "metadata": {
+      "createdAt": 1789038224114,
+      "selectedText": "Next.jsలో Client Component:\n\nమొదట serverలో HTML కోసం render అవుతుంది\n\nతర్వాత browserలో hydrate అవుతుంది, interactions కోసం.",
+      "tags": [
+        "nextjs ssg"
+      ]
+    },
+    "scope": "chatgpt:6a9bc9f8-b620-83ee-823e-7bcb535dd978",
+    "searchText": "Next.jsలో Client Component: మొదట serverలో HTML కోసం render అవుతుంది తర్వాత browserలో hydrate అవుతుంది, interactions కోసం.",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset-code-aware",
+        "value": {
+          "end": 672,
+          "start": 547
+        }
+      },
+      "messageId": "60c6c006-ec58-4b6f-9df1-8f9a6640b8f9"
+    },
+    "version": 1
+  },
+  "b79f8ce9-4ae9-4a31-8ae9-056900f2c2e0": {
+    "content": {
+      "blocks": [
+        {
+          "inlines": [
+            {
+              "text": "ఒక analogy",
+              "type": "text"
+            }
+          ],
+          "level": 1,
+          "type": "heading"
+        }
+      ],
+      "version": 1
+    },
+    "id": "b79f8ce9-4ae9-4a31-8ae9-056900f2c2e0",
+    "metadata": {
+      "createdAt": 1789067395279,
+      "selectedText": "ఒక analogy",
+      "tags": [
+        "meanings"
+      ]
+    },
+    "scope": "chatgpt:6a9bc9f8-b620-83ee-823e-7bcb535dd978",
+    "searchText": "ఒక analogy",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset-code-aware",
+        "value": {
+          "end": 21058,
+          "start": 21048
+        }
+      },
+      "messageId": "e6abb472-fb5d-437d-97b6-2f526c4eb885"
+    },
+    "version": 1
+  },
   "b7b90691-d71f-4238-841d-39364a7fe4c1": {
     "content": {
       "blocks": [
@@ -16779,6 +17581,43 @@
         }
       },
       "messageId": "3939de73-1351-4aa4-9f37-aa737cb96ca6"
+    },
+    "version": 1
+  },
+  "c1e961bc-4460-4a14-8f5b-7d541246fde0": {
+    "content": {
+      "blocks": [
+        {
+          "inlines": [
+            {
+              "text": "But after 6–8 prompts, there is a real risk that the implementation has drifted.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "version": 1
+    },
+    "id": "c1e961bc-4460-4a14-8f5b-7d541246fde0",
+    "metadata": {
+      "createdAt": 1789491359042,
+      "selectedText": "But after 6–8 prompts, there is a real risk that the implementation has drifted.",
+      "tags": [
+        "meanings"
+      ]
+    },
+    "scope": "chatgpt:6aa71ac2-2158-83e8-8d96-aab7b1c764d3",
+    "searchText": "But after 6–8 prompts, there is a real risk that the implementation has drifted.",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset-code-aware",
+        "value": {
+          "end": 996,
+          "start": 916
+        }
+      },
+      "messageId": "821172fe-803f-4f5e-a846-9b3d9cdaafba"
     },
     "version": 1
   },
@@ -17043,6 +17882,48 @@
     },
     "version": 1
   },
+  "cfada4e9-9e41-472d-8182-5cf49c597db5": {
+    "content": {
+      "blocks": [
+        {
+          "inlines": [
+            {
+              "text": "7. Final architecture ideally ఇలా",
+              "type": "text"
+            }
+          ],
+          "level": 1,
+          "type": "heading"
+        },
+        {
+          "text": "                    TEMPLATE IMPLEMENTATION\n                    ┌───────────────────────┐\n                    │ Template 01           │\n                    │ Document              │\n                    │ View Model            │\n                    │ Visual Config         │\n                    │ CSS                   │\n                    │ Assets                │\n                    └───────────┬───────────┘\n                                │\n                         Build-time capture\n                                │\n                                ▼\n                    ┌───────────────────────┐\n                    │ Generated AVIF        │\n                    │ public/generated/     │\n                    └───────────┬───────────┘\n                                │\n              ┌─────────────────┼─────────────────┐\n              ▼                 ▼                 ▼\n          Homepage         Language pages    Religion pages\n              │                 │                 │\n              └──────────── image only ──────────┘\n\n\n                         FUTURE EDITOR\n                              │\n                              ▼\n                     Template implementation\n                              │\n                              ▼\n                       Live browser preview\n                              │\n                              ▼\n                         Runtime PDF",
+          "type": "code-block"
+        }
+      ],
+      "version": 1
+    },
+    "id": "cfada4e9-9e41-472d-8182-5cf49c597db5",
+    "metadata": {
+      "createdAt": 1789969369785,
+      "selectedText": "7. Final architecture ideally ఇలా\n                    TEMPLATE IMPLEMENTATION\n                    ┌───────────────────────┐\n                    │ Template 01           │\n                    │ Document              │\n                    │ View Model            │\n                    │ Visual Config         │\n                    │ CSS                   │\n                    │ Assets                │\n                    └───────────┬───────────┘\n                                │\n                         Build-time capture\n                                │\n                                ▼\n                    ┌───────────────────────┐\n                    │ Generated AVIF        │\n                    │ public/generated/     │\n                    └───────────┬───────────┘\n                                │\n              ┌─────────────────┼─────────────────┐\n              ▼                 ▼                 ▼\n          Homepage         Language pages    Religion pages\n              │                 │                 │\n              └──────────── image only ──────────┘\n\n\n                         FUTURE EDITOR\n                              │\n                              ▼\n                     Template implementation\n                              │\n                              ▼\n                       Live browser preview\n                              │\n                              ▼\n                         Runtime PDF",
+      "tags": [
+        "mbb"
+      ]
+    },
+    "scope": "chatgpt:6aae6a62-0acc-83ee-89d5-2a51cc432214",
+    "searchText": "7. Final architecture ideally ఇలా TEMPLATE IMPLEMENTATION ┌───────────────────────┐ │ Template 01 │ │ Document │ │ View Model │ │ Visual Config │ │ CSS │ │ Assets │ └───────────┬───────────┘ │ Build-time capture │ ▼ ┌───────────────────────┐ │ Generated AVIF │ │ public/generated/ │ └───────────┬───────────┘ │ ┌─────────────────┼─────────────────┐ ▼ ▼ ▼ Homepage Language pages Religion pages │ │ │ └──────────── image only ──────────┘ FUTURE EDITOR │ ▼ Template implementation │ ▼ Live browser preview │ ▼ Runtime PDF",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset-code-aware",
+        "value": {
+          "end": 5269,
+          "start": 3834
+        }
+      },
+      "messageId": "4b9e8bd2-db10-47ec-b785-6f2f6d723fe3"
+    },
+    "version": 1
+  },
   "d46e0ab6-c8ce-48ef-8e46-9ecad85e231b": {
     "content": {
       "blocks": [
@@ -17260,6 +18141,88 @@
         }
       },
       "messageId": "b49879a5-8505-4d0c-bfa0-a5151c5a1091"
+    },
+    "version": 1
+  },
+  "d8630adc-3258-4b4b-94a3-884744856f9a": {
+    "content": {
+      "blocks": [
+        {
+          "text": "src/\n├── shared/                         ← truly application-wide\n│   └── ...                          ← things shared by all rendering families/features\n│\n├── rendering-families/\n│   ├── frame-based/\n│   │   ├── shared/                 ← shared only by frame-based templates\n│   │   │   ├── fonts/              ← if fonts are only frame-based\n│   │   │   ├── photo/              ← common rectangular biodata photo behavior\n│   │   │   └── ...\n│   │   │\n│   │   ├── template-01/\n│   │   │   ├── frame/\n│   │   │   ├── icons/\n│   │   │   └── ...\n│   │   │\n│   │   └── template-02/\n│   │       ├── frame/\n│   │       ├── icons/\n│   │       └── ...\n│   │\n│   └── background-based/\n│       ├── shared/                 ← only when evidence requires it\n│       └── ...\n│\n└── ...",
+          "type": "code-block"
+        }
+      ],
+      "version": 1
+    },
+    "id": "d8630adc-3258-4b4b-94a3-884744856f9a",
+    "metadata": {
+      "createdAt": 1790136270277,
+      "selectedText": "src/\n├── shared/                         ← truly application-wide\n│   └── ...                          ← things shared by all rendering families/features\n│\n├── rendering-families/\n│   ├── frame-based/\n│   │   ├── shared/                 ← shared only by frame-based templates\n│   │   │   ├── fonts/              ← if fonts are only frame-based\n│   │   │   ├── photo/              ← common rectangular biodata photo behavior\n│   │   │   └── ...\n│   │   │\n│   │   ├── template-01/\n│   │   │   ├── frame/\n│   │   │   ├── icons/\n│   │   │   └── ...\n│   │   │\n│   │   └── template-02/\n│   │       ├── frame/\n│   │       ├── icons/\n│   │       └── ...\n│   │\n│   └── background-based/\n│       ├── shared/                 ← only when evidence requires it\n│       └── ...\n│\n└── ...",
+      "tags": [
+        "mbb"
+      ]
+    },
+    "scope": "chatgpt:6ab200f2-26d4-83ee-8b1c-a82937b51e9a",
+    "searchText": "src/ ├── shared/ ← truly application-wide │ └── ... ← things shared by all rendering families/features │ ├── rendering-families/ │ ├── frame-based/ │ │ ├── shared/ ← shared only by frame-based templates │ │ │ ├── fonts/ ← if fonts are only frame-based │ │ │ ├── photo/ ← common rectangular biodata photo behavior │ │ │ └── ... │ │ │ │ │ ├── template-01/ │ │ │ ├── frame/ │ │ │ ├── icons/ │ │ │ └── ... │ │ │ │ │ └── template-02/ │ │ ├── frame/ │ │ ├── icons/ │ │ └── ... │ │ │ └── background-based/ │ ├── shared/ ← only when evidence requires it │ └── ... │ └── ...",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset-code-aware",
+        "value": {
+          "end": 964,
+          "start": 192
+        }
+      },
+      "messageId": "ed646706-131d-4d28-8391-c4208fc3f6d0"
+    },
+    "version": 1
+  },
+  "db61d5cc-47ec-4880-a4c2-b993ca84955a": {
+    "content": {
+      "blocks": [
+        {
+          "inlines": [
+            {
+              "text": "మన architecture:",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "text": "Route\n ↓\nLocale\n ↓\nServer\n ↓\ntranslate\n ↓\nHTML / Client island props",
+          "type": "code-block"
+        },
+        {
+          "inlines": [
+            {
+              "text": "అదే ఉంటుంది.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "version": 1
+    },
+    "id": "db61d5cc-47ec-4880-a4c2-b993ca84955a",
+    "metadata": {
+      "createdAt": 1789015213623,
+      "selectedText": "మన architecture:\n\nRoute\n ↓\nLocale\n ↓\nServer\n ↓\ntranslate\n ↓\nHTML / Client island props\nఅదే ఉంటుంది.\n\n",
+      "tags": [
+        "mbb"
+      ]
+    },
+    "scope": "chatgpt:6a9bc9f8-b620-83ee-823e-7bcb535dd978",
+    "searchText": "మన architecture: Route ↓ Locale ↓ Server ↓ translate ↓ HTML / Client island props అదే ఉంటుంది.",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset-code-aware",
+        "value": {
+          "end": 4528,
+          "start": 4429
+        }
+      },
+      "messageId": "77aeeb38-dccb-4201-904d-065ed35a93ec"
     },
     "version": 1
   },
@@ -17608,6 +18571,75 @@
     },
     "version": 1
   },
+  "eb3418e5-44ce-4216-82c6-f7cb7fb256c7": {
+    "content": {
+      "blocks": [
+        {
+          "inlines": [
+            {
+              "text": "Repository source tree లోనే architecture యొక్క physical skeleton కావాలి.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "version": 1
+    },
+    "id": "eb3418e5-44ce-4216-82c6-f7cb7fb256c7",
+    "metadata": {
+      "createdAt": 1790136761203,
+      "selectedText": "Repository source tree లోనే architecture యొక్క physical skeleton కావాలి.",
+      "tags": [
+        "meanings"
+      ]
+    },
+    "scope": "chatgpt:6ab200f2-26d4-83ee-8b1c-a82937b51e9a",
+    "searchText": "Repository source tree లోనే architecture యొక్క physical skeleton కావాలి.",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset-code-aware",
+        "value": {
+          "end": 174,
+          "start": 102
+        }
+      },
+      "messageId": "67ba794f-b203-43f4-be3b-6a1d6cf8a133"
+    },
+    "version": 1
+  },
+  "ebb9da46-7706-4c30-a83f-21e38579c51d": {
+    "content": {
+      "blocks": [
+        {
+          "text": "island props",
+          "type": "code-block"
+        }
+      ],
+      "version": 1
+    },
+    "id": "ebb9da46-7706-4c30-a83f-21e38579c51d",
+    "metadata": {
+      "createdAt": 1789015230052,
+      "selectedText": "island props",
+      "tags": [
+        "meanings"
+      ]
+    },
+    "scope": "chatgpt:6a9bc9f8-b620-83ee-823e-7bcb535dd978",
+    "searchText": "island props",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset-code-aware",
+        "value": {
+          "end": 4514,
+          "start": 4502
+        }
+      },
+      "messageId": "77aeeb38-dccb-4201-904d-065ed35a93ec"
+    },
+    "version": 1
+  },
   "ef465dde-32f3-4584-8110-1fe26350ba21": {
     "content": {
       "blocks": [
@@ -17654,6 +18686,38 @@
         }
       },
       "messageId": "64b47eb9-9cde-4351-8d51-df6530684bdc"
+    },
+    "version": 1
+  },
+  "f5721373-7cf3-4dda-876f-fa6a5e9cb96f": {
+    "content": {
+      "blocks": [
+        {
+          "text": "                    Document System\n                         │\n          ┌──────────────┼──────────────┐\n          │              │              │\n       Biodata      Wedding Invite   Digital Invite\n          │\n          │\n    Rendering Families\n          │\n     ┌────┴─────┐\n     │          │\n  Frame      Background\n  Based       Based\n     │          │\n T01 T02     Future T15",
+          "type": "code-block"
+        }
+      ],
+      "version": 1
+    },
+    "id": "f5721373-7cf3-4dda-876f-fa6a5e9cb96f",
+    "metadata": {
+      "createdAt": 1790096110557,
+      "selectedText": "                    Document System\n                         │\n          ┌──────────────┼──────────────┐\n          │              │              │\n       Biodata      Wedding Invite   Digital Invite\n          │\n          │\n    Rendering Families\n          │\n     ┌────┴─────┐\n     │          │\n  Frame      Background\n  Based       Based\n     │          │\n T01 T02     Future T15",
+      "tags": [
+        "mbb"
+      ]
+    },
+    "scope": "chatgpt:6ab28044-51ec-83e8-9922-d045d4b0977c",
+    "searchText": "Document System │ ┌──────────────┼──────────────┐ │ │ │ Biodata Wedding Invite Digital Invite │ │ Rendering Families │ ┌────┴─────┐ │ │ Frame Background Based Based │ │ T01 T02 Future T15",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset-code-aware",
+        "value": {
+          "end": 1209,
+          "start": 830
+        }
+      },
+      "messageId": "baecb7f0-d67e-4744-af76-460839bdd722"
     },
     "version": 1
   },
@@ -17708,6 +18772,51 @@
         }
       },
       "messageId": "e7a62044-c2f2-43df-bf95-afb88d91d96f"
+    },
+    "version": 1
+  },
+  "f66fd1e6-ea73-4c9b-87d5-c141729596eb": {
+    "content": {
+      "blocks": [
+        {
+          "inlines": [
+            {
+              "text": "అవును. ఇప్పుడు పూర్తిగా clear అయింది. మీరు గత కొన్ని messages నుంచి చెబుతున్నది ",
+              "type": "text"
+            },
+            {
+              "text": "docs",
+              "type": "code"
+            },
+            {
+              "text": " breadcrumb కాదు. Repository source tree లోనే architecture యొక్క physical skeleton కావాలి.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "version": 1
+    },
+    "id": "f66fd1e6-ea73-4c9b-87d5-c141729596eb",
+    "metadata": {
+      "createdAt": 1790136756769,
+      "selectedText": "అవును. ఇప్పుడు పూర్తిగా clear అయింది. మీరు గత కొన్ని messages నుంచి చెబుతున్నది docs breadcrumb కాదు. Repository source tree లోనే architecture యొక్క physical skeleton కావాలి.",
+      "tags": [
+        "meanings"
+      ]
+    },
+    "scope": "chatgpt:6ab200f2-26d4-83ee-8b1c-a82937b51e9a",
+    "searchText": "అవును. ఇప్పుడు పూర్తిగా clear అయింది. మీరు గత కొన్ని messages నుంచి చెబుతున్నది docs breadcrumb కాదు. Repository source tree లోనే architecture యొక్క physical skeleton కావాలి.",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset-code-aware",
+        "value": {
+          "end": 174,
+          "start": 0
+        }
+      },
+      "messageId": "67ba794f-b203-43f4-be3b-6a1d6cf8a133"
     },
     "version": 1
   },
@@ -17850,6 +18959,52 @@
     },
     "version": 1
   },
+  "fa18ac3a-f23a-4e21-ae43-831d3105a72d": {
+    "content": {
+      "blocks": [
+        {
+          "items": [
+            [
+              {
+                "text": "45 × 56.25 mm → కొంచెం మాత్రమే పెద్దది\n",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "\n48 × 60 mm → clearly పెద్దది",
+                "type": "text"
+              }
+            ]
+          ],
+          "kind": "unordered",
+          "type": "list"
+        }
+      ],
+      "version": 1
+    },
+    "id": "fa18ac3a-f23a-4e21-ae43-831d3105a72d",
+    "metadata": {
+      "createdAt": 1789988113664,
+      "selectedText": "45 × 56.25 mm → కొంచెం మాత్రమే పెద్దది\n\n48 × 60 mm → clearly పెద్దది",
+      "tags": [
+        "mbb"
+      ]
+    },
+    "scope": "chatgpt:6aae6a62-0acc-83ee-89d5-2a51cc432214",
+    "searchText": "45 × 56.25 mm → కొంచెం మాత్రమే పెద్దది 48 × 60 mm → clearly పెద్దది",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset",
+        "value": {
+          "end": 187,
+          "start": 118
+        }
+      },
+      "messageId": "c1050c7b-60f7-4c01-93a3-4745c9f82562"
+    },
+    "version": 1
+  },
   "fe90c73a-86cd-4cf9-9404-1d7ca518e433": {
     "content": {
       "blocks": [
@@ -17925,6 +19080,88 @@
         }
       },
       "messageId": "6499fe33-cddd-49c2-bc4c-cc57ba4bc1f6"
+    },
+    "version": 1
+  },
+  "feb929ca-241e-4374-b6d7-f11752ac27d7": {
+    "content": {
+      "blocks": [
+        {
+          "inlines": [
+            {
+              "text": "అంటే architecture ఇలా:",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "text": "visitors\n   │\n   └── visits\n          │\n          └── analytics_events\n                 │\n                 ├── template_id\n                 ├── payment_id\n                 ├── download_id\n                 └── other event properties\n\nBusiness data\n   ├── templates\n   ├── biodata\n   ├── orders / payments\n   └── downloads",
+          "type": "code-block"
+        }
+      ],
+      "version": 1
+    },
+    "id": "feb929ca-241e-4374-b6d7-f11752ac27d7",
+    "metadata": {
+      "createdAt": 1789129574765,
+      "selectedText": "అంటే architecture ఇలా:\n\nvisitors\n   │\n   └── visits\n          │\n          └── analytics_events\n                 │\n                 ├── template_id\n                 ├── payment_id\n                 ├── download_id\n                 └── other event properties\n\nBusiness data\n   ├── templates\n   ├── biodata\n   ├── orders / payments\n   └── downloads",
+      "tags": [
+        "mbb"
+      ]
+    },
+    "scope": "chatgpt:6a9bc9f8-b620-83ee-823e-7bcb535dd978",
+    "searchText": "అంటే architecture ఇలా: visitors │ └── visits │ └── analytics_events │ ├── template_id ├── payment_id ├── download_id └── other event properties Business data ├── templates ├── biodata ├── orders / payments └── downloads",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset-code-aware",
+        "value": {
+          "end": 859,
+          "start": 516
+        }
+      },
+      "messageId": "dd1b991f-5623-42cc-9ac4-ebfa6ecff27a"
+    },
+    "version": 1
+  },
+  "fffd1b7c-19a5-42a6-a074-f7b3360e3c6f": {
+    "content": {
+      "blocks": [
+        {
+          "inlines": [
+            {
+              "text": "మన final understanding:",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "text": "User selects Telugu\n        ↓\n/te navigation\n        ↓\nServer renders /te document\n        ↓\ntranslate(\"te\", key) → Serverలో\n        ↓\nHeader / sections server-render\n        ↓\nComplete Telugu HTML document\n        ↓\nBrowser\n        ↓\nClient Components hydrate\n        ↓\nInteractions work",
+          "type": "code-block"
+        }
+      ],
+      "version": 1
+    },
+    "id": "fffd1b7c-19a5-42a6-a074-f7b3360e3c6f",
+    "metadata": {
+      "createdAt": 1789038726048,
+      "selectedText": "మన final understanding:\n\nUser selects Telugu\n        ↓\n/te navigation\n        ↓\nServer renders /te document\n        ↓\ntranslate(\"te\", key) → Serverలో\n        ↓\nHeader / sections server-render\n        ↓\nComplete Telugu HTML document\n        ↓\nBrowser\n        ↓\nClient Components hydrate\n        ↓\nInteractions work",
+      "tags": [
+        "mbb"
+      ]
+    },
+    "scope": "chatgpt:6a9bc9f8-b620-83ee-823e-7bcb535dd978",
+    "searchText": "మన final understanding: User selects Telugu ↓ /te navigation ↓ Server renders /te document ↓ translate(\"te\", key) → Serverలో ↓ Header / sections server-render ↓ Complete Telugu HTML document ↓ Browser ↓ Client Components hydrate ↓ Interactions work",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset-code-aware",
+        "value": {
+          "end": 508,
+          "start": 196
+        }
+      },
+      "messageId": "6df0f962-0adc-41bb-bbb5-fb8667200119"
     },
     "version": 1
   }
