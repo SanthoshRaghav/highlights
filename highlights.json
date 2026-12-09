@@ -538,6 +538,7 @@
       ],
       "version": 1
     },
+    "conversationUrl": "https://chatgpt.com/s/t_6b18d5bb39708191af6d6ec91c21362b",
     "id": "0492340b-ee82-4fdb-9968-64549b6f306a",
     "metadata": {
       "createdAt": 1796796369739,
@@ -944,6 +945,135 @@
         }
       },
       "messageId": "838b7ab6-db8d-4493-8c36-5b4d31eb99cb"
+    },
+    "version": 1
+  },
+  "070f1ea5-bc33-41c3-a1e5-8e0bbfe870b6": {
+    "content": {
+      "blocks": [
+        {
+          "inlines": [
+            {
+              "bold": true,
+              "text": "2. BrowserRouter ఎందుకు wrap చేస్తున్నాం?",
+              "type": "text"
+            }
+          ],
+          "level": 2,
+          "type": "heading"
+        },
+        {
+          "language": "javascript",
+          "text": "<BrowserRouter>\n  <App />\n</BrowserRouter>",
+          "type": "code-block"
+        },
+        {
+          "inlines": [
+            {
+              "text": "BrowserRouter",
+              "type": "code"
+            },
+            {
+              "text": " routingకి సంబంధించిన contextని అందిస్తుంది.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "text": "దీని లోపల ఉన్న components ఈ functionalityని ఉపయోగించుకోగలవు:",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "items": [
+            [
+              {
+                "text": "useNavigate()",
+                "type": "code"
+              },
+              {
+                "text": " — ఇంకొక routeకి navigate చేయడానికి.",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "useLocation()",
+                "type": "code"
+              },
+              {
+                "text": " — current URL information తెలుసుకోవడానికి.",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "useParams()",
+                "type": "code"
+              },
+              {
+                "text": " — route parameters పొందడానికి.",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Link",
+                "type": "code"
+              },
+              {
+                "text": ", ",
+                "type": "text"
+              },
+              {
+                "text": "Routes",
+                "type": "code"
+              },
+              {
+                "text": ", ",
+                "type": "text"
+              },
+              {
+                "text": "Route",
+                "type": "code"
+              },
+              {
+                "text": " — navigation, routing కోసం.",
+                "type": "text"
+              }
+            ]
+          ],
+          "kind": "unordered",
+          "type": "list"
+        }
+      ],
+      "version": 1
+    },
+    "conversationUrl": "https://chatgpt.com/s/t_6b18f14f79288191a7e7c94f373f87a6",
+    "id": "070f1ea5-bc33-41c3-a1e5-8e0bbfe870b6",
+    "metadata": {
+      "createdAt": 1796796705089,
+      "selectedText": "2. BrowserRouter ఎందుకు wrap చేస్తున్నాం?\n<BrowserRouter>\n  <App />\n</BrowserRouter>\n\nBrowserRouter routingకి సంబంధించిన contextని అందిస్తుంది.\n\nదీని లోపల ఉన్న components ఈ functionalityని ఉపయోగించుకోగలవు:\n\nuseNavigate() — ఇంకొక routeకి navigate చేయడానికి.\n\nuseLocation() — current URL information తెలుసుకోవడానికి.\n\nuseParams() — route parameters పొందడానికి.\n\nLink, Routes, Route — navigation, routing కోసం.\n\n",
+      "tags": [
+        "react-auth"
+      ]
+    },
+    "scope": "chatgpt:6b177b7b-fa68-83ee-b919-d7dab7a78947",
+    "searchText": "2. BrowserRouter ఎందుకు wrap చేస్తున్నాం? <BrowserRouter> <App /> </BrowserRouter> BrowserRouter routingకి సంబంధించిన contextని అందిస్తుంది. దీని లోపల ఉన్న components ఈ functionalityని ఉపయోగించుకోగలవు: useNavigate() — ఇంకొక routeకి navigate చేయడానికి. useLocation() — current URL information తెలుసుకోవడానికి. useParams() — route parameters పొందడానికి. Link, Routes, Route — navigation, routing కోసం.",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset",
+        "value": {
+          "end": 1153,
+          "start": 749
+        }
+      },
+      "messageId": "0c89f5b7-ad97-4b93-95d0-e1ef8dabd163"
     },
     "version": 1
   },
@@ -2377,6 +2507,61 @@
         }
       },
       "messageId": "6df0f962-0adc-41bb-bbb5-fb8667200119"
+    },
+    "version": 1
+  },
+  "2f6dc6a9-3247-4765-b3a1-877edd518140": {
+    "content": {
+      "blocks": [
+        {
+          "inlines": [
+            {
+              "text": "Scope?",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "text": "Entire application",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "text": "Application lifecycle",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "version": 1
+    },
+    "id": "2f6dc6a9-3247-4765-b3a1-877edd518140",
+    "metadata": {
+      "createdAt": 1796796722787,
+      "selectedText": "Scope?\n\nEntire application\n\nApplication lifecycle",
+      "tags": [
+        "meanings"
+      ]
+    },
+    "scope": "chatgpt:6b177b7b-fa68-83ee-b919-d7dab7a78947",
+    "searchText": "Scope? Entire application Application lifecycle",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset",
+        "value": {
+          "end": 730,
+          "start": 685
+        }
+      },
+      "messageId": "6da692c7-337f-46d2-8beb-8c3d7dbfe0ee"
     },
     "version": 1
   },
@@ -16417,43 +16602,6 @@
         }
       },
       "messageId": "fb366e5e-8a04-4c6c-93c9-59f0ee79eb1e"
-    },
-    "version": 1
-  },
-  "86e9273e-6bce-46f1-b62c-77372694da54": {
-    "content": {
-      "blocks": [
-        {
-          "inlines": [
-            {
-              "text": "Repository source tree లోనే architecture యొక్క physical skeleton కావాలి.",
-              "type": "text"
-            }
-          ],
-          "type": "paragraph"
-        }
-      ],
-      "version": 1
-    },
-    "id": "86e9273e-6bce-46f1-b62c-77372694da54",
-    "metadata": {
-      "createdAt": 1790136769158,
-      "selectedText": "Repository source tree లోనే architecture యొక్క physical skeleton కావాలి.",
-      "tags": [
-        "meanings"
-      ]
-    },
-    "scope": "chatgpt:6ab200f2-26d4-83ee-8b1c-a82937b51e9a",
-    "searchText": "Repository source tree లోనే architecture యొక్క physical skeleton కావాలి.",
-    "target": {
-      "contentRange": {
-        "kind": "chatgpt-text-offset-code-aware",
-        "value": {
-          "end": 174,
-          "start": 102
-        }
-      },
-      "messageId": "67ba794f-b203-43f4-be3b-6a1d6cf8a133"
     },
     "version": 1
   },
