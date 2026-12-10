@@ -1427,6 +1427,44 @@
     },
     "version": 1
   },
+  "14d333f6-7b0e-4287-9b32-4d5fb47d703d": {
+    "content": {
+      "blocks": [
+        {
+          "inlines": [
+            {
+              "bold": true,
+              "text": "సింపుల్‌గా: Enhancement = Add or improve, Refinement = Fine-tune or polish, Cleanup = Remove unnecessary things.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "version": 1
+    },
+    "id": "14d333f6-7b0e-4287-9b32-4d5fb47d703d",
+    "metadata": {
+      "createdAt": 1796839118749,
+      "selectedText": "సింపుల్‌గా: Enhancement = Add or improve, Refinement = Fine-tune or polish, Cleanup = Remove unnecessary things.",
+      "tags": [
+        "meanings"
+      ]
+    },
+    "scope": "chatgpt:6b0e47eb-7704-83ee-a910-c99cfdf31c69",
+    "searchText": "సింపుల్‌గా: Enhancement = Add or improve, Refinement = Fine-tune or polish, Cleanup = Remove unnecessary things.",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset",
+        "value": {
+          "end": 1057,
+          "start": 945
+        }
+      },
+      "messageId": "3e63b5ad-f85e-439d-9d6c-ee2e303c8871"
+    },
+    "version": 1
+  },
   "1654b7ea-c97b-4b4b-a199-994886efb191": {
     "content": {
       "blocks": [
@@ -1669,6 +1707,45 @@
         }
       },
       "messageId": "b49879a5-8505-4d0c-bfa0-a5151c5a1091"
+    },
+    "version": 1
+  },
+  "1af38612-c0b5-4532-b391-9cbbf542c7c8": {
+    "content": {
+      "blocks": [
+        {
+          "inlines": [
+            {
+              "text": "When a component wraps its children with a Context Provider to share data with its descendants, it is called the Provider Pattern.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "version": 1
+    },
+    "conversationUrl": "https://chatgpt.com/s/t_6b199a637b0c81918c72ae477d2db4c4",
+    "id": "1af38612-c0b5-4532-b391-9cbbf542c7c8",
+    "label": "Provider Pattern Definition",
+    "metadata": {
+      "createdAt": 1796840031448,
+      "selectedText": "When a component wraps its children with a Context Provider to share data with its descendants, it is called the Provider Pattern.",
+      "tags": [
+        "react-auth"
+      ]
+    },
+    "scope": "chatgpt:6b177b7b-fa68-83ee-b919-d7dab7a78947",
+    "searchText": "When a component wraps its children with a Context Provider to share data with its descendants, it is called the Provider Pattern.",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset",
+        "value": {
+          "end": 259,
+          "start": 129
+        }
+      },
+      "messageId": "cd4ff6d9-ea4f-412f-9c19-20abe9f91995"
     },
     "version": 1
   },
@@ -1988,6 +2065,159 @@
     },
     "version": 1
   },
+  "255795b4-7111-4612-af12-70ed2df39ccc": {
+    "content": {
+      "blocks": [
+        {
+          "inlines": [
+            {
+              "bold": true,
+              "text": "1. Basic Context API",
+              "type": "text"
+            }
+          ],
+          "level": 2,
+          "type": "heading"
+        },
+        {
+          "inlines": [
+            {
+              "text": "మనం ఇంతకుముందు ఇలా రాశాం.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "language": "javascript",
+          "text": "const AuthContext = createContext();\n\n<AuthContext.Provider value={data}>\n  <App />\n</AuthContext.Provider>",
+          "type": "code-block"
+        },
+        {
+          "inlines": [
+            {
+              "bold": true,
+              "text": "2. Custom Provider Component",
+              "type": "text"
+            }
+          ],
+          "level": 2,
+          "type": "heading"
+        },
+        {
+          "inlines": [
+            {
+              "text": "అదే logicని ఒక separate componentలో encapsulate చేయవచ్చు.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "text": "ఉదాహరణకు ",
+              "type": "text"
+            },
+            {
+              "text": "AuthContext.jsx",
+              "type": "code"
+            },
+            {
+              "text": ":",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "language": "javascript",
+          "text": "const AuthContext = createContext();\n\nexport function AuthProvider({ children }) {\n  const [user, setUser] = useState(null);\n\n  return (\n    <AuthContext.Provider value={{ user, setUser }}>\n      {children}\n    </AuthContext.Provider>\n  );\n}",
+          "type": "code-block"
+        },
+        {
+          "inlines": [
+            {
+              "text": "ఇప్పుడు ",
+              "type": "text"
+            },
+            {
+              "text": "main.jsx",
+              "type": "code"
+            },
+            {
+              "text": "లో ఇలా ఉపయోగించవచ్చు.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "language": "javascript",
+          "text": "<AuthProvider>\n  <App />\n</AuthProvider>",
+          "type": "code-block"
+        },
+        {
+          "inlines": [
+            {
+              "text": "ఇక్కడ ",
+              "type": "text"
+            },
+            {
+              "text": "App",
+              "type": "code"
+            },
+            {
+              "text": " అనేది ",
+              "type": "text"
+            },
+            {
+              "text": "AuthProvider",
+              "type": "code"
+            },
+            {
+              "text": "కి ",
+              "type": "text"
+            },
+            {
+              "bold": true,
+              "text": "children prop",
+              "type": "text"
+            },
+            {
+              "text": " ద్వారా అందుతుంది.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "version": 1
+    },
+    "conversationUrl": "https://chatgpt.com/s/t_6b193735de90819183f3bf1a78c503fa",
+    "id": "255795b4-7111-4612-af12-70ed2df39ccc",
+    "label": "Custom Provider Component",
+    "metadata": {
+      "createdAt": 1796814640690,
+      "selectedText": "1. Basic Context API\nమనం ఇంతకుముందు ఇలా రాశాం.\n\nconst AuthContext = createContext();\n\n<AuthContext.Provider value={data}>\n  <App />\n</AuthContext.Provider>\n\n2. Custom Provider Component\nఅదే logicని ఒక separate componentలో encapsulate చేయవచ్చు.\n\nఉదాహరణకు AuthContext.jsx:\n\nconst AuthContext = createContext();\n\nexport function AuthProvider({ children }) {\n  const [user, setUser] = useState(null);\n\n  return (\n    <AuthContext.Provider value={{ user, setUser }}>\n      {children}\n    </AuthContext.Provider>\n  );\n}\n\nఇప్పుడు main.jsxలో ఇలా ఉపయోగించవచ్చు.\n\n<AuthProvider>\n  <App />\n</AuthProvider>\n\nఇక్కడ App అనేది AuthProviderకి children prop ద్వారా అందుతుంది.",
+      "tags": [
+        "react-auth"
+      ]
+    },
+    "scope": "chatgpt:6b177b7b-fa68-83ee-b919-d7dab7a78947",
+    "searchText": "1. Basic Context API మనం ఇంతకుముందు ఇలా రాశాం. const AuthContext = createContext(); <AuthContext.Provider value={data}> <App /> </AuthContext.Provider> 2. Custom Provider Component అదే logicని ఒక separate componentలో encapsulate చేయవచ్చు. ఉదాహరణకు AuthContext.jsx: const AuthContext = createContext(); export function AuthProvider({ children }) { const [user, setUser] = useState(null); return ( <AuthContext.Provider value={{ user, setUser }}> {children} </AuthContext.Provider> ); } ఇప్పుడు main.jsxలో ఇలా ఉపయోగించవచ్చు. <AuthProvider> <App /> </AuthProvider> ఇక్కడ App అనేది AuthProviderకి children prop ద్వారా అందుతుంది.",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset",
+        "value": {
+          "end": 897,
+          "start": 225
+        }
+      },
+      "messageId": "d523915a-a8fe-4683-a3ee-589274444dcb"
+    },
+    "version": 1
+  },
   "25febcad-71a9-4556-b7b6-7a05545560f5": {
     "content": {
       "blocks": [
@@ -2080,6 +2310,313 @@
         }
       },
       "messageId": "0910e0d7-d8f2-4600-9888-868dff59cbc8"
+    },
+    "version": 1
+  },
+  "29c4575d-2204-417f-9e1e-1da2bc820162": {
+    "content": {
+      "blocks": [
+        {
+          "inlines": [
+            {
+              "bold": true,
+              "text": "Capabilities",
+              "type": "text"
+            },
+            {
+              "text": " అంటే సాధారణంగా ",
+              "type": "text"
+            },
+            {
+              "bold": true,
+              "text": "సామర్థ్యాలు",
+              "type": "text"
+            },
+            {
+              "text": " లేదా ",
+              "type": "text"
+            },
+            {
+              "bold": true,
+              "text": "ఒక పని చేయడానికి అందుబాటులో ఉన్న సదుపాయాలు",
+              "type": "text"
+            },
+            {
+              "text": ".",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "bold": true,
+              "text": "Navigation capabilities",
+              "type": "text"
+            },
+            {
+              "text": " అంటే applicationలో ఒక page నుంచి మరో pageకి వెళ్లడానికి సంబంధించిన సదుపాయాలు.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "text": "BrowserRouter",
+              "type": "code"
+            },
+            {
+              "text": " తన descendant componentsకి routing context అందిస్తుంది. దాని ద్వారా components ఈ hooks, componentsని ఉపయోగించుకోవచ్చు.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "rows": [
+            {
+              "cells": [
+                {
+                  "header": true,
+                  "inlines": [
+                    {
+                      "text": "Hook / Component",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "header": true,
+                  "inlines": [
+                    {
+                      "text": "Purpose",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "inlines": [
+                    {
+                      "text": "useNavigate()",
+                      "type": "code"
+                    }
+                  ]
+                },
+                {
+                  "inlines": [
+                    {
+                      "text": "మరో pageకి navigate చేయడానికి",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "inlines": [
+                    {
+                      "text": "useLocation()",
+                      "type": "code"
+                    }
+                  ]
+                },
+                {
+                  "inlines": [
+                    {
+                      "text": "Current URL information తెలుసుకోవడానికి",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "inlines": [
+                    {
+                      "text": "useParams()",
+                      "type": "code"
+                    }
+                  ]
+                },
+                {
+                  "inlines": [
+                    {
+                      "text": "URL parameters తెలుసుకోవడానికి",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "inlines": [
+                    {
+                      "text": "<Navigate />",
+                      "type": "code"
+                    }
+                  ]
+                },
+                {
+                  "inlines": [
+                    {
+                      "text": "మరో routeకి redirect చేయడానికి",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "inlines": [
+                    {
+                      "text": "<Link />",
+                      "type": "code"
+                    }
+                  ]
+                },
+                {
+                  "inlines": [
+                    {
+                      "text": "మరో pageకి navigation link ఇవ్వడానికి",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "type": "table"
+        },
+        {
+          "inlines": [
+            {
+              "bold": true,
+              "text": "రెండు corrections:",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "items": [
+            [
+              {
+                "text": "AuthProvider",
+                "type": "code"
+              },
+              {
+                "text": " కూడా ",
+                "type": "text"
+              },
+              {
+                "text": "BrowserRouter",
+                "type": "code"
+              },
+              {
+                "text": "కి descendant కాబట్టి ఈ సదుపాయాలను ఉపయోగించుకోవచ్చు. కానీ మన projectలో దానికి ఆ అవసరం లేదు.",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "useNavigation()",
+                "type": "code"
+              },
+              {
+                "text": " కాదు, programmatically navigate చేయడానికి ",
+                "type": "text"
+              },
+              {
+                "text": "useNavigate()",
+                "type": "code"
+              },
+              {
+                "text": " ఉపయోగిస్తాం.",
+                "type": "text"
+              }
+            ]
+          ],
+          "kind": "unordered",
+          "type": "list"
+        },
+        {
+          "inlines": [
+            {
+              "text": "మీరు చెప్పినట్లుగానే, ",
+              "type": "text"
+            },
+            {
+              "text": "ProtectedRoute",
+              "type": "code"
+            },
+            {
+              "text": "లో authentication logic రాసి, ",
+              "type": "text"
+            },
+            {
+              "text": "<Navigate />",
+              "type": "code"
+            },
+            {
+              "text": " ఉపయోగించి userని Login pageకి redirect చేస్తున్నాం.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "text": "అంటే ",
+              "type": "text"
+            },
+            {
+              "bold": true,
+              "text": "BrowserRouter routing సదుపాయాలను అందిస్తుంది. వాటిని ఎప్పుడు, ఎలా ఉపయోగించాలో descendant components నిర్ణయిస్తాయి.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "version": 1
+    },
+    "conversationUrl": "https://chatgpt.com/s/t_6b197e6ed53c8191822648e633ef340e",
+    "id": "29c4575d-2204-417f-9e1e-1da2bc820162",
+    "label": "BrowserRouter  Capabilities",
+    "metadata": {
+      "createdAt": 1796832873675,
+      "selectedText": "Capabilities అంటే సాధారణంగా సామర్థ్యాలు లేదా ఒక పని చేయడానికి అందుబాటులో ఉన్న సదుపాయాలు.\n\nNavigation capabilities అంటే applicationలో ఒక page నుంచి మరో pageకి వెళ్లడానికి సంబంధించిన సదుపాయాలు.\n\nBrowserRouter తన descendant componentsకి routing context అందిస్తుంది. దాని ద్వారా components ఈ hooks, componentsని ఉపయోగించుకోవచ్చు.\n\nHook / Component\n\nPurpose\n\nuseNavigate()\n\nమరో pageకి navigate చేయడానికి\n\nuseLocation()\n\nCurrent URL information తెలుసుకోవడానికి\n\nuseParams()\n\nURL parameters తెలుసుకోవడానికి\n\n<Navigate />\n\nమరో routeకి redirect చేయడానికి\n\n<Link />\n\nమరో pageకి navigation link ఇవ్వడానికి\n\nరెండు corrections:\n\nAuthProvider కూడా BrowserRouterకి descendant కాబట్టి ఈ సదుపాయాలను ఉపయోగించుకోవచ్చు. కానీ మన projectలో దానికి ఆ అవసరం లేదు.\n\nuseNavigation() కాదు, programmatically navigate చేయడానికి useNavigate() ఉపయోగిస్తాం.\n\nమీరు చెప్పినట్లుగానే, ProtectedRouteలో authentication logic రాసి, <Navigate /> ఉపయోగించి userని Login pageకి redirect చేస్తున్నాం.\n\nఅంటే BrowserRouter routing సదుపాయాలను అందిస్తుంది. వాటిని ఎప్పుడు, ఎలా ఉపయోగించాలో descendant components నిర్ణయిస్తాయి.",
+      "tags": [
+        "react-auth"
+      ]
+    },
+    "scope": "chatgpt:6b177b7b-fa68-83ee-b919-d7dab7a78947",
+    "searchText": "Capabilities అంటే సాధారణంగా సామర్థ్యాలు లేదా ఒక పని చేయడానికి అందుబాటులో ఉన్న సదుపాయాలు. Navigation capabilities అంటే applicationలో ఒక page నుంచి మరో pageకి వెళ్లడానికి సంబంధించిన సదుపాయాలు. BrowserRouter తన descendant componentsకి routing context అందిస్తుంది. దాని ద్వారా components ఈ hooks, componentsని ఉపయోగించుకోవచ్చు. Hook / Component Purpose useNavigate() మరో pageకి navigate చేయడానికి useLocation() Current URL information తెలుసుకోవడానికి useParams() URL parameters తెలుసుకోవడానికి <Navigate /> మరో routeకి redirect చేయడానికి <Link /> మరో pageకి navigation link ఇవ్వడానికి రెండు corrections: AuthProvider కూడా BrowserRouterకి descendant కాబట్టి ఈ సదుపాయాలను ఉపయోగించుకోవచ్చు. కానీ మన projectలో దానికి ఆ అవసరం లేదు. useNavigation() కాదు, programmatically navigate చేయడానికి useNavigate() ఉపయోగిస్తాం. మీరు చెప్పినట్లుగానే, ProtectedRouteలో authentication logic రాసి, <Navigate /> ఉపయోగించి userని Login pageకి redirect చేస్తున్నాం. అంటే BrowserRouter routing సదుపాయాలను అందిస్తుంది. వాటిని ఎప్పుడు, ఎలా ఉపయోగించాలో descendant components నిర్ణయిస్తాయి.",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset",
+        "value": {
+          "end": 1104,
+          "start": 65
+        }
+      },
+      "messageId": "edcd3c16-8fe5-4647-93d0-74bfbba4ff5f"
     },
     "version": 1
   },
@@ -4800,6 +5337,581 @@
     },
     "version": 1
   },
+  "399c0ad5-d372-4b7b-aa9c-2621fb8086b8": {
+    "content": {
+      "blocks": [
+        {
+          "inlines": [
+            {
+              "text": "మీ learning approach సరైనది. ఒక technology ఎలా ఉపయోగించాలో తెలుసుకోవడం కంటే, ",
+              "type": "text"
+            },
+            {
+              "bold": true,
+              "text": "అది ఎందుకు అవసరమైంది? అంతకుముందు ఉన్న solutionలో limitation ఏంటి?",
+              "type": "text"
+            },
+            {
+              "text": " అని తెలుసుకోవడం వల్ల conceptకి బలమైన foundation ఏర్పడుతుంది.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "bold": true,
+              "text": "1. Context APIకి ముందు ఉన్న సమస్య ఏంటి?",
+              "type": "text"
+            }
+          ],
+          "level": 2,
+          "type": "heading"
+        },
+        {
+          "inlines": [
+            {
+              "text": "Reactలో defaultగా parent component నుంచి child componentకి information పంపించడానికి ",
+              "type": "text"
+            },
+            {
+              "bold": true,
+              "text": "Props",
+              "type": "text"
+            },
+            {
+              "text": " ఉపయోగిస్తాం.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "text": "ఒక applicationలో ",
+              "type": "text"
+            },
+            {
+              "text": "App",
+              "type": "code"
+            },
+            {
+              "text": " దగ్గర user information ఉందనుకుందాం. ఆ information ",
+              "type": "text"
+            },
+            {
+              "text": "Profile",
+              "type": "code"
+            },
+            {
+              "text": " componentకి అవసరం.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "root": {
+            "background": "rgb(27, 27, 27)",
+            "border": "1px solid rgba(255, 255, 255, 0.15)",
+            "children": [
+              {
+                "displayHeight": 594,
+                "displayWidth": 734,
+                "fill": true,
+                "height": 150,
+                "role": "image",
+                "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20font-family%3D%22-apple-system-body%2C%20ui-sans-serif%2C%20-apple-system%2C%20system-ui%2C%20%26quot%3BSegoe%20UI%26quot%3B%2C%20Helvetica%2C%20%26quot%3BApple%20Color%20Emoji%26quot%3B%2C%20Arial%2C%20sans-serif%2C%20%26quot%3BSegoe%20UI%20Emoji%26quot%3B%2C%20%26quot%3BSegoe%20UI%20Symbol%26quot%3B%22%20font-weight%3D%22400%22%20data-d-component%3D%22svg%22%20fill%3D%22currentColor%22%20style%3D%22color%3Argb(237%2C%20237%2C%20237)%22%20viewBox%3D%220%200%20340%20275%22%20width%3D%22100%25%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Crect%20x%3D%2220%22%20y%3D%228%22%20width%3D%22145%22%20height%3D%2240%22%20rx%3D%227%22%20fill%3D%22%230d948818%22%20stroke%3D%22%230d9488%22%20stroke-opacity%3D%22.7%22%2F%3E%3Ctext%20x%3D%2292%22%20y%3D%2233%22%20font-size%3D%2213%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3EApp%3C%2Ftext%3E%3Cpath%20d%3D%22M92%2048%20V78%22%20stroke%3D%22%23888%22%20stroke-width%3D%221.5%22%2F%3E%3Cpath%20d%3D%22M87%2072%20L92%2078%20L97%2072%22%20stroke%3D%22%23888%22%20fill%3D%22none%22%2F%3E%3Ctext%20x%3D%22104%22%20y%3D%2266%22%20font-size%3D%2210%22%20fill%3D%22currentColor%22%3Euser%20prop%3C%2Ftext%3E%3Crect%20x%3D%2220%22%20y%3D%2278%22%20width%3D%22145%22%20height%3D%2240%22%20rx%3D%227%22%20fill%3D%22%238888880b%22%20stroke%3D%22%23888888%22%20stroke-opacity%3D%22.7%22%2F%3E%3Ctext%20x%3D%2292%22%20y%3D%22103%22%20font-size%3D%2213%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3EDashboard%3C%2Ftext%3E%3Cpath%20d%3D%22M92%20118%20V148%22%20stroke%3D%22%23888%22%20stroke-width%3D%221.5%22%2F%3E%3Cpath%20d%3D%22M87%20142%20L92%20148%20L97%20142%22%20stroke%3D%22%23888%22%20fill%3D%22none%22%2F%3E%3Ctext%20x%3D%22104%22%20y%3D%22136%22%20font-size%3D%2210%22%20fill%3D%22currentColor%22%3Euser%20prop%3C%2Ftext%3E%3Crect%20x%3D%2220%22%20y%3D%22148%22%20width%3D%22145%22%20height%3D%2240%22%20rx%3D%227%22%20fill%3D%22%238888880b%22%20stroke%3D%22%23888888%22%20stroke-opacity%3D%22.7%22%2F%3E%3Ctext%20x%3D%2292%22%20y%3D%22173%22%20font-size%3D%2213%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3ESidebar%3C%2Ftext%3E%3Cpath%20d%3D%22M92%20188%20V218%22%20stroke%3D%22%23888%22%20stroke-width%3D%221.5%22%2F%3E%3Cpath%20d%3D%22M87%20212%20L92%20218%20L97%20212%22%20stroke%3D%22%23888%22%20fill%3D%22none%22%2F%3E%3Ctext%20x%3D%22104%22%20y%3D%22206%22%20font-size%3D%2210%22%20fill%3D%22currentColor%22%3Euser%20prop%3C%2Ftext%3E%3Crect%20x%3D%2220%22%20y%3D%22218%22%20width%3D%22145%22%20height%3D%2240%22%20rx%3D%227%22%20fill%3D%22%230d948818%22%20stroke%3D%22%230d9488%22%20stroke-opacity%3D%22.7%22%2F%3E%3Ctext%20x%3D%2292%22%20y%3D%22243%22%20font-size%3D%2213%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3EProfile%3C%2Ftext%3E%3Ctext%20x%3D%22178%22%20y%3D%2225%22%20font-size%3D%2211%22%20fill%3D%22%230d9488%22%3EOwns%20user%20data%3C%2Ftext%3E%3Ctext%20x%3D%22178%22%20y%3D%2295%22%20font-size%3D%2211%22%20fill%3D%22currentColor%22%3EDoes%20not%20need%20user%20data%3C%2Ftext%3E%3Ctext%20x%3D%22178%22%20y%3D%22165%22%20font-size%3D%2211%22%20fill%3D%22currentColor%22%3EDoes%20not%20need%20user%20data%3C%2Ftext%3E%3Ctext%20x%3D%22178%22%20y%3D%22235%22%20font-size%3D%2211%22%20fill%3D%22%230d9488%22%3ENeeds%20user%20data%3C%2Ftext%3E%3C%2Fsvg%3E",
+                "width": 185
+              },
+              {
+                "color": "rgb(205, 205, 205)",
+                "fontSize": "14px",
+                "lineHeight": "18.2px",
+                "role": "text",
+                "text": "Traditional props-based data flow"
+              }
+            ],
+            "color": "rgb(237, 237, 237)",
+            "direction": "column",
+            "fill": true,
+            "gap": "8px",
+            "padding": "16px",
+            "radius": "16px",
+            "role": "box"
+          },
+          "type": "visual"
+        },
+        {
+          "inlines": [
+            {
+              "text": "ఇక్కడ ",
+              "type": "text"
+            },
+            {
+              "text": "Dashboard",
+              "type": "code"
+            },
+            {
+              "text": ", ",
+              "type": "text"
+            },
+            {
+              "text": "Sidebar",
+              "type": "code"
+            },
+            {
+              "text": "కి user information అవసరం లేదు. అయినప్పటికీ ",
+              "type": "text"
+            },
+            {
+              "text": "Profile",
+              "type": "code"
+            },
+            {
+              "text": "కి చేరవేయడానికి ఆ components ద్వారా props pass చేయాల్సి వస్తుంది.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "text": "దీనినే ",
+              "type": "text"
+            },
+            {
+              "bold": true,
+              "text": "Prop Drilling",
+              "type": "text"
+            },
+            {
+              "text": " అంటారు.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "text": "దీనివల్ల unnecessary dependencies, repetitive code, maintenance complexity పెరుగుతాయి.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "bold": true,
+              "text": "2. Context API ఏం solve చేస్తుంది?",
+              "type": "text"
+            }
+          ],
+          "level": 2,
+          "type": "heading"
+        },
+        {
+          "inlines": [
+            {
+              "text": "Intermediate components ద్వారా explicitly props pass చేయకుండా, component treeలో అవసరమైన componentsకి shared information అందుబాటులో ఉంచుతుంది.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "root": {
+            "background": "rgb(27, 27, 27)",
+            "border": "1px solid rgba(255, 255, 255, 0.15)",
+            "children": [
+              {
+                "displayHeight": 594,
+                "displayWidth": 734,
+                "fill": true,
+                "height": 150,
+                "role": "image",
+                "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20font-family%3D%22-apple-system-body%2C%20ui-sans-serif%2C%20-apple-system%2C%20system-ui%2C%20%26quot%3BSegoe%20UI%26quot%3B%2C%20Helvetica%2C%20%26quot%3BApple%20Color%20Emoji%26quot%3B%2C%20Arial%2C%20sans-serif%2C%20%26quot%3BSegoe%20UI%20Emoji%26quot%3B%2C%20%26quot%3BSegoe%20UI%20Symbol%26quot%3B%22%20font-weight%3D%22400%22%20data-d-component%3D%22svg%22%20fill%3D%22currentColor%22%20style%3D%22color%3Argb(237%2C%20237%2C%20237)%22%20viewBox%3D%220%200%20340%20275%22%20width%3D%22100%25%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Crect%20x%3D%2220%22%20y%3D%228%22%20width%3D%22145%22%20height%3D%2240%22%20rx%3D%227%22%20fill%3D%22%230d948818%22%20stroke%3D%22%230d9488%22%20stroke-opacity%3D%22.7%22%2F%3E%3Ctext%20x%3D%2292%22%20y%3D%2233%22%20font-size%3D%2213%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3EContext%20Provider%3C%2Ftext%3E%3Cpath%20d%3D%22M92%2048%20V78%22%20stroke%3D%22%23888%22%20stroke-width%3D%221.5%22%2F%3E%3Crect%20x%3D%2220%22%20y%3D%2278%22%20width%3D%22145%22%20height%3D%2240%22%20rx%3D%227%22%20fill%3D%22%238888880b%22%20stroke%3D%22%23888888%22%20stroke-opacity%3D%22.7%22%2F%3E%3Ctext%20x%3D%2292%22%20y%3D%22103%22%20font-size%3D%2213%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3EDashboard%3C%2Ftext%3E%3Cpath%20d%3D%22M92%20118%20V148%22%20stroke%3D%22%23888%22%20stroke-width%3D%221.5%22%2F%3E%3Crect%20x%3D%2220%22%20y%3D%22148%22%20width%3D%22145%22%20height%3D%2240%22%20rx%3D%227%22%20fill%3D%22%238888880b%22%20stroke%3D%22%23888888%22%20stroke-opacity%3D%22.7%22%2F%3E%3Ctext%20x%3D%2292%22%20y%3D%22173%22%20font-size%3D%2213%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3ESidebar%3C%2Ftext%3E%3Cpath%20d%3D%22M92%20188%20V218%22%20stroke%3D%22%23888%22%20stroke-width%3D%221.5%22%2F%3E%3Crect%20x%3D%2220%22%20y%3D%22218%22%20width%3D%22145%22%20height%3D%2240%22%20rx%3D%227%22%20fill%3D%22%230d948818%22%20stroke%3D%22%230d9488%22%20stroke-opacity%3D%22.7%22%2F%3E%3Ctext%20x%3D%2292%22%20y%3D%22243%22%20font-size%3D%2213%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3EProfile%3C%2Ftext%3E%3Cpath%20d%3D%22M165%2028%20H245%20V238%20H165%22%20fill%3D%22none%22%20stroke%3D%22%230d9488%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Cpath%20d%3D%22M172%20233%20L165%20238%20L172%20243%22%20fill%3D%22none%22%20stroke%3D%22%230d9488%22%20stroke-width%3D%222%22%2F%3E%3Crect%20x%3D%22185%22%20y%3D%22109%22%20width%3D%22120%22%20height%3D%2245%22%20rx%3D%225%22%20fill%3D%22%230d9488%22%2F%3E%3Ctext%20x%3D%22245%22%20y%3D%22127%22%20font-size%3D%2211%22%20text-anchor%3D%22middle%22%20fill%3D%22white%22%3EShared%20context%3C%2Ftext%3E%3Ctext%20x%3D%22245%22%20y%3D%22142%22%20font-size%3D%2211%22%20text-anchor%3D%22middle%22%20fill%3D%22white%22%3EuseContext()%3C%2Ftext%3E%3C%2Fsvg%3E",
+                "width": 185
+              },
+              {
+                "color": "rgb(205, 205, 205)",
+                "fontSize": "14px",
+                "lineHeight": "18.2px",
+                "role": "text",
+                "text": "Context-based data access — no intermediate prop passing"
+              }
+            ],
+            "color": "rgb(237, 237, 237)",
+            "direction": "column",
+            "fill": true,
+            "gap": "8px",
+            "padding": "16px",
+            "radius": "16px",
+            "role": "box"
+          },
+          "type": "visual"
+        },
+        {
+          "inlines": [
+            {
+              "text": "ఇప్పుడు ",
+              "type": "text"
+            },
+            {
+              "text": "Profile",
+              "type": "code"
+            },
+            {
+              "text": " component ",
+              "type": "text"
+            },
+            {
+              "text": "useContext()",
+              "type": "code"
+            },
+            {
+              "text": " ద్వారా user informationని access చేయగలదు.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "bold": true,
+              "text": "3. Context API దేనికి replacement?",
+              "type": "text"
+            }
+          ],
+          "level": 2,
+          "type": "heading"
+        },
+        {
+          "inlines": [
+            {
+              "text": "Context API అనేది Propsకి replacement కాదు. ",
+              "type": "text"
+            },
+            {
+              "bold": true,
+              "text": "Deep component treesలో shared data అందించడానికి explicit prop passingకి ఒక alternative.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "rows": [
+            {
+              "cells": [
+                {
+                  "header": true,
+                  "inlines": [
+                    {
+                      "text": "Requirement",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "header": true,
+                  "inlines": [
+                    {
+                      "text": "Approach",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "inlines": [
+                    {
+                      "text": "Parent నుంచి childకి data పంపించడం",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "inlines": [
+                    {
+                      "text": "Props",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "inlines": [
+                    {
+                      "text": "Multiple components మధ్య state share చేయడం",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "inlines": [
+                    {
+                      "text": "Lifting State Up",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "inlines": [
+                    {
+                      "text": "Deeply nested componentsకి shared data అందించడం",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "inlines": [
+                    {
+                      "text": "Context API",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "inlines": [
+                    {
+                      "text": "Complex shared state management",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "inlines": [
+                    {
+                      "text": "Redux, Zustand వంటి solutions",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "type": "table"
+        },
+        {
+          "inlines": [
+            {
+              "bold": true,
+              "text": "4. Context API ఎప్పుడు introduce అయింది?",
+              "type": "text"
+            }
+          ],
+          "level": 2,
+          "type": "heading"
+        },
+        {
+          "items": [
+            [
+              {
+                "bold": true,
+                "text": "React 16.3 (2018):",
+                "type": "text"
+              },
+              {
+                "text": " Modern Context API (",
+                "type": "text"
+              },
+              {
+                "text": "createContext",
+                "type": "code"
+              },
+              {
+                "text": ", ",
+                "type": "text"
+              },
+              {
+                "text": "Provider",
+                "type": "code"
+              },
+              {
+                "text": ", ",
+                "type": "text"
+              },
+              {
+                "text": "Consumer",
+                "type": "code"
+              },
+              {
+                "text": ") introduce అయింది. అంతకుముందు Legacy Context API ఉండేది.",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "bold": true,
+                "text": "React 16.8 (2019):",
+                "type": "text"
+              },
+              {
+                "text": " ",
+                "type": "text"
+              },
+              {
+                "text": "useContext()",
+                "type": "code"
+              },
+              {
+                "text": " hook introduce అయింది. Context consume చేయడం మరింత సులభమైంది.",
+                "type": "text"
+              }
+            ]
+          ],
+          "kind": "unordered",
+          "type": "list"
+        },
+        {
+          "inlines": [
+            {
+              "bold": true,
+              "text": "5. గుర్తుపెట్టుకోవాల్సిన fundamental concept",
+              "type": "text"
+            }
+          ],
+          "level": 2,
+          "type": "heading"
+        },
+        {
+          "inlines": [
+            {
+              "bold": true,
+              "text": "Problem:",
+              "type": "text"
+            },
+            {
+              "text": " Prop Drilling.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "bold": true,
+              "text": "Solution:",
+              "type": "text"
+            },
+            {
+              "text": " Shared context.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "bold": true,
+              "text": "Mechanism:",
+              "type": "text"
+            },
+            {
+              "text": " Provider ద్వారా values అందుబాటులో ఉంచడం, Consumer ద్వారా access చేయడం.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "bold": true,
+              "text": "Boundary:",
+              "type": "text"
+            },
+            {
+              "text": " Context స్వయంగా stateని manage చేయదు. State management కోసం ",
+              "type": "text"
+            },
+            {
+              "text": "useState",
+              "type": "code"
+            },
+            {
+              "text": ", ",
+              "type": "text"
+            },
+            {
+              "text": "useReducer",
+              "type": "code"
+            },
+            {
+              "text": " వంటివి ఉపయోగించవచ్చు.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "text": "ఈ నాలుగు విషయాలు అర్థం చేసుకుంటే Context APIకి సంబంధించిన fundamental mental model ఏర్పడుతుంది.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "text": "అయితే historical details అన్నీ memorize చేయాల్సిన అవసరం లేదు. Problem, solution, mechanism, limitations మీద పట్టు సాధించడం ముఖ్యం.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "version": 1
+    },
+    "conversationUrl": "https://chatgpt.com/s/t_6b1907dbe6ec8191af4a45db26fdb226",
+    "id": "399c0ad5-d372-4b7b-aa9c-2621fb8086b8",
+    "label": "context API Example",
+    "metadata": {
+      "createdAt": 1796802463488,
+      "selectedText": "మీ learning approach సరైనది. ఒక technology ఎలా ఉపయోగించాలో తెలుసుకోవడం కంటే, అది ఎందుకు అవసరమైంది? అంతకుముందు ఉన్న solutionలో limitation ఏంటి? అని తెలుసుకోవడం వల్ల conceptకి బలమైన foundation ఏర్పడుతుంది.\n\n1. Context APIకి ముందు ఉన్న సమస్య ఏంటి?\nReactలో defaultగా parent component నుంచి child componentకి information పంపించడానికి Props ఉపయోగిస్తాం.\n\nఒక applicationలో App దగ్గర user information ఉందనుకుందాం. ఆ information Profile componentకి అవసరం.\n\n\nTraditional props-based data flow\nఇక్కడ Dashboard, Sidebarకి user information అవసరం లేదు. అయినప్పటికీ Profileకి చేరవేయడానికి ఆ components ద్వారా props pass చేయాల్సి వస్తుంది.\n\nదీనినే Prop Drilling అంటారు.\n\nదీనివల్ల unnecessary dependencies, repetitive code, maintenance complexity పెరుగుతాయి.\n\n2. Context API ఏం solve చేస్తుంది?\nIntermediate components ద్వారా explicitly props pass చేయకుండా, component treeలో అవసరమైన componentsకి shared information అందుబాటులో ఉంచుతుంది.\n\n\nContext-based data access — no intermediate prop passing\nఇప్పుడు Profile component useContext() ద్వారా user informationని access చేయగలదు.\n\n3. Context API దేనికి replacement?\nContext API అనేది Propsకి replacement కాదు. Deep component treesలో shared data అందించడానికి explicit prop passingకి ఒక alternative.\n\nRequirement\n\nApproach\n\nParent నుంచి childకి data పంపించడం\n\nProps\n\nMultiple components మధ్య state share చేయడం\n\nLifting State Up\n\nDeeply nested componentsకి shared data అందించడం\n\nContext API\n\nComplex shared state management\n\nRedux, Zustand వంటి solutions\n\n4. Context API ఎప్పుడు introduce అయింది?\nReact 16.3 (2018): Modern Context API (createContext, Provider, Consumer) introduce అయింది. అంతకుముందు Legacy Context API ఉండేది.\n\nReact 16.8 (2019): useContext() hook introduce అయింది. Context consume చేయడం మరింత సులభమైంది.\n\n5. గుర్తుపెట్టుకోవాల్సిన fundamental concept\nProblem: Prop Drilling.\n\nSolution: Shared context.\n\nMechanism: Provider ద్వారా values అందుబాటులో ఉంచడం, Consumer ద్వారా access చేయడం.\n\nBoundary: Context స్వయంగా stateని manage చేయదు. State management కోసం useState, useReducer వంటివి ఉపయోగించవచ్చు.\n\nఈ నాలుగు విషయాలు అర్థం చేసుకుంటే Context APIకి సంబంధించిన fundamental mental model ఏర్పడుతుంది.\n\nఅయితే historical details అన్నీ memorize చేయాల్సిన అవసరం లేదు. Problem, solution, mechanism, limitations మీద పట్టు సాధించడం ముఖ్యం.",
+      "tags": [
+        "react-auth"
+      ]
+    },
+    "scope": "chatgpt:6b177b7b-fa68-83ee-b919-d7dab7a78947",
+    "searchText": "మీ learning approach సరైనది. ఒక technology ఎలా ఉపయోగించాలో తెలుసుకోవడం కంటే, అది ఎందుకు అవసరమైంది? అంతకుముందు ఉన్న solutionలో limitation ఏంటి? అని తెలుసుకోవడం వల్ల conceptకి బలమైన foundation ఏర్పడుతుంది. 1. Context APIకి ముందు ఉన్న సమస్య ఏంటి? Reactలో defaultగా parent component నుంచి child componentకి information పంపించడానికి Props ఉపయోగిస్తాం. ఒక applicationలో App దగ్గర user information ఉందనుకుందాం. ఆ information Profile componentకి అవసరం. ఇక్కడ Dashboard, Sidebarకి user information అవసరం లేదు. అయినప్పటికీ Profileకి చేరవేయడానికి ఆ components ద్వారా props pass చేయాల్సి వస్తుంది. దీనినే Prop Drilling అంటారు. దీనివల్ల unnecessary dependencies, repetitive code, maintenance complexity పెరుగుతాయి. 2. Context API ఏం solve చేస్తుంది? Intermediate components ద్వారా explicitly props pass చేయకుండా, component treeలో అవసరమైన componentsకి shared information అందుబాటులో ఉంచుతుంది. ఇప్పుడు Profile component useContext() ద్వారా user informationని access చేయగలదు. 3. Context API దేనికి replacement? Context API అనేది Propsకి replacement కాదు. Deep component treesలో shared data అందించడానికి explicit prop passingకి ఒక alternative. Requirement Approach Parent నుంచి childకి data పంపించడం Props Multiple components మధ్య state share చేయడం Lifting State Up Deeply nested componentsకి shared data అందించడం Context API Complex shared state management Redux, Zustand వంటి solutions 4. Context API ఎప్పుడు introduce అయింది? React 16.3 (2018): Modern Context API (createContext, Provider, Consumer) introduce అయింది. అంతకుముందు Legacy Context API ఉండేది. React 16.8 (2019): useContext() hook introduce అయింది. Context consume చేయడం మరింత సులభమైంది. 5. గుర్తుపెట్టుకోవాల్సిన fundamental concept Problem: Prop Drilling. Solution: Shared context. Mechanism: Provider ద్వారా values అందుబాటులో ఉంచడం, Consumer ద్వారా access చేయడం. Boundary: Context స్వయంగా stateని manage చేయదు. State management కోసం useState, useReducer వంటివి ఉపయోగించవచ్చు. ఈ నాలుగు విషయాలు అర్థం చేసుకుంటే Context APIకి సంబంధించిన fundamental mental model ఏర్పడుతుంది. అయితే historical details అన్నీ memorize చేయాల్సిన అవసరం లేదు. Problem, solution, mechanism, limitations మీద పట్టు సాధించడం ముఖ్యం.",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset",
+        "value": {
+          "end": 2210,
+          "start": 0
+        }
+      },
+      "messageId": "9bf97b13-4b49-4127-ac39-f799ba737fc9"
+    },
+    "version": 1
+  },
   "3c67e6a2-e791-4c19-bf84-dcd63af9713a": {
     "content": {
       "blocks": [
@@ -4871,6 +5983,682 @@
         }
       },
       "messageId": "f7cef346-85b6-4a4f-92aa-2ca70d4f0d4b"
+    },
+    "version": 1
+  },
+  "4cde8f7a-8b24-4aef-8644-4f57a6f008c3": {
+    "content": {
+      "blocks": [
+        {
+          "inlines": [
+            {
+              "bold": true,
+              "text": "1. AuthProvider ఎందుకు wrap చేస్తున్నాం?",
+              "type": "text"
+            }
+          ],
+          "level": 2,
+          "type": "heading"
+        },
+        {
+          "language": "javascript",
+          "text": "<AuthProvider>\n  <App />\n</AuthProvider>",
+          "type": "code-block"
+        },
+        {
+          "inlines": [
+            {
+              "text": "AuthProvider",
+              "type": "code"
+            },
+            {
+              "text": " authenticationకి సంబంధించిన state, functions అందిస్తుంది.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "text": "ఉదాహరణకు:",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "language": "javascript",
+          "text": "{\n  user,\n  isAuthenticated,\n  login,\n  logout\n}",
+          "type": "code-block"
+        },
+        {
+          "inlines": [
+            {
+              "text": "App",
+              "type": "code"
+            },
+            {
+              "text": " మాత్రమే కాకుండా, దాని లోపల ఎంత లోతులో ఉన్న component అయినా ",
+              "type": "text"
+            },
+            {
+              "text": "useContext()",
+              "type": "code"
+            },
+            {
+              "text": " ద్వారా ఈ informationని access చేయగలదు.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "root": {
+            "border": "1px solid rgba(255, 255, 255, 0.15)",
+            "children": [
+              {
+                "align": "center",
+                "background": "rgb(48, 48, 48)",
+                "border": "1px solid rgba(255, 255, 255, 0.15)",
+                "children": [
+                  {
+                    "color": "rgb(237, 237, 237)",
+                    "fontSize": "16px",
+                    "fontWeight": "600",
+                    "lineHeight": "26px",
+                    "role": "text",
+                    "text": "AuthProvider"
+                  },
+                  {
+                    "color": "rgb(205, 205, 205)",
+                    "fontSize": "14px",
+                    "lineHeight": "18.2px",
+                    "marginTop": "4px",
+                    "role": "text",
+                    "text": "Authentication state & functions"
+                  }
+                ],
+                "color": "rgb(237, 237, 237)",
+                "direction": "column",
+                "fill": true,
+                "padding": "12px",
+                "radius": "8px",
+                "role": "box"
+              },
+              {
+                "displayHeight": 148,
+                "displayWidth": 742,
+                "fill": true,
+                "height": 60,
+                "role": "image",
+                "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20font-family%3D%22-apple-system-body%2C%20ui-sans-serif%2C%20-apple-system%2C%20system-ui%2C%20%26quot%3BSegoe%20UI%26quot%3B%2C%20Helvetica%2C%20%26quot%3BApple%20Color%20Emoji%26quot%3B%2C%20Arial%2C%20sans-serif%2C%20%26quot%3BSegoe%20UI%20Emoji%26quot%3B%2C%20%26quot%3BSegoe%20UI%20Symbol%26quot%3B%22%20font-weight%3D%22400%22%20data-d-component%3D%22svg%22%20fill%3D%22currentColor%22%20style%3D%22color%3Argb(237%2C%20237%2C%20237)%22%20viewBox%3D%220%200%20320%2064%22%20width%3D%22100%25%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cpath%20d%3D%22M160%200%20V10%22%20stroke%3D%22currentColor%22%20stroke-opacity%3D%22.5%22%2F%3E%3Crect%20x%3D%22120%22%20y%3D%2210%22%20width%3D%2280%22%20height%3D%2226%22%20rx%3D%225%22%20stroke%3D%22currentColor%22%20stroke-opacity%3D%22.4%22%20fill%3D%22none%22%2F%3E%3Ctext%20x%3D%22160%22%20y%3D%2227%22%20font-size%3D%2212%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3EApp%3C%2Ftext%3E%3Cpath%20d%3D%22M160%2036%20V46%20H53%20V64%20M160%2046%20V64%20M160%2046%20H267%20V64%22%20stroke%3D%22currentColor%22%20stroke-opacity%3D%22.5%22%20fill%3D%22none%22%2F%3E%3C%2Fsvg%3E",
+                "width": 300
+              },
+              {
+                "children": [
+                  {
+                    "align": "center",
+                    "border": "1px solid rgba(255, 255, 255, 0.15)",
+                    "children": [
+                      {
+                        "color": "rgb(237, 237, 237)",
+                        "fontSize": "16px",
+                        "fontWeight": "600",
+                        "lineHeight": "26px",
+                        "role": "text",
+                        "text": "Login"
+                      },
+                      {
+                        "color": "rgb(205, 205, 205)",
+                        "fontSize": "14px",
+                        "lineHeight": "18.2px",
+                        "marginTop": "4px",
+                        "role": "text",
+                        "text": "useContext()"
+                      }
+                    ],
+                    "color": "rgb(237, 237, 237)",
+                    "direction": "column",
+                    "fill": true,
+                    "padding": "8px",
+                    "radius": "6px",
+                    "role": "box"
+                  },
+                  {
+                    "align": "center",
+                    "border": "1px solid rgba(255, 255, 255, 0.15)",
+                    "children": [
+                      {
+                        "color": "rgb(237, 237, 237)",
+                        "fontSize": "16px",
+                        "fontWeight": "600",
+                        "lineHeight": "26px",
+                        "role": "text",
+                        "text": "Navbar"
+                      },
+                      {
+                        "color": "rgb(205, 205, 205)",
+                        "fontSize": "14px",
+                        "lineHeight": "18.2px",
+                        "marginTop": "4px",
+                        "role": "text",
+                        "text": "useContext()"
+                      }
+                    ],
+                    "color": "rgb(237, 237, 237)",
+                    "direction": "column",
+                    "fill": true,
+                    "padding": "8px",
+                    "radius": "6px",
+                    "role": "box"
+                  },
+                  {
+                    "align": "center",
+                    "border": "1px solid rgba(255, 255, 255, 0.15)",
+                    "children": [
+                      {
+                        "color": "rgb(237, 237, 237)",
+                        "fontSize": "16px",
+                        "fontWeight": "600",
+                        "lineHeight": "26px",
+                        "role": "text",
+                        "text": "Dashboard"
+                      },
+                      {
+                        "color": "rgb(205, 205, 205)",
+                        "fontSize": "14px",
+                        "lineHeight": "18.2px",
+                        "marginTop": "4px",
+                        "role": "text",
+                        "text": "useContext()"
+                      }
+                    ],
+                    "color": "rgb(237, 237, 237)",
+                    "direction": "column",
+                    "fill": true,
+                    "padding": "8px",
+                    "radius": "6px",
+                    "role": "box"
+                  }
+                ],
+                "color": "rgb(237, 237, 237)",
+                "columns": 3,
+                "fill": true,
+                "gap": "8px",
+                "role": "grid"
+              }
+            ],
+            "color": "rgb(237, 237, 237)",
+            "direction": "column",
+            "fill": true,
+            "gap": "8px",
+            "padding": "12px",
+            "radius": "12px",
+            "role": "box"
+          },
+          "type": "visual"
+        },
+        {
+          "inlines": [
+            {
+              "text": "దీనివల్ల ప్రతి componentకి manually props pass చేయాల్సిన అవసరం ఉండదు. దీనినే ",
+              "type": "text"
+            },
+            {
+              "bold": true,
+              "text": "avoiding prop drilling",
+              "type": "text"
+            },
+            {
+              "text": " అంటారు.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "bold": true,
+              "text": "2. BrowserRouter ఎందుకు wrap చేస్తున్నాం?",
+              "type": "text"
+            }
+          ],
+          "level": 2,
+          "type": "heading"
+        },
+        {
+          "language": "javascript",
+          "text": "<BrowserRouter>\n  <App />\n</BrowserRouter>",
+          "type": "code-block"
+        },
+        {
+          "inlines": [
+            {
+              "text": "BrowserRouter",
+              "type": "code"
+            },
+            {
+              "text": " routingకి సంబంధించిన contextని అందిస్తుంది.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "text": "దీని లోపల ఉన్న components ఈ functionalityని ఉపయోగించుకోగలవు:",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "items": [
+            [
+              {
+                "text": "useNavigate()",
+                "type": "code"
+              },
+              {
+                "text": " — ఇంకొక routeకి navigate చేయడానికి.",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "useLocation()",
+                "type": "code"
+              },
+              {
+                "text": " — current URL information తెలుసుకోవడానికి.",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "useParams()",
+                "type": "code"
+              },
+              {
+                "text": " — route parameters పొందడానికి.",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Link",
+                "type": "code"
+              },
+              {
+                "text": ", ",
+                "type": "text"
+              },
+              {
+                "text": "Routes",
+                "type": "code"
+              },
+              {
+                "text": ", ",
+                "type": "text"
+              },
+              {
+                "text": "Route",
+                "type": "code"
+              },
+              {
+                "text": " — navigation, routing కోసం.",
+                "type": "text"
+              }
+            ]
+          ],
+          "kind": "unordered",
+          "type": "list"
+        },
+        {
+          "inlines": [
+            {
+              "bold": true,
+              "text": "3. Wrapping order మార్చితే ఏమవుతుంది?",
+              "type": "text"
+            }
+          ],
+          "level": 2,
+          "type": "heading"
+        },
+        {
+          "root": {
+            "border": "1px solid rgba(255, 255, 255, 0.15)",
+            "children": [
+              {
+                "color": "rgb(237, 237, 237)",
+                "fontSize": "16px",
+                "fontWeight": "600",
+                "lineHeight": "26px",
+                "role": "text",
+                "text": "Current approach"
+              },
+              {
+                "border": "1px solid rgba(255, 255, 255, 0.15)",
+                "children": [
+                  {
+                    "color": "rgb(37, 99, 235)",
+                    "fontSize": "14px",
+                    "fontWeight": "500",
+                    "lineHeight": "20px",
+                    "role": "text",
+                    "text": "BrowserRouter"
+                  },
+                  {
+                    "border": "1px solid rgba(255, 255, 255, 0.15)",
+                    "children": [
+                      {
+                        "color": "rgb(22, 163, 74)",
+                        "fontSize": "14px",
+                        "fontWeight": "500",
+                        "lineHeight": "20px",
+                        "role": "text",
+                        "text": "AuthProvider"
+                      },
+                      {
+                        "align": "center",
+                        "background": "rgb(0, 0, 0)",
+                        "children": [
+                          {
+                            "color": "rgb(237, 237, 237)",
+                            "fontSize": "16px",
+                            "lineHeight": "26px",
+                            "role": "text",
+                            "text": "App"
+                          }
+                        ],
+                        "color": "rgb(237, 237, 237)",
+                        "direction": "column",
+                        "fill": true,
+                        "padding": "8px",
+                        "radius": "6px",
+                        "role": "box"
+                      }
+                    ],
+                    "color": "rgb(237, 237, 237)",
+                    "direction": "column",
+                    "fill": true,
+                    "gap": "8px",
+                    "padding": "8px",
+                    "radius": "8px",
+                    "role": "box"
+                  }
+                ],
+                "color": "rgb(237, 237, 237)",
+                "direction": "column",
+                "fill": true,
+                "gap": "8px",
+                "padding": "8px",
+                "radius": "8px",
+                "role": "box"
+              },
+              {
+                "color": "rgb(237, 237, 237)",
+                "fontSize": "14px",
+                "lineHeight": "20px",
+                "role": "text",
+                "text": "AuthProvider routing contextని access చేయగలదు."
+              },
+              {
+                "color": "rgb(4, 184, 76)",
+                "fontSize": "14px",
+                "lineHeight": "20px",
+                "role": "text",
+                "text": "Appకి రెండు contexts అందుబాటులో ఉంటాయి."
+              }
+            ],
+            "color": "rgb(237, 237, 237)",
+            "direction": "column",
+            "fill": true,
+            "gap": "8px",
+            "padding": "8px",
+            "radius": "12px",
+            "role": "box"
+          },
+          "type": "visual"
+        },
+        {
+          "root": {
+            "border": "1px solid rgba(255, 255, 255, 0.15)",
+            "children": [
+              {
+                "color": "rgb(237, 237, 237)",
+                "fontSize": "16px",
+                "fontWeight": "600",
+                "lineHeight": "26px",
+                "role": "text",
+                "text": "Reversed approach"
+              },
+              {
+                "border": "1px solid rgba(255, 255, 255, 0.15)",
+                "children": [
+                  {
+                    "color": "rgb(22, 163, 74)",
+                    "fontSize": "14px",
+                    "fontWeight": "500",
+                    "lineHeight": "20px",
+                    "role": "text",
+                    "text": "AuthProvider"
+                  },
+                  {
+                    "border": "1px solid rgba(255, 255, 255, 0.15)",
+                    "children": [
+                      {
+                        "color": "rgb(37, 99, 235)",
+                        "fontSize": "14px",
+                        "fontWeight": "500",
+                        "lineHeight": "20px",
+                        "role": "text",
+                        "text": "BrowserRouter"
+                      },
+                      {
+                        "align": "center",
+                        "background": "rgb(0, 0, 0)",
+                        "children": [
+                          {
+                            "color": "rgb(237, 237, 237)",
+                            "fontSize": "16px",
+                            "lineHeight": "26px",
+                            "role": "text",
+                            "text": "App"
+                          }
+                        ],
+                        "color": "rgb(237, 237, 237)",
+                        "direction": "column",
+                        "fill": true,
+                        "padding": "8px",
+                        "radius": "6px",
+                        "role": "box"
+                      }
+                    ],
+                    "color": "rgb(237, 237, 237)",
+                    "direction": "column",
+                    "fill": true,
+                    "gap": "8px",
+                    "padding": "8px",
+                    "radius": "8px",
+                    "role": "box"
+                  }
+                ],
+                "color": "rgb(237, 237, 237)",
+                "direction": "column",
+                "fill": true,
+                "gap": "8px",
+                "padding": "8px",
+                "radius": "8px",
+                "role": "box"
+              },
+              {
+                "color": "rgb(237, 237, 237)",
+                "fontSize": "14px",
+                "lineHeight": "20px",
+                "role": "text",
+                "text": "AuthProvider routing contextని access చేయలేదు."
+              },
+              {
+                "color": "rgb(4, 184, 76)",
+                "fontSize": "14px",
+                "lineHeight": "20px",
+                "role": "text",
+                "text": "Appకి రెండు contexts అందుబాటులో ఉంటాయి."
+              }
+            ],
+            "color": "rgb(237, 237, 237)",
+            "direction": "column",
+            "fill": true,
+            "gap": "8px",
+            "padding": "8px",
+            "radius": "12px",
+            "role": "box"
+          },
+          "type": "visual"
+        },
+        {
+          "inlines": [
+            {
+              "text": "రెండో approach కూడా valid. కానీ ",
+              "type": "text"
+            },
+            {
+              "text": "AuthProvider",
+              "type": "code"
+            },
+            {
+              "text": "లో ",
+              "type": "text"
+            },
+            {
+              "text": "useNavigate()",
+              "type": "code"
+            },
+            {
+              "text": " ఉపయోగిస్తే error వస్తుంది. ఎందుకంటే అది ",
+              "type": "text"
+            },
+            {
+              "text": "BrowserRouter",
+              "type": "code"
+            },
+            {
+              "text": " బయట ఉంది.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "text": "మన actual ",
+              "type": "text"
+            },
+            {
+              "text": "AuthProvider",
+              "type": "code"
+            },
+            {
+              "text": "లో routing hooks ఉపయోగించామో లేదో code చూసినప్పుడు తెలుస్తుంది.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "version": 1
+    },
+    "conversationUrl": "https://chatgpt.com/s/t_6b18f14f79288191a7e7c94f373f87a6",
+    "id": "4cde8f7a-8b24-4aef-8644-4f57a6f008c3",
+    "label": "why wrapping?",
+    "metadata": {
+      "createdAt": 1796831998984,
+      "selectedText": "1. AuthProvider ఎందుకు wrap చేస్తున్నాం?\n<AuthProvider>\n  <App />\n</AuthProvider>\n\nAuthProvider authenticationకి సంబంధించిన state, functions అందిస్తుంది.\n\nఉదాహరణకు:\n\n{\n  user,\n  isAuthenticated,\n  login,\n  logout\n}\n\nApp మాత్రమే కాకుండా, దాని లోపల ఎంత లోతులో ఉన్న component అయినా useContext() ద్వారా ఈ informationని access చేయగలదు.\n\nAuthProvider\n\nAuthentication state & functions\n\nLogin\n\nuseContext()\nNavbar\n\nuseContext()\nDashboard\n\nuseContext()\nదీనివల్ల ప్రతి componentకి manually props pass చేయాల్సిన అవసరం ఉండదు. దీనినే avoiding prop drilling అంటారు.\n\n2. BrowserRouter ఎందుకు wrap చేస్తున్నాం?\n<BrowserRouter>\n  <App />\n</BrowserRouter>\n\nBrowserRouter routingకి సంబంధించిన contextని అందిస్తుంది.\n\nదీని లోపల ఉన్న components ఈ functionalityని ఉపయోగించుకోగలవు:\n\nuseNavigate() — ఇంకొక routeకి navigate చేయడానికి.\n\nuseLocation() — current URL information తెలుసుకోవడానికి.\n\nuseParams() — route parameters పొందడానికి.\n\nLink, Routes, Route — navigation, routing కోసం.\n\n3. Wrapping order మార్చితే ఏమవుతుంది?\nCurrent approach\n\nBrowserRouter\n\nAuthProvider\n\nApp\nAuthProvider routing contextని access చేయగలదు.\n\nAppకి రెండు contexts అందుబాటులో ఉంటాయి.\n\nReversed approach\n\nAuthProvider\n\nBrowserRouter\n\nApp\nAuthProvider routing contextని access చేయలేదు.\n\nAppకి రెండు contexts అందుబాటులో ఉంటాయి.\n\nరెండో approach కూడా valid. కానీ AuthProviderలో useNavigate() ఉపయోగిస్తే error వస్తుంది. ఎందుకంటే అది BrowserRouter బయట ఉంది.\n\nమన actual AuthProviderలో routing hooks ఉపయోగించామో లేదో code చూసినప్పుడు తెలుస్తుంది.",
+      "tags": [
+        "react-auth"
+      ]
+    },
+    "scope": "chatgpt:6b177b7b-fa68-83ee-b919-d7dab7a78947",
+    "searchText": "1. AuthProvider ఎందుకు wrap చేస్తున్నాం? <AuthProvider> <App /> </AuthProvider> AuthProvider authenticationకి సంబంధించిన state, functions అందిస్తుంది. ఉదాహరణకు: { user, isAuthenticated, login, logout } App మాత్రమే కాకుండా, దాని లోపల ఎంత లోతులో ఉన్న component అయినా useContext() ద్వారా ఈ informationని access చేయగలదు. దీనివల్ల ప్రతి componentకి manually props pass చేయాల్సిన అవసరం ఉండదు. దీనినే avoiding prop drilling అంటారు. 2. BrowserRouter ఎందుకు wrap చేస్తున్నాం? <BrowserRouter> <App /> </BrowserRouter> BrowserRouter routingకి సంబంధించిన contextని అందిస్తుంది. దీని లోపల ఉన్న components ఈ functionalityని ఉపయోగించుకోగలవు: useNavigate() — ఇంకొక routeకి navigate చేయడానికి. useLocation() — current URL information తెలుసుకోవడానికి. useParams() — route parameters పొందడానికి. Link, Routes, Route — navigation, routing కోసం. 3. Wrapping order మార్చితే ఏమవుతుంది? రెండో approach కూడా valid. కానీ AuthProviderలో useNavigate() ఉపయోగిస్తే error వస్తుంది. ఎందుకంటే అది BrowserRouter బయట ఉంది. మన actual AuthProviderలో routing hooks ఉపయోగించామో లేదో code చూసినప్పుడు తెలుస్తుంది.",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset",
+        "value": {
+          "end": 1658,
+          "start": 201
+        }
+      },
+      "messageId": "0c89f5b7-ad97-4b93-95d0-e1ef8dabd163"
+    },
+    "version": 1
+  },
+  "4d0b3b9b-0f0c-4fdc-a1c7-cf5b76e4750a": {
+    "content": {
+      "blocks": [
+        {
+          "inlines": [
+            {
+              "bold": true,
+              "text": "Recommended version:",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "text": "I'd like to brush up on a few technical topics. Could you please give me a couple of days to prepare for the interview?",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "text": "లేదా ఒకే sentenceలో చెప్పాలంటే:",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "text": "Could you please give me a couple of days to brush up on a few technical topics before the interview?",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "version": 1
+    },
+    "id": "4d0b3b9b-0f0c-4fdc-a1c7-cf5b76e4750a",
+    "metadata": {
+      "createdAt": 1796797006567,
+      "selectedText": "Recommended version:\n\nI'd like to brush up on a few technical topics. Could you please give me a couple of days to prepare for the interview?\n\nలేదా ఒకే sentenceలో చెప్పాలంటే:\n\nCould you please give me a couple of days to brush up on a few technical topics before the interview?",
+      "tags": [
+        "meanings"
+      ]
+    },
+    "scope": "chatgpt:6b177b7b-fa68-83ee-b919-d7dab7a78947",
+    "searchText": "Recommended version: I'd like to brush up on a few technical topics. Could you please give me a couple of days to prepare for the interview? లేదా ఒకే sentenceలో చెప్పాలంటే: Could you please give me a couple of days to brush up on a few technical topics before the interview?",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset",
+        "value": {
+          "end": 539,
+          "start": 268
+        }
+      },
+      "messageId": "97efe770-36db-44b1-a65b-91b230e14321"
     },
     "version": 1
   },
@@ -10595,6 +12383,54 @@
     },
     "version": 1
   },
+  "6ac31c0a-b35e-4748-b0cc-a2d55a86209a": {
+    "content": {
+      "blocks": [
+        {
+          "inlines": [
+            {
+              "bold": true,
+              "text": "Interview scheduling సందర్భంలో",
+              "type": "text"
+            }
+          ],
+          "level": 3,
+          "type": "heading"
+        },
+        {
+          "inlines": [
+            {
+              "text": "I'd appreciate a couple of days to revisit a few technical topics and prepare for the interview.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "version": 1
+    },
+    "id": "6ac31c0a-b35e-4748-b0cc-a2d55a86209a",
+    "metadata": {
+      "createdAt": 1796797023334,
+      "selectedText": "Interview scheduling సందర్భంలో\nI'd appreciate a couple of days to revisit a few technical topics and prepare for the interview.",
+      "tags": [
+        "meanings"
+      ]
+    },
+    "scope": "chatgpt:6b177b7b-fa68-83ee-b919-d7dab7a78947",
+    "searchText": "Interview scheduling సందర్భంలో I'd appreciate a couple of days to revisit a few technical topics and prepare for the interview.",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset",
+        "value": {
+          "end": 1045,
+          "start": 919
+        }
+      },
+      "messageId": "dc4cbfe3-96ff-4cfd-a579-3fea450a3e82"
+    },
+    "version": 1
+  },
   "6b9e1854-d7b4-4f9c-8da2-c865d13c8af0": {
     "content": {
       "blocks": [
@@ -10752,6 +12588,128 @@
         }
       },
       "messageId": "0a36af1f-b739-4c9a-8d7b-03e9f663506f"
+    },
+    "version": 1
+  },
+  "71e21ba9-4d40-4d2a-9f19-524220c9c83f": {
+    "content": {
+      "blocks": [
+        {
+          "inlines": [
+            {
+              "bold": true,
+              "text": "Provider Pattern అంటే ఏమిటి?",
+              "type": "text"
+            }
+          ],
+          "level": 3,
+          "type": "heading"
+        },
+        {
+          "inlines": [
+            {
+              "text": "State మరియు దానికి సంబంధించిన logicని ఒక componentలో maintain చేసి, Context Provider ద్వారా descendant componentsకి అందించే విధానాన్ని ",
+              "type": "text"
+            },
+            {
+              "bold": true,
+              "text": "Provider Pattern",
+              "type": "text"
+            },
+            {
+              "text": " అంటారు.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "text": "ఇక్కడ ",
+              "type": "text"
+            },
+            {
+              "text": "AuthProvider",
+              "type": "code"
+            },
+            {
+              "text": " రెండు responsibilities నిర్వహిస్తోంది:",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "items": [
+            [
+              {
+                "text": "useState",
+                "type": "code"
+              },
+              {
+                "text": " ద్వారా authentication stateని manage చేయడం.",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "Context Provider ద్వారా ఆ stateని descendant componentsకి అందించడం.",
+                "type": "text"
+              }
+            ]
+          ],
+          "kind": "ordered",
+          "start": 1,
+          "type": "list"
+        },
+        {
+          "inlines": [
+            {
+              "bold": true,
+              "text": "Custom Provider Component",
+              "type": "text"
+            },
+            {
+              "text": " అనేది component పేరు/type. ",
+              "type": "text"
+            },
+            {
+              "bold": true,
+              "text": "Provider Pattern",
+              "type": "text"
+            },
+            {
+              "text": " అనేది మనం అనుసరిస్తున్న design approach.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "version": 1
+    },
+    "conversationUrl": "https://chatgpt.com/s/t_6b1993e322dc8191b197476cc0e3b3bb",
+    "id": "71e21ba9-4d40-4d2a-9f19-524220c9c83f",
+    "label": "Provider Pattern",
+    "metadata": {
+      "createdAt": 1796838367097,
+      "selectedText": "Provider Pattern అంటే ఏమిటి?\nState మరియు దానికి సంబంధించిన logicని ఒక componentలో maintain చేసి, Context Provider ద్వారా descendant componentsకి అందించే విధానాన్ని Provider Pattern అంటారు.\n\nఇక్కడ AuthProvider రెండు responsibilities నిర్వహిస్తోంది:\n\nuseState ద్వారా authentication stateని manage చేయడం.\n\nContext Provider ద్వారా ఆ stateని descendant componentsకి అందించడం.\n\nCustom Provider Component అనేది component పేరు/type. Provider Pattern అనేది మనం అనుసరిస్తున్న design approach.",
+      "tags": [
+        "react-auth"
+      ]
+    },
+    "scope": "chatgpt:6b177b7b-fa68-83ee-b919-d7dab7a78947",
+    "searchText": "Provider Pattern అంటే ఏమిటి? State మరియు దానికి సంబంధించిన logicని ఒక componentలో maintain చేసి, Context Provider ద్వారా descendant componentsకి అందించే విధానాన్ని Provider Pattern అంటారు. ఇక్కడ AuthProvider రెండు responsibilities నిర్వహిస్తోంది: useState ద్వారా authentication stateని manage చేయడం. Context Provider ద్వారా ఆ stateని descendant componentsకి అందించడం. Custom Provider Component అనేది component పేరు/type. Provider Pattern అనేది మనం అనుసరిస్తున్న design approach.",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset",
+        "value": {
+          "end": 720,
+          "start": 247
+        }
+      },
+      "messageId": "cab83524-185e-4915-850f-2aec2066b695"
     },
     "version": 1
   },
@@ -16605,6 +18563,110 @@
     },
     "version": 1
   },
+  "865aab64-290b-4d0e-a806-7366d47fb07f": {
+    "content": {
+      "blocks": [
+        {
+          "inlines": [
+            {
+              "bold": true,
+              "text": "App.jsx",
+              "type": "text"
+            }
+          ],
+          "level": 3,
+          "type": "heading"
+        },
+        {
+          "language": "javascript",
+          "text": "import { createContext, useContext } from \"react\";\n\nconst UserContext = createContext();\n\nfunction App() {\n  return (\n    <UserContext.Provider value=\"Santhosh\">\n      <Dashboard />\n    </UserContext.Provider>\n  );\n}\n\nfunction Dashboard() {\n  return <Profile />;\n}\n\nfunction Profile() {\n  const user = useContext(UserContext);\n\n  return <h1>Welcome, {user}</h1>;\n}\n\nexport default App;",
+          "type": "code-block"
+        },
+        {
+          "inlines": [
+            {
+              "bold": true,
+              "text": "Data flow",
+              "type": "text"
+            }
+          ],
+          "level": 3,
+          "type": "heading"
+        },
+        {
+          "root": {
+            "background": "rgb(27, 27, 27)",
+            "border": "1px solid rgba(255, 255, 255, 0.15)",
+            "children": [
+              {
+                "displayHeight": 505,
+                "displayWidth": 734,
+                "fill": true,
+                "height": 150,
+                "role": "image",
+                "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20font-family%3D%22-apple-system-body%2C%20ui-sans-serif%2C%20-apple-system%2C%20system-ui%2C%20%26quot%3BSegoe%20UI%26quot%3B%2C%20Helvetica%2C%20%26quot%3BApple%20Color%20Emoji%26quot%3B%2C%20Arial%2C%20sans-serif%2C%20%26quot%3BSegoe%20UI%20Emoji%26quot%3B%2C%20%26quot%3BSegoe%20UI%20Symbol%26quot%3B%22%20font-weight%3D%22400%22%20data-d-component%3D%22svg%22%20fill%3D%22currentColor%22%20style%3D%22color%3Argb(237%2C%20237%2C%20237)%22%20viewBox%3D%220%200%20320%20220%22%20width%3D%22100%25%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Crect%20x%3D%2210%22%20y%3D%225%22%20width%3D%22155%22%20height%3D%2236%22%20rx%3D%226%22%20fill%3D%22none%22%20stroke%3D%22%23888%22%2F%3E%3Ctext%20x%3D%2287.5%22%20y%3D%2227%22%20font-size%3D%2212%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3EApp%3C%2Ftext%3E%3Cpath%20d%3D%22M87%2041%20V62%22%20stroke%3D%22%23888%22%20fill%3D%22none%22%2F%3E%3Crect%20x%3D%2210%22%20y%3D%2262%22%20width%3D%22155%22%20height%3D%2236%22%20rx%3D%226%22%20fill%3D%22%230d948815%22%20stroke%3D%22%230d9488%22%2F%3E%3Ctext%20x%3D%2287.5%22%20y%3D%2284%22%20font-size%3D%2212%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3EUserContext.Provider%3C%2Ftext%3E%3Cpath%20d%3D%22M87%2098%20V119%22%20stroke%3D%22%23888%22%20fill%3D%22none%22%2F%3E%3Crect%20x%3D%2210%22%20y%3D%22119%22%20width%3D%22155%22%20height%3D%2236%22%20rx%3D%226%22%20fill%3D%22none%22%20stroke%3D%22%23888%22%2F%3E%3Ctext%20x%3D%2287.5%22%20y%3D%22141%22%20font-size%3D%2212%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3EDashboard%3C%2Ftext%3E%3Cpath%20d%3D%22M87%20155%20V176%22%20stroke%3D%22%23888%22%20fill%3D%22none%22%2F%3E%3Crect%20x%3D%2210%22%20y%3D%22176%22%20width%3D%22155%22%20height%3D%2236%22%20rx%3D%226%22%20fill%3D%22%230d948815%22%20stroke%3D%22%230d9488%22%2F%3E%3Ctext%20x%3D%2287.5%22%20y%3D%22198%22%20font-size%3D%2212%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3EProfile%3C%2Ftext%3E%3Cpath%20d%3D%22M165%2080%20H280%20V194%20H165%22%20fill%3D%22none%22%20stroke%3D%22%230d9488%22%20stroke-width%3D%221.7%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Cpath%20d%3D%22M173%20189%20L165%20194%20L173%20199%22%20fill%3D%22none%22%20stroke%3D%22%230d9488%22%20stroke-width%3D%221.7%22%2F%3E%3Ctext%20x%3D%22220%22%20y%3D%2269%22%20font-size%3D%2211%22%20text-anchor%3D%22middle%22%20fill%3D%22%230d9488%22%3Evalue%3D%22Santhosh%22%3C%2Ftext%3E%3Ctext%20x%3D%22220%22%20y%3D%22139%22%20font-size%3D%2212%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3EuseContext()%3C%2Ftext%3E%3C%2Fsvg%3E",
+                "width": 218
+              },
+              {
+                "background": "rgba(255, 255, 255, 0.15)",
+                "color": "rgb(237, 237, 237)",
+                "marginTop": "16px",
+                "padding": "8px 0px",
+                "role": "divider"
+              },
+              {
+                "color": "rgb(205, 205, 205)",
+                "fontSize": "14px",
+                "lineHeight": "18.2px",
+                "marginTop": "16px",
+                "role": "text",
+                "text": "Output"
+              },
+              {
+                "color": "rgb(237, 237, 237)",
+                "fontSize": "20px",
+                "fontWeight": "600",
+                "lineHeight": "28px",
+                "marginTop": "8px",
+                "role": "text",
+                "text": "Welcome, Santhosh"
+              }
+            ],
+            "color": "rgb(237, 237, 237)",
+            "direction": "column",
+            "fill": true,
+            "padding": "16px",
+            "radius": "16px",
+            "role": "box"
+          },
+          "type": "visual"
+        }
+      ],
+      "version": 1
+    },
+    "id": "865aab64-290b-4d0e-a806-7366d47fb07f",
+    "label": "Example",
+    "metadata": {
+      "createdAt": 1796812431954,
+      "selectedText": "App.jsx\nimport { createContext, useContext } from \"react\";\n\nconst UserContext = createContext();\n\nfunction App() {\n  return (\n    <UserContext.Provider value=\"Santhosh\">\n      <Dashboard />\n    </UserContext.Provider>\n  );\n}\n\nfunction Dashboard() {\n  return <Profile />;\n}\n\nfunction Profile() {\n  const user = useContext(UserContext);\n\n  return <h1>Welcome, {user}</h1>;\n}\n\nexport default App;\n\nData flow\n\nOutput\nWelcome, Santhosh",
+      "tags": [
+        "react-auth"
+      ]
+    },
+    "scope": "chatgpt:6b177b7b-fa68-83ee-b919-d7dab7a78947",
+    "searchText": "App.jsx import { createContext, useContext } from \"react\"; const UserContext = createContext(); function App() { return ( <UserContext.Provider value=\"Santhosh\"> <Dashboard /> </UserContext.Provider> ); } function Dashboard() { return <Profile />; } function Profile() { const user = useContext(UserContext); return <h1>Welcome, {user}</h1>; } export default App; Data flow",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset",
+        "value": {
+          "end": 528,
+          "start": 94
+        }
+      },
+      "messageId": "350b7a1c-98c3-43e5-8019-33c9fa8e3dd0"
+    },
+    "version": 1
+  },
   "8b98a77d-7789-4504-b676-107bdacd5b0d": {
     "content": {
       "blocks": [
@@ -17169,6 +19231,53 @@
     },
     "version": 1
   },
+  "97b6182f-e8b8-43b3-90d6-2e3dd0e6cb97": {
+    "content": {
+      "blocks": [
+        {
+          "inlines": [
+            {
+              "text": "మనం high-levelలో ఈ రెండు branchesగా organize చేసుకుందాం.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "displayHeight": 788,
+          "displayWidth": 734,
+          "height": 150,
+          "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20font-family%3D%22-apple-system-body%2C%20ui-sans-serif%2C%20-apple-system%2C%20system-ui%2C%20%26quot%3BSegoe%20UI%26quot%3B%2C%20Helvetica%2C%20%26quot%3BApple%20Color%20Emoji%26quot%3B%2C%20Arial%2C%20sans-serif%2C%20%26quot%3BSegoe%20UI%20Emoji%26quot%3B%2C%20%26quot%3BSegoe%20UI%20Symbol%26quot%3B%22%20font-weight%3D%22400%22%20data-d-component%3D%22svg%22%20fill%3D%22currentColor%22%20style%3D%22color%3Argb(237%2C%20237%2C%20237)%22%20viewBox%3D%220%200%20340%20365%22%20width%3D%22100%25%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Crect%20x%3D%22110%22%20y%3D%225%22%20width%3D%22120%22%20height%3D%2238%22%20rx%3D%227%22%20fill%3D%22%230d94881a%22%20stroke%3D%22%230d9488%22%2F%3E%3Ctext%20x%3D%22170%22%20y%3D%2229%22%20font-size%3D%2215%22%20font-weight%3D%22600%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3EReact%3C%2Ftext%3E%3Cpath%20d%3D%22M170%2043%20V60%20H85%20V78%20M170%2060%20H255%20V78%22%20stroke%3D%22%23888%22%20stroke-width%3D%221.5%22%20fill%3D%22none%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%2278%22%20width%3D%22164%22%20height%3D%2240%22%20rx%3D%226%22%20fill%3D%22%230d948818%22%20stroke%3D%22%230d9488%22%2F%3E%3Ctext%20x%3D%2285%22%20y%3D%22103%22%20font-size%3D%2212%22%20font-weight%3D%22600%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3EState%20Management%3C%2Ftext%3E%3Crect%20x%3D%22177%22%20y%3D%2278%22%20width%3D%22160%22%20height%3D%2240%22%20rx%3D%226%22%20fill%3D%22%230d948818%22%20stroke%3D%22%230d9488%22%2F%3E%3Ctext%20x%3D%22257%22%20y%3D%22103%22%20font-size%3D%2212%22%20font-weight%3D%22600%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3EData%20Sharing%3C%2Ftext%3E%3Cg%20stroke%3D%22%23888%22%20stroke-width%3D%221.3%22%20fill%3D%22none%22%3E%3Cpath%20d%3D%22M85%20118%20V133%20H12%20V155%20H23%20M12%20155%20V252%20H23%22%2F%3E%3Cpath%20d%3D%22M255%20118%20V133%20H186%20V155%20H197%20M186%20155%20V252%20H197%22%2F%3E%3C%2Fg%3E%3Crect%20x%3D%2223%22%20y%3D%22140%22%20width%3D%22144%22%20height%3D%2286%22%20rx%3D%226%22%20fill%3D%22%2388888808%22%20stroke%3D%22%23888%22%20stroke-opacity%3D%22.7%22%2F%3E%3Ctext%20x%3D%2295%22%20y%3D%22162%22%20font-size%3D%2213%22%20font-weight%3D%22600%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3ELocal%20State%3C%2Ftext%3E%3Ctext%20x%3D%2295%22%20y%3D%22183%22%20font-size%3D%2211%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3EuseState%3C%2Ftext%3E%3Ctext%20x%3D%2295%22%20y%3D%22200%22%20font-size%3D%2211%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3EuseReducer%3C%2Ftext%3E%3Crect%20x%3D%2223%22%20y%3D%22237%22%20width%3D%22144%22%20height%3D%22120%22%20rx%3D%226%22%20fill%3D%22%2388888808%22%20stroke%3D%22%23888%22%20stroke-opacity%3D%22.7%22%2F%3E%3Ctext%20x%3D%2295%22%20y%3D%22259%22%20font-size%3D%2213%22%20font-weight%3D%22600%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3EGlobal%20State%3C%2Ftext%3E%3Ctext%20x%3D%2295%22%20y%3D%22280%22%20font-size%3D%2211%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3ERedux%20Toolkit%3C%2Ftext%3E%3Ctext%20x%3D%2295%22%20y%3D%22297%22%20font-size%3D%2211%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3EZustand%3C%2Ftext%3E%3Ctext%20x%3D%2295%22%20y%3D%22314%22%20font-size%3D%2211%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3EuseState%20%2F%20useReducer%3C%2Ftext%3E%3Ctext%20x%3D%2295%22%20y%3D%22331%22%20font-size%3D%2211%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3E%2B%20Context%20API%3C%2Ftext%3E%3Crect%20x%3D%22197%22%20y%3D%22140%22%20width%3D%22140%22%20height%3D%2286%22%20rx%3D%226%22%20fill%3D%22%2388888808%22%20stroke%3D%22%23888%22%20stroke-opacity%3D%22.7%22%2F%3E%3Ctext%20x%3D%22267%22%20y%3D%22162%22%20font-size%3D%2213%22%20font-weight%3D%22600%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3EProps%3C%2Ftext%3E%3Ctext%20x%3D%22267%22%20y%3D%22183%22%20font-size%3D%2211%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3EParent%20%E2%86%92%20Child%3C%2Ftext%3E%3Ctext%20x%3D%22267%22%20y%3D%22200%22%20font-size%3D%2211%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3EProp%20Drilling%3C%2Ftext%3E%3Crect%20x%3D%22197%22%20y%3D%22237%22%20width%3D%22140%22%20height%3D%2286%22%20rx%3D%226%22%20fill%3D%22%2388888808%22%20stroke%3D%22%23888%22%20stroke-opacity%3D%22.7%22%2F%3E%3Ctext%20x%3D%22267%22%20y%3D%22259%22%20font-size%3D%2213%22%20font-weight%3D%22600%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3EContext%20API%3C%2Ftext%3E%3Ctext%20x%3D%22267%22%20y%3D%22280%22%20font-size%3D%2211%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3EProvider%3C%2Ftext%3E%3Ctext%20x%3D%22267%22%20y%3D%22297%22%20font-size%3D%2211%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3EuseContext%3C%2Ftext%3E%3C%2Fsvg%3E",
+          "type": "image",
+          "width": 140
+        }
+      ],
+      "version": 1
+    },
+    "conversationUrl": "https://chatgpt.com/s/t_6b19276629fc8191acfabd88ae84fd45",
+    "id": "97b6182f-e8b8-43b3-90d6-2e3dd0e6cb97",
+    "label": "high level duagram",
+    "metadata": {
+      "createdAt": 1796810434723,
+      "selectedText": "మనం high-levelలో ఈ రెండు branchesగా organize చేసుకుందాం.\n\n",
+      "tags": [
+        "react-auth"
+      ]
+    },
+    "scope": "chatgpt:6b177b7b-fa68-83ee-b919-d7dab7a78947",
+    "searchText": "మనం high-levelలో ఈ రెండు branchesగా organize చేసుకుందాం.",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset",
+        "value": {
+          "end": 245,
+          "start": 189
+        }
+      },
+      "messageId": "78fd1855-666c-433b-87bf-56cc8ba5b453"
+    },
+    "version": 1
+  },
   "9a16660e-bb64-4f1a-989a-7f44a6719331": {
     "content": {
       "blocks": [
@@ -17431,6 +19540,491 @@
         }
       },
       "messageId": "54e2a69b-4f91-42bc-8bc7-d389ccc60b2b"
+    },
+    "version": 1
+  },
+  "ac5319d7-6588-49de-adc7-0d2153126809": {
+    "content": {
+      "blocks": [
+        {
+          "inlines": [
+            {
+              "bold": true,
+              "text": "1. ",
+              "type": "text"
+            },
+            {
+              "text": "onInput",
+              "type": "code"
+            },
+            {
+              "bold": true,
+              "text": " vs ",
+              "type": "text"
+            },
+            {
+              "text": "onChange",
+              "type": "code"
+            }
+          ],
+          "level": 2,
+          "type": "heading"
+        },
+        {
+          "inlines": [
+            {
+              "text": "HTMLలో, Reactలో వీటి behavior కొంచెం వేరుగా ఉంటుంది.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "rows": [
+            {
+              "cells": [
+                {
+                  "header": true,
+                  "inlines": [
+                    {
+                      "text": "Event",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "header": true,
+                  "inlines": [
+                    {
+                      "text": "Native HTML",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "header": true,
+                  "inlines": [
+                    {
+                      "text": "React",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "inlines": [
+                    {
+                      "text": "onInput",
+                      "type": "code"
+                    }
+                  ]
+                },
+                {
+                  "inlines": [
+                    {
+                      "text": "Input value మారిన వెంటనే",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "inlines": [
+                    {
+                      "text": "Input value మారిన వెంటనే",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "inlines": [
+                    {
+                      "text": "onChange",
+                      "type": "code"
+                    }
+                  ]
+                },
+                {
+                  "inlines": [
+                    {
+                      "text": "Text value మారి, focus కోల్పోయినప్పుడు",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "inlines": [
+                    {
+                      "text": "Input value మారిన వెంటనే",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "type": "table"
+        },
+        {
+          "inlines": [
+            {
+              "text": "Reactలో text input కోసం ",
+              "type": "text"
+            },
+            {
+              "text": "onInput",
+              "type": "code"
+            },
+            {
+              "text": ", ",
+              "type": "text"
+            },
+            {
+              "text": "onChange",
+              "type": "code"
+            },
+            {
+              "text": " రెండూ దాదాపు ఒకేలా పనిచేస్తాయి.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "text": "కానీ Reactలో input stateని manage చేయడానికి ",
+              "type": "text"
+            },
+            {
+              "text": "onChange",
+              "type": "code"
+            },
+            {
+              "bold": true,
+              "text": " standard approach.",
+              "type": "text"
+            },
+            {
+              "text": " ",
+              "type": "text"
+            },
+            {
+              "text": "type=\"search\"",
+              "type": "code"
+            },
+            {
+              "text": " అయినా, ",
+              "type": "text"
+            },
+            {
+              "text": "type=\"text\"",
+              "type": "code"
+            },
+            {
+              "text": " అయినా రెండింటికీ ",
+              "type": "text"
+            },
+            {
+              "text": "onChange",
+              "type": "code"
+            },
+            {
+              "text": " ఉపయోగించవచ్చు.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "text": "onInput",
+              "type": "code"
+            },
+            {
+              "text": " వాడటం కూడా తప్పు కాదు. Native input event behavior అవసరమైనప్పుడు వాడవచ్చు.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "bold": true,
+              "text": "2. ",
+              "type": "text"
+            },
+            {
+              "text": "value={text}",
+              "type": "code"
+            },
+            {
+              "bold": true,
+              "text": " ఎందుకు ఇవ్వాలి?",
+              "type": "text"
+            }
+          ],
+          "level": 2,
+          "type": "heading"
+        },
+        {
+          "inlines": [
+            {
+              "text": "మీరు చెప్పినట్లు ",
+              "type": "text"
+            },
+            {
+              "text": "value",
+              "type": "code"
+            },
+            {
+              "text": " attribute ఇవ్వకపోయినా మీ debounce example పనిచేస్తుంది.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "text": "కానీ ఈ రెండు approaches మధ్య difference ఉంది.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "bold": true,
+              "text": "Without value — Uncontrolled Input",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "language": "javascript",
+          "text": "<input onChange={(e) => setText(e.target.value)} />",
+          "type": "code-block"
+        },
+        {
+          "inlines": [
+            {
+              "text": "Input valueని browser manage చేస్తుంది. React stateలో దాని valueని copy చేస్తున్నాం.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "bold": true,
+              "text": "With value — Controlled Input",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "language": "javascript",
+          "text": "<input\n  value={text}\n  onChange={(e) => setText(e.target.value)}\n/>",
+          "type": "code-block"
+        },
+        {
+          "inlines": [
+            {
+              "text": "Input valueని React state ద్వారా control చేస్తున్నాం.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "text": "ఉదాహరణకు, ఒక button ద్వారా inputని clear చేయాలనుకుంటే:",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "language": "javascript",
+          "text": "<button onClick={() => setText(\"\")}>\n  Clear\n</button>",
+          "type": "code-block"
+        },
+        {
+          "items": [
+            [
+              {
+                "text": "value={text}",
+                "type": "code"
+              },
+              {
+                "text": " ఉంటే → State, input రెండూ clear అవుతాయి.",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "value={text}",
+                "type": "code"
+              },
+              {
+                "text": " లేకపోతే → State clear అవుతుంది. కానీ inputలో text అలాగే ఉంటుంది.",
+                "type": "text"
+              }
+            ]
+          ],
+          "kind": "unordered",
+          "type": "list"
+        },
+        {
+          "inlines": [
+            {
+              "bold": true,
+              "text": "3. ",
+              "type": "text"
+            },
+            {
+              "text": "value",
+              "type": "code"
+            },
+            {
+              "bold": true,
+              "text": " vs ",
+              "type": "text"
+            },
+            {
+              "text": "defaultValue",
+              "type": "code"
+            }
+          ],
+          "level": 2,
+          "type": "heading"
+        },
+        {
+          "rows": [
+            {
+              "cells": [
+                {
+                  "header": true,
+                  "inlines": [
+                    {
+                      "text": "Attribute",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "header": true,
+                  "inlines": [
+                    {
+                      "text": "Purpose",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "inlines": [
+                    {
+                      "text": "defaultValue",
+                      "type": "code"
+                    }
+                  ]
+                },
+                {
+                  "inlines": [
+                    {
+                      "text": "Initial value ఇవ్వడానికి",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "inlines": [
+                    {
+                      "text": "value",
+                      "type": "code"
+                    }
+                  ]
+                },
+                {
+                  "inlines": [
+                    {
+                      "text": "Current valueని control చేయడానికి",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "type": "table"
+        },
+        {
+          "inlines": [
+            {
+              "bold": true,
+              "text": "ముఖ్యంగా:",
+              "type": "text"
+            },
+            {
+              "text": " ",
+              "type": "text"
+            },
+            {
+              "text": "value={text}",
+              "type": "code"
+            },
+            {
+              "text": " అనేది default value ఇవ్వడానికి కాదు. Input valueని React stateతో synchronize చేయడానికి ఉపయోగిస్తాం.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "version": 1
+    },
+    "conversationUrl": "https://chatgpt.com/s/t_6b1a4820181881918c76d272f6ab2e80",
+    "id": "ac5319d7-6588-49de-adc7-0d2153126809",
+    "metadata": {
+      "createdAt": 1796884508116,
+      "selectedText": "1. onInput vs onChange\nHTMLలో, Reactలో వీటి behavior కొంచెం వేరుగా ఉంటుంది.\n\nEvent\n\nNative HTML\n\nReact\n\nonInput\n\nInput value మారిన వెంటనే\n\nInput value మారిన వెంటనే\n\nonChange\n\nText value మారి, focus కోల్పోయినప్పుడు\n\nInput value మారిన వెంటనే\n\nReactలో text input కోసం onInput, onChange రెండూ దాదాపు ఒకేలా పనిచేస్తాయి.\n\nకానీ Reactలో input stateని manage చేయడానికి onChange standard approach. type=\"search\" అయినా, type=\"text\" అయినా రెండింటికీ onChange ఉపయోగించవచ్చు.\n\nonInput వాడటం కూడా తప్పు కాదు. Native input event behavior అవసరమైనప్పుడు వాడవచ్చు.\n\n2. value={text} ఎందుకు ఇవ్వాలి?\nమీరు చెప్పినట్లు value attribute ఇవ్వకపోయినా మీ debounce example పనిచేస్తుంది.\n\nకానీ ఈ రెండు approaches మధ్య difference ఉంది.\n\nWithout value — Uncontrolled Input\n\n<input onChange={(e) => setText(e.target.value)} />\n\nInput valueని browser manage చేస్తుంది. React stateలో దాని valueని copy చేస్తున్నాం.\n\nWith value — Controlled Input\n\n<input\n  value={text}\n  onChange={(e) => setText(e.target.value)}\n/>\n\nInput valueని React state ద్వారా control చేస్తున్నాం.\n\nఉదాహరణకు, ఒక button ద్వారా inputని clear చేయాలనుకుంటే:\n\n<button onClick={() => setText(\"\")}>\n  Clear\n</button>\n\nvalue={text} ఉంటే → State, input రెండూ clear అవుతాయి.\n\nvalue={text} లేకపోతే → State clear అవుతుంది. కానీ inputలో text అలాగే ఉంటుంది.\n\n3. value vs defaultValue\nAttribute\n\nPurpose\n\ndefaultValue\n\nInitial value ఇవ్వడానికి\n\nvalue\n\nCurrent valueని control చేయడానికి\n\nముఖ్యంగా: value={text} అనేది default value ఇవ్వడానికి కాదు. Input valueని React stateతో synchronize చేయడానికి ఉపయోగిస్తాం.",
+      "tags": [
+        "react-basics"
+      ]
+    },
+    "scope": "chatgpt:6b167fd8-4f64-83e8-9b62-675a6fa2d74b",
+    "searchText": "1. onInput vs onChange HTMLలో, Reactలో వీటి behavior కొంచెం వేరుగా ఉంటుంది. Event Native HTML React onInput Input value మారిన వెంటనే Input value మారిన వెంటనే onChange Text value మారి, focus కోల్పోయినప్పుడు Input value మారిన వెంటనే Reactలో text input కోసం onInput, onChange రెండూ దాదాపు ఒకేలా పనిచేస్తాయి. కానీ Reactలో input stateని manage చేయడానికి onChange standard approach. type=\"search\" అయినా, type=\"text\" అయినా రెండింటికీ onChange ఉపయోగించవచ్చు. onInput వాడటం కూడా తప్పు కాదు. Native input event behavior అవసరమైనప్పుడు వాడవచ్చు. 2. value={text} ఎందుకు ఇవ్వాలి? మీరు చెప్పినట్లు value attribute ఇవ్వకపోయినా మీ debounce example పనిచేస్తుంది. కానీ ఈ రెండు approaches మధ్య difference ఉంది. Without value — Uncontrolled Input <input onChange={(e) => setText(e.target.value)} /> Input valueని browser manage చేస్తుంది. React stateలో దాని valueని copy చేస్తున్నాం. With value — Controlled Input <input value={text} onChange={(e) => setText(e.target.value)} /> Input valueని React state ద్వారా control చేస్తున్నాం. ఉదాహరణకు, ఒక button ద్వారా inputని clear చేయాలనుకుంటే: <button onClick={() => setText(\"\")}> Clear </button> value={text} ఉంటే → State, input రెండూ clear అవుతాయి. value={text} లేకపోతే → State clear అవుతుంది. కానీ inputలో text అలాగే ఉంటుంది. 3. value vs defaultValue Attribute Purpose defaultValue Initial value ఇవ్వడానికి value Current valueని control చేయడానికి ముఖ్యంగా: value={text} అనేది default value ఇవ్వడానికి కాదు. Input valueని React stateతో synchronize చేయడానికి ఉపయోగిస్తాం.",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset",
+        "value": {
+          "end": 1497,
+          "start": 0
+        }
+      },
+      "messageId": "43657ee9-9b1d-4630-b76e-df6fac16316d"
     },
     "version": 1
   },
@@ -17846,6 +20440,227 @@
     },
     "version": 1
   },
+  "b4d65ab4-b889-442c-bcc3-519b4016d01a": {
+    "content": {
+      "blocks": [
+        {
+          "inlines": [
+            {
+              "bold": true,
+              "text": "State terminology",
+              "type": "text"
+            }
+          ],
+          "level": 3,
+          "type": "heading"
+        },
+        {
+          "rows": [
+            {
+              "cells": [
+                {
+                  "header": true,
+                  "inlines": [
+                    {
+                      "text": "Term",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "header": true,
+                  "inlines": [
+                    {
+                      "text": "Meaning",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "header": true,
+                  "inlines": [
+                    {
+                      "text": "Example",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "inlines": [
+                    {
+                      "bold": true,
+                      "text": "Local State",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "inlines": [
+                    {
+                      "text": "ఒక componentకి సంబంధించిన state",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "inlines": [
+                    {
+                      "text": "Modal open/close",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "inlines": [
+                    {
+                      "bold": true,
+                      "text": "Shared State",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "inlines": [
+                    {
+                      "text": "కొన్ని components మధ్య share చేసే state",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "inlines": [
+                    {
+                      "text": "Common filter",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "inlines": [
+                    {
+                      "bold": true,
+                      "text": "Global State",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "inlines": [
+                    {
+                      "text": "Application-wide shared state",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "inlines": [
+                    {
+                      "text": "Authentication, Theme",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "inlines": [
+                    {
+                      "bold": true,
+                      "text": "Server State",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "inlines": [
+                    {
+                      "text": "Server నుంచి వచ్చే, clientలో నిర్వహించే data",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "inlines": [
+                    {
+                      "text": "Products, Orders",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "cells": [
+                {
+                  "inlines": [
+                    {
+                      "bold": true,
+                      "text": "URL State",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "inlines": [
+                    {
+                      "text": "URLలో maintain చేసే state",
+                      "type": "text"
+                    }
+                  ]
+                },
+                {
+                  "inlines": [
+                    {
+                      "text": "Search query, Pagination",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "type": "table"
+        }
+      ],
+      "version": 1
+    },
+    "conversationUrl": "https://chatgpt.com/s/t_6b18fe5fd2248191a023038fc1e4e509",
+    "id": "b4d65ab4-b889-442c-bcc3-519b4016d01a",
+    "metadata": {
+      "createdAt": 1796797582979,
+      "selectedText": "State terminology\nTerm\n\nMeaning\n\nExample\n\nLocal State\n\nఒక componentకి సంబంధించిన state\n\nModal open/close\n\nShared State\n\nకొన్ని components మధ్య share చేసే state\n\nCommon filter\n\nGlobal State\n\nApplication-wide shared state\n\nAuthentication, Theme\n\nServer State\n\nServer నుంచి వచ్చే, clientలో నిర్వహించే data\n\nProducts, Orders\n\nURL State\n\nURLలో maintain చేసే state\n\nSearch query, Pagination\n\n",
+      "tags": [
+        "react-auth"
+      ]
+    },
+    "scope": "chatgpt:6b177b7b-fa68-83ee-b919-d7dab7a78947",
+    "searchText": "State terminology Term Meaning Example Local State ఒక componentకి సంబంధించిన state Modal open/close Shared State కొన్ని components మధ్య share చేసే state Common filter Global State Application-wide shared state Authentication, Theme Server State Server నుంచి వచ్చే, clientలో నిర్వహించే data Products, Orders URL State URLలో maintain చేసే state Search query, Pagination",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset",
+        "value": {
+          "end": 675,
+          "start": 326
+        }
+      },
+      "messageId": "ae9308ad-84dc-4be0-88ce-a65f6620e076"
+    },
+    "version": 1
+  },
   "b5e92383-6585-46ae-a4ca-549a985bf4c8": {
     "content": {
       "blocks": [
@@ -18106,6 +20921,99 @@
         }
       },
       "messageId": "51c7fbd2-a429-4c0c-acd3-ac9b580cd064"
+    },
+    "version": 1
+  },
+  "bba08de6-25b2-4a6a-b70e-ab418e38d0af": {
+    "content": {
+      "blocks": [
+        {
+          "inlines": [
+            {
+              "text": "మీరు చెప్పిన మూడింటిలో ",
+              "type": "text"
+            },
+            {
+              "bold": true,
+              "text": "“Mobile layout of the Hero section”",
+              "type": "text"
+            },
+            {
+              "text": " అనేది చాలా natural, professional.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "version": 1
+    },
+    "id": "bba08de6-25b2-4a6a-b70e-ab418e38d0af",
+    "metadata": {
+      "createdAt": 1796903597327,
+      "selectedText": "మీరు చెప్పిన మూడింటిలో “Mobile layout of the Hero section” అనేది చాలా natural, professional.",
+      "tags": [
+        "meanings"
+      ]
+    },
+    "scope": "chatgpt:6b0e47eb-7704-83ee-a910-c99cfdf31c69",
+    "searchText": "మీరు చెప్పిన మూడింటిలో “Mobile layout of the Hero section” అనేది చాలా natural, professional.",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset",
+        "value": {
+          "end": 1718,
+          "start": 1626
+        }
+      },
+      "messageId": "79e0451a-c718-4b20-8882-f05d96b519cb"
+    },
+    "version": 1
+  },
+  "be28f8f5-663c-4399-9559-14c381cfb474": {
+    "content": {
+      "blocks": [
+        {
+          "inlines": [
+            {
+              "text": "A Context Provider allows us to share data with components that need it without passing props through intermediate components. These components can access the data using the ",
+              "type": "text"
+            },
+            {
+              "text": "useContext",
+              "type": "code"
+            },
+            {
+              "text": " hook.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "version": 1
+    },
+    "conversationUrl": "https://chatgpt.com/s/t_6b18fdf484388191b669e84bf42ffa85",
+    "id": "be28f8f5-663c-4399-9559-14c381cfb474",
+    "label": "context API Definition",
+    "metadata": {
+      "createdAt": 1796799960961,
+      "selectedText": "A Context Provider allows us to share data with components that need it without passing props through intermediate components. These components can access the data using the useContext hook.",
+      "tags": [
+        "react-auth"
+      ]
+    },
+    "scope": "chatgpt:6b177b7b-fa68-83ee-b919-d7dab7a78947",
+    "searchText": "A Context Provider allows us to share data with components that need it without passing props through intermediate components. These components can access the data using the useContext hook.",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset",
+        "value": {
+          "end": 343,
+          "start": 153
+        }
+      },
+      "messageId": "55aef4cc-0255-43de-b64a-378e317a1e3c"
     },
     "version": 1
   },
@@ -18485,6 +21393,565 @@
     },
     "version": 1
   },
+  "ce79b7da-b584-4ded-9956-7e9510489338": {
+    "content": {
+      "blocks": [
+        {
+          "inlines": [
+            {
+              "text": "మీ రెండు doubtsకి కారణం ఒకటే: ",
+              "type": "text"
+            },
+            {
+              "bold": true,
+              "text": "Custom Hook అనేది Child Component కాదు.",
+              "type": "text"
+            },
+            {
+              "text": " ఈ distinction అర్థమైతే execution flow కూడా స్పష్టంగా అర్థమవుతుంది.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "bold": true,
+              "text": "1. Custom Hookలో useEffect ఎప్పుడు execute అవుతుంది?",
+              "type": "text"
+            }
+          ],
+          "level": 2,
+          "type": "heading"
+        },
+        {
+          "language": "javascript",
+          "text": "function useDebounce(value, delay) {\n  const [debouncedValue, setDebouncedValue] = useState(value);\n\n  useEffect(() => {\n    // Effect callback\n  }, [value, delay]);\n\n  return debouncedValue;\n}",
+          "type": "code-block"
+        },
+        {
+          "inlines": [
+            {
+              "text": "ఇక్కడ రెండు విషయాలు వేరు:",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "items": [
+            [
+              {
+                "text": "useEffect()",
+                "type": "code"
+              },
+              {
+                "text": " hook rendering సమయంలోనే execute అవుతుంది. Reactకి effectని register చేస్తుంది.",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "useEffect",
+                "type": "code"
+              },
+              {
+                "text": " లోపల ఉన్న callback function మాత్రం component rendering, DOM commit పూర్తయిన తర్వాత execute అవుతుంది.",
+                "type": "text"
+              }
+            ]
+          ],
+          "kind": "unordered",
+          "type": "list"
+        },
+        {
+          "inlines": [
+            {
+              "text": "Custom Hookలో ఉన్న return statement execute అయిన వెంటనే effect callback execute అవ్వదు. మొత్తం ",
+              "type": "text"
+            },
+            {
+              "text": "App",
+              "type": "code"
+            },
+            {
+              "text": " component rendering, commit పూర్తయ్యే వరకు వేచి ఉంటుంది.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "root": {
+            "background": "rgb(27, 27, 27)",
+            "border": "1px solid rgba(255, 255, 255, 0.15)",
+            "children": [
+              {
+                "align": "center",
+                "border": "1px solid rgba(255, 255, 255, 0.15)",
+                "children": [
+                  {
+                    "color": "rgb(237, 237, 237)",
+                    "fontSize": "16px",
+                    "lineHeight": "26px",
+                    "role": "text",
+                    "text": "App() execution starts"
+                  }
+                ],
+                "color": "rgb(237, 237, 237)",
+                "direction": "column",
+                "fill": true,
+                "padding": "8px",
+                "radius": "8px",
+                "role": "box"
+              },
+              {
+                "align": "center",
+                "children": [
+                  {
+                    "color": "rgb(205, 205, 205)",
+                    "glyphs": [
+                      {
+                        "d": "M12.707 18.707a1 1 0 0 1-1.414 0l-5-5a1 1 0 1 1 1.414-1.414L11 15.586V6a1 1 0 1 1 2 0v9.586l3.293-3.293a1 1 0 0 1 1.414 1.414l-5 5Z",
+                        "fillRule": "evenodd",
+                        "type": "path"
+                      }
+                    ],
+                    "role": "icon",
+                    "size": 16,
+                    "viewBox": "0 0 24 24"
+                  }
+                ],
+                "color": "rgb(237, 237, 237)",
+                "direction": "column",
+                "fill": true,
+                "role": "box"
+              },
+              {
+                "border": "1px solid rgba(255, 255, 255, 0.15)",
+                "children": [
+                  {
+                    "color": "rgb(237, 237, 237)",
+                    "fontSize": "16px",
+                    "fontWeight": "600",
+                    "lineHeight": "26px",
+                    "role": "text",
+                    "text": "useDebounce() execution starts"
+                  },
+                  {
+                    "background": "rgba(255, 255, 255, 0.15)",
+                    "color": "rgb(237, 237, 237)",
+                    "padding": "8px 0px",
+                    "role": "divider"
+                  },
+                  {
+                    "color": "rgb(237, 237, 237)",
+                    "fontSize": "16px",
+                    "lineHeight": "26px",
+                    "role": "text",
+                    "text": "useState() executes",
+                    "textAlign": "center"
+                  },
+                  {
+                    "color": "rgb(237, 237, 237)",
+                    "fontSize": "16px",
+                    "lineHeight": "26px",
+                    "role": "text",
+                    "text": "useEffect() registers the effect",
+                    "textAlign": "center"
+                  },
+                  {
+                    "color": "rgb(237, 237, 237)",
+                    "fontSize": "16px",
+                    "lineHeight": "26px",
+                    "role": "text",
+                    "text": "return debouncedValue",
+                    "textAlign": "center"
+                  }
+                ],
+                "color": "rgb(237, 237, 237)",
+                "direction": "column",
+                "fill": true,
+                "gap": "8px",
+                "padding": "12px",
+                "radius": "8px",
+                "role": "box"
+              },
+              {
+                "align": "center",
+                "children": [
+                  {
+                    "color": "rgb(205, 205, 205)",
+                    "glyphs": [
+                      {
+                        "d": "M12.707 18.707a1 1 0 0 1-1.414 0l-5-5a1 1 0 1 1 1.414-1.414L11 15.586V6a1 1 0 1 1 2 0v9.586l3.293-3.293a1 1 0 0 1 1.414 1.414l-5 5Z",
+                        "fillRule": "evenodd",
+                        "type": "path"
+                      }
+                    ],
+                    "role": "icon",
+                    "size": 16,
+                    "viewBox": "0 0 24 24"
+                  }
+                ],
+                "color": "rgb(237, 237, 237)",
+                "direction": "column",
+                "fill": true,
+                "role": "box"
+              },
+              {
+                "align": "center",
+                "border": "1px solid rgba(255, 255, 255, 0.15)",
+                "children": [
+                  {
+                    "color": "rgb(237, 237, 237)",
+                    "fontSize": "16px",
+                    "lineHeight": "26px",
+                    "role": "text",
+                    "text": "App execution continues"
+                  }
+                ],
+                "color": "rgb(237, 237, 237)",
+                "direction": "column",
+                "fill": true,
+                "padding": "8px",
+                "radius": "8px",
+                "role": "box"
+              },
+              {
+                "align": "center",
+                "children": [
+                  {
+                    "color": "rgb(205, 205, 205)",
+                    "glyphs": [
+                      {
+                        "d": "M12.707 18.707a1 1 0 0 1-1.414 0l-5-5a1 1 0 1 1 1.414-1.414L11 15.586V6a1 1 0 1 1 2 0v9.586l3.293-3.293a1 1 0 0 1 1.414 1.414l-5 5Z",
+                        "fillRule": "evenodd",
+                        "type": "path"
+                      }
+                    ],
+                    "role": "icon",
+                    "size": 16,
+                    "viewBox": "0 0 24 24"
+                  }
+                ],
+                "color": "rgb(237, 237, 237)",
+                "direction": "column",
+                "fill": true,
+                "role": "box"
+              },
+              {
+                "align": "center",
+                "border": "1px solid rgba(255, 255, 255, 0.15)",
+                "children": [
+                  {
+                    "color": "rgb(237, 237, 237)",
+                    "fontSize": "16px",
+                    "lineHeight": "26px",
+                    "role": "text",
+                    "text": "App returns JSX"
+                  }
+                ],
+                "color": "rgb(237, 237, 237)",
+                "direction": "column",
+                "fill": true,
+                "padding": "8px",
+                "radius": "8px",
+                "role": "box"
+              },
+              {
+                "align": "center",
+                "children": [
+                  {
+                    "color": "rgb(205, 205, 205)",
+                    "glyphs": [
+                      {
+                        "d": "M12.707 18.707a1 1 0 0 1-1.414 0l-5-5a1 1 0 1 1 1.414-1.414L11 15.586V6a1 1 0 1 1 2 0v9.586l3.293-3.293a1 1 0 0 1 1.414 1.414l-5 5Z",
+                        "fillRule": "evenodd",
+                        "type": "path"
+                      }
+                    ],
+                    "role": "icon",
+                    "size": 16,
+                    "viewBox": "0 0 24 24"
+                  }
+                ],
+                "color": "rgb(237, 237, 237)",
+                "direction": "column",
+                "fill": true,
+                "role": "box"
+              },
+              {
+                "align": "center",
+                "border": "1px solid rgba(255, 255, 255, 0.15)",
+                "children": [
+                  {
+                    "color": "rgb(237, 237, 237)",
+                    "fontSize": "16px",
+                    "lineHeight": "26px",
+                    "role": "text",
+                    "text": "React commits DOM changes"
+                  }
+                ],
+                "color": "rgb(237, 237, 237)",
+                "direction": "column",
+                "fill": true,
+                "padding": "8px",
+                "radius": "8px",
+                "role": "box"
+              },
+              {
+                "align": "center",
+                "children": [
+                  {
+                    "color": "rgb(205, 205, 205)",
+                    "glyphs": [
+                      {
+                        "d": "M12.707 18.707a1 1 0 0 1-1.414 0l-5-5a1 1 0 1 1 1.414-1.414L11 15.586V6a1 1 0 1 1 2 0v9.586l3.293-3.293a1 1 0 0 1 1.414 1.414l-5 5Z",
+                        "fillRule": "evenodd",
+                        "type": "path"
+                      }
+                    ],
+                    "role": "icon",
+                    "size": 16,
+                    "viewBox": "0 0 24 24"
+                  }
+                ],
+                "color": "rgb(237, 237, 237)",
+                "direction": "column",
+                "fill": true,
+                "role": "box"
+              },
+              {
+                "align": "center",
+                "border": "1px solid rgba(255, 255, 255, 0.15)",
+                "children": [
+                  {
+                    "color": "rgb(4, 184, 76)",
+                    "fontSize": "16px",
+                    "fontWeight": "500",
+                    "lineHeight": "26px",
+                    "role": "text",
+                    "text": "Effect callback executes"
+                  }
+                ],
+                "color": "rgb(237, 237, 237)",
+                "direction": "column",
+                "fill": true,
+                "padding": "8px",
+                "radius": "8px",
+                "role": "box"
+              }
+            ],
+            "color": "rgb(237, 237, 237)",
+            "direction": "column",
+            "fill": true,
+            "gap": "4px",
+            "padding": "16px",
+            "radius": "16px",
+            "role": "box"
+          },
+          "type": "visual"
+        },
+        {
+          "inlines": [
+            {
+              "bold": true,
+              "text": "2. Custom Hookలో setState చేస్తే App ఎలా re-render అవుతుంది?",
+              "type": "text"
+            }
+          ],
+          "level": 2,
+          "type": "heading"
+        },
+        {
+          "inlines": [
+            {
+              "text": "ఇక్కడ మీ assumption ఏమిటంటే ",
+              "type": "text"
+            },
+            {
+              "text": "App",
+              "type": "code"
+            },
+            {
+              "text": " parent, ",
+              "type": "text"
+            },
+            {
+              "text": "useDebounce",
+              "type": "code"
+            },
+            {
+              "text": " child అని. కానీ అది correct కాదు.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "text": "Custom Hook అనేది ఒక JavaScript function. దానికి separate component instance లేదా separate lifecycle ఉండదు.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "text": "ఉదాహరణకు:",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "language": "javascript",
+          "text": "function App() {\n  const [text, setText] = useState(\"\");\n  const debouncedValue = useDebounce(text, 5000);\n\n  return <p>{debouncedValue}</p>;\n}",
+          "type": "code-block"
+        },
+        {
+          "inlines": [
+            {
+              "text": "React దృష్టిలో ఇది దాదాపు ఇలా ఉంటుంది:",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "language": "javascript",
+          "text": "function App() {\n  const [text, setText] = useState(\"\");\n  const [debouncedValue, setDebouncedValue] = useState(text);\n\n  useEffect(() => {\n    const timer = setTimeout(() => {\n      setDebouncedValue(text);\n    }, 5000);\n\n    return () => clearTimeout(timer);\n  }, [text]);\n\n  return <p>{debouncedValue}</p>;\n}",
+          "type": "code-block"
+        },
+        {
+          "root": {
+            "background": "rgb(27, 27, 27)",
+            "border": "1px solid rgba(255, 255, 255, 0.15)",
+            "children": [
+              {
+                "displayHeight": 380,
+                "displayWidth": 734,
+                "fill": true,
+                "height": 150,
+                "role": "image",
+                "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20font-family%3D%22-apple-system-body%2C%20ui-sans-serif%2C%20-apple-system%2C%20system-ui%2C%20%26quot%3BSegoe%20UI%26quot%3B%2C%20Helvetica%2C%20%26quot%3BApple%20Color%20Emoji%26quot%3B%2C%20Arial%2C%20sans-serif%2C%20%26quot%3BSegoe%20UI%20Emoji%26quot%3B%2C%20%26quot%3BSegoe%20UI%20Symbol%26quot%3B%22%20font-weight%3D%22400%22%20data-d-component%3D%22svg%22%20fill%3D%22currentColor%22%20style%3D%22color%3Argb(237%2C%20237%2C%20237)%22%20viewBox%3D%220%200%20340%20176%22%20width%3D%22100%25%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Crect%20x%3D%225%22%20y%3D%225%22%20width%3D%22330%22%20height%3D%22165%22%20rx%3D%2212%22%20fill%3D%22none%22%20stroke%3D%22currentColor%22%20stroke-opacity%3D%22.35%22%2F%3E%3Ctext%20x%3D%22170%22%20y%3D%2225%22%20font-size%3D%2213%22%20font-weight%3D%22600%22%20fill%3D%22currentColor%22%20text-anchor%3D%22middle%22%3EApp%20Component%20%E2%80%94%20State%20ownership%3C%2Ftext%3E%3Crect%20x%3D%2218%22%20y%3D%2239%22%20width%3D%22304%22%20height%3D%2236%22%20rx%3D%226%22%20fill%3D%22%2364748b%22%20fill-opacity%3D%22.12%22%20stroke%3D%22%2364748b%22%20stroke-opacity%3D%22.5%22%2F%3E%3Ctext%20x%3D%22170%22%20y%3D%2261%22%20font-size%3D%2212%22%20fill%3D%22currentColor%22%20text-anchor%3D%22middle%22%3EuseState%20%E2%86%92%20text%3C%2Ftext%3E%3Crect%20x%3D%2218%22%20y%3D%2286%22%20width%3D%22304%22%20height%3D%2270%22%20rx%3D%226%22%20fill%3D%22%2316a34a%22%20fill-opacity%3D%22.07%22%20stroke%3D%22%2316a34a%22%20stroke-dasharray%3D%224%203%22%2F%3E%3Ctext%20x%3D%22170%22%20y%3D%22102%22%20font-size%3D%2210%22%20fill%3D%22currentColor%22%20text-anchor%3D%22middle%22%3EHooks%20called%20through%20useDebounce()%3C%2Ftext%3E%3Ctext%20x%3D%22170%22%20y%3D%22123%22%20font-size%3D%2212%22%20fill%3D%22currentColor%22%20text-anchor%3D%22middle%22%3EuseState%20%E2%86%92%20debouncedValue%3C%2Ftext%3E%3Ctext%20x%3D%22170%22%20y%3D%22143%22%20font-size%3D%2212%22%20fill%3D%22currentColor%22%20text-anchor%3D%22middle%22%3EuseEffect%20%E2%86%92%20timer%3C%2Ftext%3E%3C%2Fsvg%3E",
+                "width": 290
+              },
+              {
+                "color": "rgb(205, 205, 205)",
+                "fontSize": "14px",
+                "lineHeight": "18.2px",
+                "role": "text",
+                "text": "రెండు states కూడా App componentకే చెందుతాయి."
+              }
+            ],
+            "color": "rgb(237, 237, 237)",
+            "direction": "column",
+            "fill": true,
+            "gap": "8px",
+            "padding": "16px",
+            "radius": "16px",
+            "role": "box"
+          },
+          "type": "visual"
+        },
+        {
+          "inlines": [
+            {
+              "text": "useDebounce",
+              "type": "code"
+            },
+            {
+              "text": " లోపల ",
+              "type": "text"
+            },
+            {
+              "text": "useState",
+              "type": "code"
+            },
+            {
+              "text": " ఉన్నప్పటికీ, React internally ఆ stateని ",
+              "type": "text"
+            },
+            {
+              "text": "App",
+              "type": "code"
+            },
+            {
+              "text": " componentకి associate చేస్తుంది.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "text": "అందువల్ల:",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "language": "plaintext",
+          "text": "setDebouncedValue(value)\n          ↓\nReact schedules App re-render\n          ↓\nApp() executes again\n          ↓\nuseDebounce() executes again\n          ↓\nReturns updated debouncedValue\n          ↓\nUI updates",
+          "type": "code-block"
+        },
+        {
+          "inlines": [
+            {
+              "text": "ఇక్కడ child నుంచి parentకి ఏదో notification పంపించడం జరగడం లేదు.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "bold": true,
+              "text": "గుర్తుపెట్టుకోవాల్సిన ముఖ్యమైన విషయం:",
+              "type": "text"
+            },
+            {
+              "text": " Custom Hook అనేది logicని separate చేయడానికి ఉపయోగించే mechanism. కానీ దానిలోని React state, lifecycle అన్నీ ఆ Custom Hookని ఉపయోగిస్తున్న componentకే చెందుతాయి.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "version": 1
+    },
+    "conversationUrl": "https://chatgpt.com/s/t_6b1a4074878081919dc8dac25ce637cd",
+    "id": "ce79b7da-b584-4ded-9956-7e9510489338",
+    "label": "custom hook flow",
+    "metadata": {
+      "createdAt": 1796882527913,
+      "selectedText": "మీ రెండు doubtsకి కారణం ఒకటే: Custom Hook అనేది Child Component కాదు. ఈ distinction అర్థమైతే execution flow కూడా స్పష్టంగా అర్థమవుతుంది.\n\n1. Custom Hookలో useEffect ఎప్పుడు execute అవుతుంది?\nfunction useDebounce(value, delay) {\n  const [debouncedValue, setDebouncedValue] = useState(value);\n\n  useEffect(() => {\n    // Effect callback\n  }, [value, delay]);\n\n  return debouncedValue;\n}\n\nఇక్కడ రెండు విషయాలు వేరు:\n\nuseEffect() hook rendering సమయంలోనే execute అవుతుంది. Reactకి effectని register చేస్తుంది.\n\nuseEffect లోపల ఉన్న callback function మాత్రం component rendering, DOM commit పూర్తయిన తర్వాత execute అవుతుంది.\n\nCustom Hookలో ఉన్న return statement execute అయిన వెంటనే effect callback execute అవ్వదు. మొత్తం App component rendering, commit పూర్తయ్యే వరకు వేచి ఉంటుంది.\n\nApp() execution starts\nuseDebounce() execution starts\n\nuseState() executes\n\nuseEffect() registers the effect\n\nreturn debouncedValue\n\nApp execution continues\nApp returns JSX\nReact commits DOM changes\nEffect callback executes\n\n2. Custom Hookలో setState చేస్తే App ఎలా re-render అవుతుంది?\nఇక్కడ మీ assumption ఏమిటంటే App parent, useDebounce child అని. కానీ అది correct కాదు.\n\nCustom Hook అనేది ఒక JavaScript function. దానికి separate component instance లేదా separate lifecycle ఉండదు.\n\nఉదాహరణకు:\n\nfunction App() {\n  const [text, setText] = useState(\"\");\n  const debouncedValue = useDebounce(text, 5000);\n\n  return <p>{debouncedValue}</p>;\n}\n\nReact దృష్టిలో ఇది దాదాపు ఇలా ఉంటుంది:\n\nfunction App() {\n  const [text, setText] = useState(\"\");\n  const [debouncedValue, setDebouncedValue] = useState(text);\n\n  useEffect(() => {\n    const timer = setTimeout(() => {\n      setDebouncedValue(text);\n    }, 5000);\n\n    return () => clearTimeout(timer);\n  }, [text]);\n\n  return <p>{debouncedValue}</p>;\n}\n\n\nరెండు states కూడా App componentకే చెందుతాయి.\nuseDebounce లోపల useState ఉన్నప్పటికీ, React internally ఆ stateని App componentకి associate చేస్తుంది.\n\nఅందువల్ల:\n\nsetDebouncedValue(value)\n          ↓\nReact schedules App re-render\n          ↓\nApp() executes again\n          ↓\nuseDebounce() executes again\n          ↓\nReturns updated debouncedValue\n          ↓\nUI updates\nఇక్కడ child నుంచి parentకి ఏదో notification పంపించడం జరగడం లేదు.\n\nగుర్తుపెట్టుకోవాల్సిన ముఖ్యమైన విషయం: Custom Hook అనేది logicని separate చేయడానికి ఉపయోగించే mechanism. కానీ దానిలోని React state, lifecycle అన్నీ ఆ Custom Hookని ఉపయోగిస్తున్న componentకే చెందుతాయి.",
+      "tags": [
+        "react-execution-flow"
+      ]
+    },
+    "scope": "chatgpt:6b167fd8-4f64-83e8-9b62-675a6fa2d74b",
+    "searchText": "మీ రెండు doubtsకి కారణం ఒకటే: Custom Hook అనేది Child Component కాదు. ఈ distinction అర్థమైతే execution flow కూడా స్పష్టంగా అర్థమవుతుంది. 1. Custom Hookలో useEffect ఎప్పుడు execute అవుతుంది? function useDebounce(value, delay) { const [debouncedValue, setDebouncedValue] = useState(value); useEffect(() => { // Effect callback }, [value, delay]); return debouncedValue; } ఇక్కడ రెండు విషయాలు వేరు: useEffect() hook rendering సమయంలోనే execute అవుతుంది. Reactకి effectని register చేస్తుంది. useEffect లోపల ఉన్న callback function మాత్రం component rendering, DOM commit పూర్తయిన తర్వాత execute అవుతుంది. Custom Hookలో ఉన్న return statement execute అయిన వెంటనే effect callback execute అవ్వదు. మొత్తం App component rendering, commit పూర్తయ్యే వరకు వేచి ఉంటుంది. 2. Custom Hookలో setState చేస్తే App ఎలా re-render అవుతుంది? ఇక్కడ మీ assumption ఏమిటంటే App parent, useDebounce child అని. కానీ అది correct కాదు. Custom Hook అనేది ఒక JavaScript function. దానికి separate component instance లేదా separate lifecycle ఉండదు. ఉదాహరణకు: function App() { const [text, setText] = useState(\"\"); const debouncedValue = useDebounce(text, 5000); return <p>{debouncedValue}</p>; } React దృష్టిలో ఇది దాదాపు ఇలా ఉంటుంది: function App() { const [text, setText] = useState(\"\"); const [debouncedValue, setDebouncedValue] = useState(text); useEffect(() => { const timer = setTimeout(() => { setDebouncedValue(text); }, 5000); return () => clearTimeout(timer); }, [text]); return <p>{debouncedValue}</p>; } useDebounce లోపల useState ఉన్నప్పటికీ, React internally ఆ stateని App componentకి associate చేస్తుంది. అందువల్ల: setDebouncedValue(value) ↓ React schedules App re-render ↓ App() executes again ↓ useDebounce() executes again ↓ Returns updated debouncedValue ↓ UI updates ఇక్కడ child నుంచి parentకి ఏదో notification పంపించడం జరగడం లేదు. గుర్తుపెట్టుకోవాల్సిన ముఖ్యమైన విషయం: Custom Hook అనేది logicని separate చేయడానికి ఉపయోగించే mechanism. కానీ దానిలోని React state, lifecycle అన్నీ ఆ Custom Hookని ఉపయోగిస్తున్న componentకే చెందుతాయి.",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset",
+        "value": {
+          "end": 2389,
+          "start": 0
+        }
+      },
+      "messageId": "973c8c4b-a272-417a-a87e-79ca41f10176"
+    },
+    "version": 1
+  },
   "cfada4e9-9e41-472d-8182-5cf49c597db5": {
     "content": {
       "blocks": [
@@ -18524,6 +21991,316 @@
         }
       },
       "messageId": "4b9e8bd2-db10-47ec-b785-6f2f6d723fe3"
+    },
+    "version": 1
+  },
+  "d0d31e24-42b7-4fdd-9c6c-6bbedb07d4dd": {
+    "content": {
+      "blocks": [
+        {
+          "inlines": [
+            {
+              "text": "మన codeలో execution ఇలా జరుగుతుంది:",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "root": {
+            "align": "center",
+            "border": "1px solid rgba(255, 255, 255, 0.15)",
+            "children": [
+              {
+                "color": "rgb(237, 237, 237)",
+                "fontSize": "16px",
+                "fontWeight": "600",
+                "lineHeight": "26px",
+                "role": "text",
+                "text": "main.jsx"
+              },
+              {
+                "color": "rgb(205, 205, 205)",
+                "glyphs": [
+                  {
+                    "d": "M12.707 18.707a1 1 0 0 1-1.414 0l-5-5a1 1 0 1 1 1.414-1.414L11 15.586V6a1 1 0 1 1 2 0v9.586l3.293-3.293a1 1 0 0 1 1.414 1.414l-5 5Z",
+                    "fillRule": "evenodd",
+                    "type": "path"
+                  }
+                ],
+                "role": "icon",
+                "size": 16,
+                "viewBox": "0 0 24 24"
+              },
+              {
+                "color": "rgb(237, 237, 237)",
+                "fontSize": "16px",
+                "fontWeight": "600",
+                "lineHeight": "26px",
+                "role": "text",
+                "text": "BrowserRouter"
+              },
+              {
+                "color": "rgb(205, 205, 205)",
+                "fontSize": "14px",
+                "lineHeight": "18.2px",
+                "role": "text",
+                "text": "Routing context అందిస్తుంది"
+              },
+              {
+                "color": "rgb(205, 205, 205)",
+                "glyphs": [
+                  {
+                    "d": "M12.707 18.707a1 1 0 0 1-1.414 0l-5-5a1 1 0 1 1 1.414-1.414L11 15.586V6a1 1 0 1 1 2 0v9.586l3.293-3.293a1 1 0 0 1 1.414 1.414l-5 5Z",
+                    "fillRule": "evenodd",
+                    "type": "path"
+                  }
+                ],
+                "role": "icon",
+                "size": 16,
+                "viewBox": "0 0 24 24"
+              },
+              {
+                "color": "rgb(237, 237, 237)",
+                "fontSize": "16px",
+                "fontWeight": "600",
+                "lineHeight": "26px",
+                "role": "text",
+                "text": "AuthProvider"
+              },
+              {
+                "color": "rgb(205, 205, 205)",
+                "fontSize": "14px",
+                "lineHeight": "18.2px",
+                "role": "text",
+                "text": "State initialization (status = 'loading')"
+              },
+              {
+                "color": "rgb(205, 205, 205)",
+                "glyphs": [
+                  {
+                    "d": "M12.707 18.707a1 1 0 0 1-1.414 0l-5-5a1 1 0 1 1 1.414-1.414L11 15.586V6a1 1 0 1 1 2 0v9.586l3.293-3.293a1 1 0 0 1 1.414 1.414l-5 5Z",
+                    "fillRule": "evenodd",
+                    "type": "path"
+                  }
+                ],
+                "role": "icon",
+                "size": 16,
+                "viewBox": "0 0 24 24"
+              },
+              {
+                "color": "rgb(237, 237, 237)",
+                "fontSize": "16px",
+                "fontWeight": "600",
+                "lineHeight": "26px",
+                "role": "text",
+                "text": "App"
+              },
+              {
+                "color": "rgb(205, 205, 205)",
+                "fontSize": "14px",
+                "lineHeight": "18.2px",
+                "role": "text",
+                "text": "Route matching, loading screen"
+              },
+              {
+                "color": "rgb(205, 205, 205)",
+                "glyphs": [
+                  {
+                    "d": "M12.707 18.707a1 1 0 0 1-1.414 0l-5-5a1 1 0 1 1 1.414-1.414L11 15.586V6a1 1 0 1 1 2 0v9.586l3.293-3.293a1 1 0 0 1 1.414 1.414l-5 5Z",
+                    "fillRule": "evenodd",
+                    "type": "path"
+                  }
+                ],
+                "role": "icon",
+                "size": 16,
+                "viewBox": "0 0 24 24"
+              },
+              {
+                "color": "rgb(237, 237, 237)",
+                "fontSize": "16px",
+                "fontWeight": "600",
+                "lineHeight": "26px",
+                "role": "text",
+                "text": "Initial render commit"
+              },
+              {
+                "color": "rgb(205, 205, 205)",
+                "glyphs": [
+                  {
+                    "d": "M12.707 18.707a1 1 0 0 1-1.414 0l-5-5a1 1 0 1 1 1.414-1.414L11 15.586V6a1 1 0 1 1 2 0v9.586l3.293-3.293a1 1 0 0 1 1.414 1.414l-5 5Z",
+                    "fillRule": "evenodd",
+                    "type": "path"
+                  }
+                ],
+                "role": "icon",
+                "size": 16,
+                "viewBox": "0 0 24 24"
+              },
+              {
+                "color": "rgb(237, 237, 237)",
+                "fontSize": "16px",
+                "fontWeight": "600",
+                "lineHeight": "26px",
+                "role": "text",
+                "text": "AuthProvider useEffect"
+              },
+              {
+                "color": "rgb(205, 205, 205)",
+                "fontSize": "14px",
+                "lineHeight": "18.2px",
+                "role": "text",
+                "text": "Initial authentication check"
+              },
+              {
+                "color": "rgb(205, 205, 205)",
+                "glyphs": [
+                  {
+                    "d": "M12.707 18.707a1 1 0 0 1-1.414 0l-5-5a1 1 0 1 1 1.414-1.414L11 15.586V6a1 1 0 1 1 2 0v9.586l3.293-3.293a1 1 0 0 1 1.414 1.414l-5 5Z",
+                    "fillRule": "evenodd",
+                    "type": "path"
+                  }
+                ],
+                "role": "icon",
+                "size": 16,
+                "viewBox": "0 0 24 24"
+              },
+              {
+                "color": "rgb(237, 237, 237)",
+                "fontSize": "16px",
+                "fontWeight": "600",
+                "lineHeight": "26px",
+                "role": "text",
+                "text": "Authentication state update"
+              },
+              {
+                "color": "rgb(205, 205, 205)",
+                "glyphs": [
+                  {
+                    "d": "M12.707 18.707a1 1 0 0 1-1.414 0l-5-5a1 1 0 1 1 1.414-1.414L11 15.586V6a1 1 0 1 1 2 0v9.586l3.293-3.293a1 1 0 0 1 1.414 1.414l-5 5Z",
+                    "fillRule": "evenodd",
+                    "type": "path"
+                  }
+                ],
+                "role": "icon",
+                "size": 16,
+                "viewBox": "0 0 24 24"
+              },
+              {
+                "color": "rgb(237, 237, 237)",
+                "fontSize": "16px",
+                "fontWeight": "600",
+                "lineHeight": "26px",
+                "role": "text",
+                "text": "Route guards re-render"
+              },
+              {
+                "color": "rgb(205, 205, 205)",
+                "fontSize": "14px",
+                "lineHeight": "18.2px",
+                "role": "text",
+                "text": "Login లేదా appropriate protected page"
+              }
+            ],
+            "color": "rgb(237, 237, 237)",
+            "direction": "column",
+            "fill": true,
+            "gap": "4px",
+            "padding": "12px",
+            "radius": "12px",
+            "role": "box"
+          },
+          "type": "visual"
+        },
+        {
+          "inlines": [
+            {
+              "text": "ఇక్కడ రెండు ముఖ్యమైన విషయాలు:",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "items": [
+            [
+              {
+                "text": "AuthProvider",
+                "type": "code"
+              },
+              {
+                "text": " component function ముందుగా execute అవుతుంది. కానీ అందులోని ",
+                "type": "text"
+              },
+              {
+                "text": "useEffect",
+                "type": "code"
+              },
+              {
+                "text": " initial render commit తర్వాత execute అవుతుంది.",
+                "type": "text"
+              }
+            ],
+            [
+              {
+                "text": "AuthProvider",
+                "type": "code"
+              },
+              {
+                "text": " authentication statusని నిర్ణయిస్తుంది. ఏ page చూపించాలో ",
+                "type": "text"
+              },
+              {
+                "text": "App.jsx",
+                "type": "code"
+              },
+              {
+                "text": "లోని route guards నిర్ణయిస్తాయి.",
+                "type": "text"
+              }
+            ]
+          ],
+          "kind": "unordered",
+          "type": "list"
+        },
+        {
+          "inlines": [
+            {
+              "bold": true,
+              "text": "Component execution పూర్తవడం, authentication check పూర్తవడం రెండూ వేర్వేరు విషయాలు.",
+              "type": "text"
+            },
+            {
+              "text": " ఇదే ఇక్కడ మీరు అర్థం చేసుకోవాల్సిన ముఖ్యమైన concept.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "version": 1
+    },
+    "conversationUrl": "https://chatgpt.com/s/t_6b19778880948191b1b97609b59da100",
+    "id": "d0d31e24-42b7-4fdd-9c6c-6bbedb07d4dd",
+    "label": "Initialization Phase",
+    "metadata": {
+      "createdAt": 1796831107171,
+      "selectedText": "మన codeలో execution ఇలా జరుగుతుంది:\n\nmain.jsx\n\nBrowserRouter\n\nRouting context అందిస్తుంది\nAuthProvider\n\nState initialization (status = 'loading')\nApp\n\nRoute matching, loading screen\nInitial render commit\n\nAuthProvider useEffect\n\nInitial authentication check\nAuthentication state update\n\nRoute guards re-render\n\nLogin లేదా appropriate protected page\nఇక్కడ రెండు ముఖ్యమైన విషయాలు:\n\nAuthProvider component function ముందుగా execute అవుతుంది. కానీ అందులోని useEffect initial render commit తర్వాత execute అవుతుంది.\n\nAuthProvider authentication statusని నిర్ణయిస్తుంది. ఏ page చూపించాలో App.jsxలోని route guards నిర్ణయిస్తాయి.\n\nComponent execution పూర్తవడం, authentication check పూర్తవడం రెండూ వేర్వేరు విషయాలు. ఇదే ఇక్కడ మీరు అర్థం చేసుకోవాల్సిన ముఖ్యమైన concept.",
+      "tags": [
+        "react-auth"
+      ]
+    },
+    "scope": "chatgpt:6b177b7b-fa68-83ee-b919-d7dab7a78947",
+    "searchText": "మన codeలో execution ఇలా జరుగుతుంది: ఇక్కడ రెండు ముఖ్యమైన విషయాలు: AuthProvider component function ముందుగా execute అవుతుంది. కానీ అందులోని useEffect initial render commit తర్వాత execute అవుతుంది. AuthProvider authentication statusని నిర్ణయిస్తుంది. ఏ page చూపించాలో App.jsxలోని route guards నిర్ణయిస్తాయి. Component execution పూర్తవడం, authentication check పూర్తవడం రెండూ వేర్వేరు విషయాలు. ఇదే ఇక్కడ మీరు అర్థం చేసుకోవాల్సిన ముఖ్యమైన concept.",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset",
+        "value": {
+          "end": 893,
+          "start": 165
+        }
+      },
+      "messageId": "5ec2046b-6e2d-4b98-ba24-dda06407038d"
     },
     "version": 1
   },
@@ -19240,6 +23017,149 @@
         }
       },
       "messageId": "77aeeb38-dccb-4201-904d-065ed35a93ec"
+    },
+    "version": 1
+  },
+  "eef91771-7e14-43a3-91fd-320c51e42fa6": {
+    "content": {
+      "blocks": [
+        {
+          "inlines": [
+            {
+              "bold": true,
+              "text": "Corrected diagram",
+              "type": "text"
+            }
+          ],
+          "level": 3,
+          "type": "heading"
+        },
+        {
+          "root": {
+            "background": "rgb(27, 27, 27)",
+            "border": "1px solid rgba(255, 255, 255, 0.15)",
+            "children": [
+              {
+                "displayHeight": 712,
+                "displayWidth": 734,
+                "fill": true,
+                "height": 150,
+                "role": "image",
+                "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20font-family%3D%22-apple-system-body%2C%20ui-sans-serif%2C%20-apple-system%2C%20system-ui%2C%20%26quot%3BSegoe%20UI%26quot%3B%2C%20Helvetica%2C%20%26quot%3BApple%20Color%20Emoji%26quot%3B%2C%20Arial%2C%20sans-serif%2C%20%26quot%3BSegoe%20UI%20Emoji%26quot%3B%2C%20%26quot%3BSegoe%20UI%20Symbol%26quot%3B%22%20font-weight%3D%22400%22%20data-d-component%3D%22svg%22%20fill%3D%22currentColor%22%20style%3D%22color%3Argb(237%2C%20237%2C%20237)%22%20viewBox%3D%220%200%20340%20330%22%20width%3D%22100%25%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Crect%20x%3D%2215%22%20y%3D%228%22%20width%3D%22155%22%20height%3D%2240%22%20rx%3D%227%22%20fill%3D%22%2388888809%22%20stroke%3D%22%23888888%22%20stroke-width%3D%221.3%22%2F%3E%3Ctext%20x%3D%2292%22%20y%3D%2233%22%20text-anchor%3D%22middle%22%20font-size%3D%2213%22%20fill%3D%22currentColor%22%3EApp%3C%2Ftext%3E%3Cpath%20d%3D%22M92%2048%20V73%22%20stroke%3D%22%23888888%22%20stroke-width%3D%221.4%22%2F%3E%3Crect%20x%3D%2215%22%20y%3D%2273%22%20width%3D%22155%22%20height%3D%2240%22%20rx%3D%227%22%20fill%3D%22%230d948818%22%20stroke%3D%22%230d9488%22%20stroke-width%3D%221.3%22%2F%3E%3Ctext%20x%3D%2292%22%20y%3D%2298%22%20text-anchor%3D%22middle%22%20font-size%3D%2213%22%20fill%3D%22currentColor%22%3EContext%20Provider%3C%2Ftext%3E%3Cpath%20d%3D%22M92%20113%20V138%22%20stroke%3D%22%23888888%22%20stroke-width%3D%221.4%22%2F%3E%3Crect%20x%3D%2215%22%20y%3D%22138%22%20width%3D%22155%22%20height%3D%2240%22%20rx%3D%227%22%20fill%3D%22%2388888809%22%20stroke%3D%22%23888888%22%20stroke-width%3D%221.3%22%2F%3E%3Ctext%20x%3D%2292%22%20y%3D%22163%22%20text-anchor%3D%22middle%22%20font-size%3D%2213%22%20fill%3D%22currentColor%22%3EDashboard%3C%2Ftext%3E%3Cpath%20d%3D%22M92%20178%20V203%22%20stroke%3D%22%23888888%22%20stroke-width%3D%221.4%22%2F%3E%3Crect%20x%3D%2215%22%20y%3D%22203%22%20width%3D%22155%22%20height%3D%2240%22%20rx%3D%227%22%20fill%3D%22%2388888809%22%20stroke%3D%22%23888888%22%20stroke-width%3D%221.3%22%2F%3E%3Ctext%20x%3D%2292%22%20y%3D%22228%22%20text-anchor%3D%22middle%22%20font-size%3D%2213%22%20fill%3D%22currentColor%22%3ESidebar%3C%2Ftext%3E%3Cpath%20d%3D%22M92%20243%20V268%22%20stroke%3D%22%23888888%22%20stroke-width%3D%221.4%22%2F%3E%3Crect%20x%3D%2215%22%20y%3D%22268%22%20width%3D%22155%22%20height%3D%2240%22%20rx%3D%227%22%20fill%3D%22%230d948818%22%20stroke%3D%22%230d9488%22%20stroke-width%3D%221.3%22%2F%3E%3Ctext%20x%3D%2292%22%20y%3D%22293%22%20text-anchor%3D%22middle%22%20font-size%3D%2213%22%20fill%3D%22currentColor%22%3EProfile%3C%2Ftext%3E%3Cpath%20d%3D%22M170%2093%20H275%20V288%20H170%22%20fill%3D%22none%22%20stroke%3D%22%230d9488%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%225%204%22%2F%3E%3Cpath%20d%3D%22M179%20282%20L170%20288%20L179%20294%22%20fill%3D%22none%22%20stroke%3D%22%230d9488%22%20stroke-width%3D%222%22%2F%3E%3Crect%20x%3D%22207%22%20y%3D%22162%22%20width%3D%22125%22%20height%3D%2248%22%20rx%3D%226%22%20fill%3D%22%230d9488%22%2F%3E%3Ctext%20x%3D%22269%22%20y%3D%22181%22%20text-anchor%3D%22middle%22%20font-size%3D%2211%22%20fill%3D%22white%22%3EShared%20context%3C%2Ftext%3E%3Ctext%20x%3D%22269%22%20y%3D%22197%22%20text-anchor%3D%22middle%22%20font-size%3D%2211%22%20fill%3D%22white%22%3EuseContext()%3C%2Ftext%3E%3Ctext%20x%3D%22181%22%20y%3D%2228%22%20font-size%3D%2211%22%20fill%3D%22currentColor%22%3EOwns%20user%20data%3C%2Ftext%3E%3Ctext%20x%3D%22181%22%20y%3D%22151%22%20font-size%3D%2210%22%20fill%3D%22%23888888%22%3ENo%20user%20prop%3C%2Ftext%3E%3Ctext%20x%3D%22181%22%20y%3D%22232%22%20font-size%3D%2210%22%20fill%3D%22%23888888%22%3ENo%20user%20prop%3C%2Ftext%3E%3C%2Fsvg%3E",
+                "width": 155
+              },
+              {
+                "color": "rgb(205, 205, 205)",
+                "fontSize": "14px",
+                "lineHeight": "18.2px",
+                "role": "text",
+                "text": "Solid lines: Component hierarchy. Dashed line: Context value access."
+              }
+            ],
+            "color": "rgb(237, 237, 237)",
+            "direction": "column",
+            "fill": true,
+            "gap": "8px",
+            "padding": "16px",
+            "radius": "16px",
+            "role": "box"
+          },
+          "type": "visual"
+        },
+        {
+          "inlines": [
+            {
+              "text": "దీనికి సంబంధించిన JSX structure:",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "language": "javascript",
+          "text": "function App() {\n  return (\n    <UserContext.Provider value={user}>\n      <Dashboard />\n    </UserContext.Provider>\n  );\n}",
+          "type": "code-block"
+        },
+        {
+          "inlines": [
+            {
+              "text": "Profile",
+              "type": "code"
+            },
+            {
+              "text": " componentలో:",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "language": "javascript",
+          "text": "const user = useContext(UserContext);",
+          "type": "code-block"
+        },
+        {
+          "inlines": [
+            {
+              "bold": true,
+              "text": "ముఖ్యంగా గుర్తుంచుకోండి:",
+              "type": "text"
+            },
+            {
+              "text": " Context API component hierarchyని మార్చదు. Data access విధానాన్ని మారుస్తుంది.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "inlines": [
+            {
+              "text": "Providerని ",
+              "type": "text"
+            },
+            {
+              "text": "App",
+              "type": "code"
+            },
+            {
+              "text": " లోపలైనా, ",
+              "type": "text"
+            },
+            {
+              "text": "App",
+              "type": "code"
+            },
+            {
+              "text": " పైనైనా ఉంచవచ్చు. Data consume చేసే components ఆ Provider పరిధిలో ఉంటే సరిపోతుంది.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "version": 1
+    },
+    "conversationUrl": "https://chatgpt.com/s/t_6b19101140988191b9f092858dc0b9a1",
+    "id": "eef91771-7e14-43a3-91fd-320c51e42fa6",
+    "metadata": {
+      "createdAt": 1796804620200,
+      "selectedText": "Corrected diagramSolid lines: Component hierarchy. Dashed line: Context value access.దీనికి సంబంధించిన JSX structure:JavaScriptfunction App() {\n  return (\n    <UserContext.Provider value={user}>\n      <Dashboard />\n    </UserContext.Provider>\n  );\n}Profile componentలో:JavaScriptconst user = useContext(UserContext);ముఖ్యంగా గుర్తుంచుకోండి: Context API component hierarchyని మార్చదు. Data access విధానాన్ని మారుస్తుంది.Providerని App లోపలైనా, App పైనైనా ఉంచవచ్చు. Data consume చేసే components ఆ Provider పరిధిలో ఉంటే సరిపోతుంది.",
+      "tags": [
+        "react-auth"
+      ]
+    },
+    "scope": "chatgpt:6b177b7b-fa68-83ee-b919-d7dab7a78947",
+    "searchText": "Corrected diagram దీనికి సంబంధించిన JSX structure: function App() { return ( <UserContext.Provider value={user}> <Dashboard /> </UserContext.Provider> ); } Profile componentలో: const user = useContext(UserContext); ముఖ్యంగా గుర్తుంచుకోండి: Context API component hierarchyని మార్చదు. Data access విధానాన్ని మారుస్తుంది. Providerని App లోపలైనా, App పైనైనా ఉంచవచ్చు. Data consume చేసే components ఆ Provider పరిధిలో ఉంటే సరిపోతుంది.",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset",
+        "value": {
+          "end": 968,
+          "start": 440
+        }
+      },
+      "messageId": "0decbc56-c16c-4e02-9c73-5d7ed581a27a"
     },
     "version": 1
   },
