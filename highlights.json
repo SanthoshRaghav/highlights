@@ -5944,6 +5944,43 @@
     },
     "version": 1
   },
+  "3c7d7f33-7e28-414a-a22c-97693dd4d8f4": {
+    "content": {
+      "blocks": [
+        {
+          "inlines": [
+            {
+              "text": "Actual search functionalityలో సాధారణంగా 300–500ms delay ఉపయోగిస్తారు. Learning కోసం 5000ms పెట్టుకోవడం మంచిదే.",
+              "type": "text"
+            }
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "version": 1
+    },
+    "id": "3c7d7f33-7e28-414a-a22c-97693dd4d8f4",
+    "metadata": {
+      "createdAt": 1796916537520,
+      "selectedText": "Actual search functionalityలో సాధారణంగా 300–500ms delay ఉపయోగిస్తారు. Learning కోసం 5000ms పెట్టుకోవడం మంచిదే.",
+      "tags": [
+        "meanings"
+      ]
+    },
+    "scope": "chatgpt:6b167fd8-4f64-83e8-9b62-675a6fa2d74b",
+    "searchText": "Actual search functionalityలో సాధారణంగా 300–500ms delay ఉపయోగిస్తారు. Learning కోసం 5000ms పెట్టుకోవడం మంచిదే.",
+    "target": {
+      "contentRange": {
+        "kind": "chatgpt-text-offset",
+        "value": {
+          "end": 895,
+          "start": 785
+        }
+      },
+      "messageId": "7784f04b-42cc-42e7-bd07-646f5cbe5683"
+    },
+    "version": 1
+  },
   "479dfc7d-7093-4088-995d-145f0768da58": {
     "content": {
       "blocks": [
